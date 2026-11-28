@@ -52,8 +52,8 @@ export function bankHall(o = {}) { // marble hall with columns; put tellerCage i
   const hz = o.horizon ?? 800;
   let s = `<rect width="1920" height="${hz}" fill="#D8CFBE"/>` + Array.from({ length: 8 }, (_, i) => `<rect y="${i * 110}" width="1920" height="4" fill="#C4BAA6"/>`).join('');
   s += [160, 640, 1280, 1760].map(x => `<rect x="${x - 60}" y="0" width="120" height="${hz}" fill="#EDE6D8" ${OL(4)}/><rect x="${x - 80}" y="${hz - 40}" width="160" height="40" fill="#C9C0AE" ${OL(4)}/><rect x="${x - 80}" y="60" width="160" height="40" fill="#C9C0AE" ${OL(4)}/>` + [-30, 0, 30].map(d => `<path d="M${x + d} 100 V${hz - 40}" stroke="#D2C8B6" stroke-width="5"/>`).join('')).join('');
-  s += `<rect x="760" y="120" width="400" height="90" rx="6" fill="#3A3A40" ${OL(4)}/><text x="960" y="182" text-anchor="middle" font-family="Playfair" font-weight="900" font-size="54" fill="#E8D49A">${o.name || 'BANK'}</text>`;
-  s += `<rect x="800" y="250" width="320" height="240" fill="#3A3E46" ${OL(5)}/><circle cx="960" cy="370" r="80" fill="#6A6E76" ${OL(5)}/><path d="M960 310 V430 M900 370 H1020" stroke="${INK}" stroke-width="7"/>`;
+  s += `<rect x="700" y="200" width="520" height="90" rx="6" fill="#3A3A40" ${OL(4)}/><text x="960" y="262" text-anchor="middle" font-family="Playfair" font-weight="900" font-size="54" fill="#E8D49A">${o.name || 'BANK'}</text>`;
+  s += `<rect x="800" y="320" width="320" height="240" fill="#3A3E46" ${OL(5)}/><circle cx="960" cy="440" r="80" fill="#6A6E76" ${OL(5)}/><path d="M960 380 V500 M900 440 H1020" stroke="${INK}" stroke-width="7"/>`;
   s += `<path d="M-200 ${hz} L2120 ${hz} L2400 1080 L-480 1080Z" fill="#8A7E6E"/>` + Array.from({ length: 10 }, (_, i) => `<path d="M${i * 220 - 40} ${hz} L${i * 300 - 400} 1080" stroke="#7A6E5E" stroke-width="4"/>`).join('');
   return s;
 }
@@ -70,11 +70,11 @@ export function hotelFire(o = {}) { // Tucson 1934: desert sky, palms, a three-s
   let s = sky(o.mode || 'dawn', { clouds: false });
   s += `<path d="M0 ${hz - 200} L200 ${hz - 300} L420 ${hz - 220} L700 ${hz - 340} L1000 ${hz - 240} L1300 ${hz - 320} L1600 ${hz - 230} L1920 ${hz - 290} V${hz} H0Z" fill="#B48A7A"/>`;
   s += `<rect x="520" y="${hz - 520}" width="880" height="520" fill="#A85A3A" ${OL()}/><rect x="500" y="${hz - 540}" width="920" height="30" fill="#7A3E2A" ${OL(4)}/>`;
-  s += `<rect x="760" y="${hz - 610}" width="400" height="70" fill="#EFE2C4" ${OL(4)}/><text x="960" y="${hz - 560}" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#7A2E24">HOTEL</text>`;
+  s += `<rect x="560" y="${hz - 610}" width="340" height="70" fill="#EFE2C4" ${OL(4)}/><text x="730" y="${hz - 560}" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#7A2E24">HOTEL</text>`;
   for (let f = 0; f < 3; f++) for (let i = 0; i < 7; i++) { const x = 570 + i * 120, y = hz - 490 + f * 150, burn = fire && f === 2 - 2 && i > 2; s += `<rect x="${x}" y="${y}" width="70" height="96" fill="${burn ? '#F49A3A' : '#3A4E66'}" ${OL(4)}/>`; }
   s += `<rect y="${hz}" width="1920" height="${1080 - hz}" fill="#C9AE8A"/><rect y="${hz}" width="1920" height="40" fill="#8A847C" ${OL(3)}/>`;
   s += [260, 1640].map(px => `<path d="M${px} ${hz} Q${px + 20} ${hz - 200} ${px - 10} ${hz - 400}" stroke="#6A4A2A" stroke-width="24" fill="none"/>` + [-60, -20, 20, 60, 100].map(a => `<path d="M${px - 10} ${hz - 400} q${a * 1.5} -40 ${a * 3} 10" stroke="#3E6A3A" stroke-width="26" fill="none" stroke-linecap="round"/>`).join('')).join('');
-  if (fire) s += [[900, hz - 560, 1.3], [1100, hz - 600, 1.1], [1250, hz - 560, 1]].map(([x, y, k]) => `<g opacity=".75"><circle cx="${x}" cy="${y}" r="${90 * k}" fill="#5A5048"/><circle cx="${x + 60}" cy="${y - 70}" r="${70 * k}" fill="#6A6058"/><circle cx="${x - 50}" cy="${y - 120}" r="${60 * k}" fill="#7A7068"/></g>`).join('') + [900, 1020, 1140, 1260].map(x => `<path d="M${x} ${hz - 500} q20 -60 0 -100 q30 30 30 70 q10 -30 30 -40 q0 60 -30 70Z" fill="#F4B23A" opacity=".9"/>`).join('');
+  if (fire) s += [[1150, hz - 600, 1.2], [1300, hz - 640, 1.0], [1380, hz - 580, 0.9]].map(([x, y, k]) => `<g opacity=".75"><circle cx="${x}" cy="${y}" r="${90 * k}" fill="#5A5048"/><circle cx="${x + 60}" cy="${y - 70}" r="${70 * k}" fill="#6A6058"/><circle cx="${x - 50}" cy="${y - 120}" r="${60 * k}" fill="#7A7068"/></g>`).join('') + [1020, 1140, 1260, 1360].map(x => `<path d="M${x} ${hz - 500} q20 -60 0 -100 q30 30 30 70 q10 -30 30 -40 q0 60 -30 70Z" fill="#F4B23A" opacity=".9"/>`).join('');
   return s;
 }
 export function cactus(x, y, s = 1) { return G(x, y, s, `<path d="M-30 0 V-300 Q0 -340 30 -300 V0Z" fill="#4A7A4A" ${OL(4)}/><path d="M-30 -140 H-90 V-230 Q-70 -260 -50 -230 V-180 H-30" fill="#4A7A4A" ${OL(4)}/><path d="M30 -180 H90 V-260 Q70 -290 50 -260 V-220 H30" fill="#4A7A4A" ${OL(4)}/>`); }
@@ -102,15 +102,15 @@ export function theater(o = {}) { // Chicago movie palace front with vertical si
   let s = sky(mode, { moon: o.moon });
   s += `<rect x="0" y="0" width="340" height="${hz}" fill="#14141C"/><rect x="0" y="${hz - 520}" width="340" height="520" fill="#0C0C12"/>`;
   s += `<rect x="340" y="40" width="1580" height="${hz - 40}" fill="#7A3E30" ${OL()}/>` + Array.from({ length: 20 }, (_, i) => `<path d="M340 ${70 + i * 36} H1920" stroke="#6A3428" stroke-width="3"/>`).join('');
-  for (let i = 0; i < 4; i++) s += `<rect x="${1360 + i * 130}" y="120" width="70" height="110" fill="#F4C76A" ${OL(4)}/><rect x="${420 + i * 130}" y="120" width="70" height="110" fill="${i % 2 ? '#F4C76A' : '#1A2238'}" ${OL(4)}/>`;
+  for (let i = 0; i < 4; i++) s += `<rect x="${1360 + i * 130}" y="170" width="70" height="110" fill="#F4C76A" ${OL(4)}/><rect x="${420 + i * 130}" y="170" width="70" height="110" fill="${i % 2 ? '#F4C76A' : '#1A2238'}" ${OL(4)}/>`;
   // vertical sign
-  s += `<rect x="900" y="40" width="130" height="420" rx="16" fill="#F2E6C4" ${OL(6)}/>` + 'BIOGRAPH'.split('').map((ch, i) => `<text x="965" y="${98 + i * 48}" text-anchor="middle" font-family="Anton" font-size="46" fill="#B8282A">${ch}</text>`).join('');
+  s += `<rect x="905" y="105" width="120" height="330" rx="16" fill="#F2E6C4" ${OL(6)}/>` + 'BIOGRAPH'.split('').map((ch, i) => `<text x="965" y="${148 + i * 38}" text-anchor="middle" font-family="Anton" font-size="36" fill="#B8282A">${ch}</text>`).join('');
   // marquee
   const bulbs = (x0, y0, w, h) => { let b = ''; for (let x = x0 + 20; x < x0 + w; x += 40) b += `<circle cx="${x}" cy="${y0 + 12}" r="8" fill="#FFF0B8"/><circle cx="${x}" cy="${y0 + h - 12}" r="8" fill="#FFF0B8"/>`; return b; };
-  s += `<path d="M420 480 L1580 480 L1640 620 L360 620Z" fill="#E8D8B0" ${OL(6)}/>` + bulbs(400, 470, 1220, 160);
-  s += `<text x="1000" y="540" text-anchor="middle" font-family="Anton" font-size="52" fill="${INK}">${o.line1 || 'MANHATTAN MELODRAMA'}</text><text x="1000" y="600" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#8E2A24">${o.line2 || 'CLARK GABLE'}</text>`;
-  s += `<rect x="440" y="620" width="1120" height="${hz - 620}" fill="#2A1A16" ${OL(4)}/>` + [520, 760, 1240, 1480].map(x => `<rect x="${x - 70}" y="660" width="140" height="${hz - 660}" fill="#5A3A2A" ${OL(4)}/><rect x="${x - 50}" y="680" width="100" height="${hz - 720}" fill="#E8A84A" opacity=".7"/>`).join('');
-  s += `<path d="M900 ${hz} V680 Q1000 630 1100 680 V${hz}Z" fill="#C9A24A" ${OL(4)}/><rect x="930" y="700" width="140" height="70" fill="#F4D58A" ${OL(3)}/>`;
+  s += `<path d="M420 430 L1580 430 L1640 570 L360 570Z" fill="#E8D8B0" ${OL(6)}/>` + bulbs(400, 420, 1220, 160);
+  s += `<text x="1000" y="490" text-anchor="middle" font-family="Anton" font-size="52" fill="${INK}">${o.line1 || 'MANHATTAN MELODRAMA'}</text><text x="1000" y="550" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#8E2A24">${o.line2 || 'CLARK GABLE'}</text>`;
+  s += `<rect x="440" y="570" width="1120" height="${hz - 570}" fill="#2A1A16" ${OL(4)}/>` + [520, 760, 1240, 1480].map(x => `<rect x="${x - 70}" y="610" width="140" height="${hz - 610}" fill="#5A3A2A" ${OL(4)}/><rect x="${x - 50}" y="630" width="100" height="${hz - 670}" fill="#E8A84A" opacity=".7"/>`).join('');
+  s += `<path d="M900 ${hz} V640 Q1000 590 1100 640 V${hz}Z" fill="#C9A24A" ${OL(4)}/><rect x="930" y="660" width="140" height="70" fill="#F4D58A" ${OL(3)}/>`;
   s += `<rect y="${hz}" width="1920" height="70" fill="#5A5654" ${OL(4)}/><rect y="${hz + 70}" width="1920" height="${1080 - hz - 70}" fill="#22252C"/>`;
   s += `<rect x="0" y="${hz}" width="340" height="70" fill="#3A3634"/>`;
   return s;
@@ -132,7 +132,7 @@ export const slab = (x, y, s = 1) => G(x, y, s, `<rect x="-420" y="-30" width="8
 
 // ---------- props ----------
 export const D = {
-  woodGun: (x, y, s = 1, rot = 0) => G(x, y, s, `<g transform="rotate(${rot})"><path d="M-20 -20 H190 V18 H40 L30 100 H-30 L-20 18Z" fill="#2A2420" ${OL(5)}/><path d="M-20 -20 H190 V-6 H-20Z" fill="#4A3E32"/><path d="M10 40 h20 M0 70 h20" stroke="#6A5440" stroke-width="4"/><circle cx="175" cy="-24" r="6" fill="#8A8A90"/><circle cx="150" cy="-24" r="6" fill="#8A8A90"/></g>`),
+  woodGun: (x, y, s = 1, rot = 0) => G(x, y, s, `<g transform="rotate(${rot})"><path d="M-20 -20 H190 V18 H40 L30 100 H-30 L-20 18Z" fill="#3E3228" ${OL(5)}/><path d="M-20 -20 H190 V-6 H-20Z" fill="#7A5E44"/><path d="M0 -2 Q60 6 120 -2 M-10 40 q10 20 0 40" stroke="#6A5038" stroke-width="3" fill="none"/><path d="M10 40 h20 M0 70 h20" stroke="#6A5440" stroke-width="4"/><circle cx="175" cy="-24" r="6" fill="#8A8A90"/><circle cx="150" cy="-24" r="6" fill="#8A8A90"/></g>`),
   tommy: (x, y, s = 1, rot = 0) => G(x, y, s, `<g transform="rotate(${rot})"><rect x="-200" y="-18" width="150" height="40" rx="8" fill="#6A4028" ${OL(4)}/><rect x="-60" y="-24" width="220" height="40" fill="#2A2A2E" ${OL(4)}/><rect x="150" y="-16" width="120" height="18" fill="#2A2A2E" ${OL(3)}/><circle cx="20" cy="40" r="44" fill="#2A2A2E" ${OL(4)}/><rect x="80" y="14" width="40" height="60" rx="8" fill="#6A4028" ${OL(3)}/></g>`),
   bat: (x, y, s = 1, rot = -30) => G(x, y, s, `<g transform="rotate(${rot})"><path d="M-12 0 L-26 -360 Q0 -390 26 -360 L12 0Z" fill="#D8B07A" ${OL(4)}/><rect x="-14" y="0" width="28" height="60" fill="#3A2A20" ${OL(3)}/></g>`),
   ball: (x, y, s = 1) => G(x, y, s, `<circle r="34" fill="#F6F2E6" ${OL(4)}/><path d="M-20 -26 Q-6 0 -20 26 M20 -26 Q6 0 20 26" stroke="#B8282A" stroke-width="4" fill="none"/>`),
