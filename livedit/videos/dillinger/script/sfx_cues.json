@@ -1,0 +1,377 @@
+[
+[
+"spend nine and a half years in prison",
+"mechanical-lock-heavy",
+0.4
+],
+[
+"with a gun made of wood",
+"cinematic-slam-big",
+0.3
+],
+[
+"Public Enemy Number One.",
+"cinematic-drum-big",
+0.2
+],
+[
+"Watch a gangster movie.",
+"whoosh-slow-soft",
+0
+],
+[
+"into a trap.",
+"boom-drop-soft",
+0.3
+],
+[
+"You're a baby in Indianapolis.",
+"appear-materialise",
+0.2
+],
+[
+"No gun.",
+"impact-light-firm",
+0.1
+],
+[
+"No gang.",
+"impact-light-firm",
+0.1
+],
+[
+"Not even a mother, for long.",
+"impact-medium-firm",
+0.3
+],
+[
+"your mother dies.",
+"bass-rumble-medium",
+0.1
+],
+[
+"Remember Audrey.",
+"whoosh-slow-soft",
+0
+],
+[
+"Spare the rod, and you spoil the child.",
+"impact-heavy-soft",
+0.2
+],
+[
+"At school, you fight.",
+"impact-medium-hard",
+0.3
+],
+[
+"you're arrested for stealing a car",
+"mechanical-lock-light",
+0.5
+],
+[
+"Baseball.",
+"impact-medium-firm",
+0.1
+],
+[
+"they call you Jackrabbit",
+"whoosh-fast-medium",
+0.2
+],
+[
+"Remember the Jackrabbit.",
+"whoosh-slow-soft",
+0
+],
+[
+"you join the Navy",
+"whoosh-medium-soft",
+0
+],
+[
+"And you just walk off. Gone.",
+"boom-hit-soft",
+0.5
+],
+[
+"An ex-convict named Ed Singleton.",
+"impact-light-firm",
+0.2
+],
+[
+"You hit him with a bolt",
+"impact-heavy-hard",
+0.3
+],
+[
+"Your gun goes off.",
+"cinematic-metal-big",
+0.1
+],
+[
+"about fifty dollars",
+"money-coin-drop",
+0.3
+],
+[
+"you're under arrest",
+"mechanical-lock-heavy",
+0.3
+],
+[
+"Confess. Plead guilty.",
+"impact-light-soft",
+0.1
+],
+[
+"ten to twenty years",
+"cinematic-slam-big",
+0.3
+],
+[
+"He gets two to fourteen.",
+"impact-medium-firm",
+0.3
+],
+[
+"Remember the advice.",
+"whoosh-slow-soft",
+0
+],
+[
+"the reformatory at Pendleton",
+"mechanical-lock-heavy",
+0.3
+],
+[
+"You keep your word.",
+"boom-hit-medium",
+0.2
+],
+[
+"It's a school.",
+"impact-medium-firm",
+0.1
+],
+[
+"Beryl divorces you.",
+"bass-rumble-short",
+0.2
+],
+[
+"Remember your teachers.",
+"whoosh-slow-soft",
+0
+],
+[
+"Quick pause.",
+"pop-medium-in",
+0
+],
+[
+"you're paroled",
+"mechanical-latch-heavy",
+0.2
+],
+[
+"she's already gone",
+"bass-rumble-medium",
+0.2
+],
+[
+"you rob your first bank",
+"cinematic-slam-big",
+0.3
+],
+[
+"ten men break out",
+"cinematic-drum-big",
+0.2
+],
+[
+"Pierpont shoots him.",
+"cinematic-metal-big",
+0.3
+],
+[
+"there's blood on it",
+"boom-drop-soft",
+0.2
+],
+[
+"bank after bank across the Midwest",
+"cinematic-drum-big",
+0.3
+],
+[
+"seventy-five thousand dollars",
+"money-coin-drop",
+0.4
+],
+[
+"Officer William O'Malley fires at you.",
+"cinematic-metal-big",
+0.6
+],
+[
+"The bullets hit your vest.",
+"impact-heavy-hard",
+0.2
+],
+[
+"O'Malley is shot and killed.",
+"boom-drop-medium",
+0.3
+],
+[
+"The hotel catches fire.",
+"cinematic-thunder-big",
+0
+],
+[
+"sees their faces",
+"impact-medium-firm",
+0.3
+],
+[
+"the whole gang is arrested",
+"mechanical-lock-heavy",
+0.3
+],
+[
+"like old friends",
+"mechanical-shutter-heavy",
+0
+],
+[
+"you pull out a pistol",
+"cinematic-slam-big",
+0.3
+],
+[
+"Nobody agrees.",
+"whoosh-slow-soft",
+0
+],
+[
+"without firing one shot",
+"mechanical-lock-heavy",
+0.2
+],
+[
+"The sheriff's own Ford.",
+"impact-medium-firm",
+0.2
+],
+[
+"That's a federal crime.",
+"cinematic-drum-big",
+0.2
+],
+[
+"agents knock on your door",
+"foley-wood-touch",
+0.4
+],
+[
+"You spray the hallway",
+"cinematic-metal-massive",
+0.2
+],
+[
+"Agents grab her.",
+"impact-medium-hard",
+0.1
+],
+[
+"You never see her again.",
+"bass-rumble-medium",
+0.2
+],
+[
+"Agents surround it in the dark.",
+"riser-2s-soft",
+0
+],
+[
+"an innocent man dies",
+"cinematic-metal-big",
+0
+],
+[
+"the Attorney General calls you",
+"cinematic-drum-big",
+0.3
+],
+[
+"Ten thousand dollars on your head.",
+"money-coin-drop",
+0.3
+],
+[
+"burns your fingertips with acid",
+"impact-heavy-soft",
+0.4
+],
+[
+"They grow back.",
+"whoosh-slow-soft",
+0.1
+],
+[
+"You, for her.",
+"boom-drop-soft",
+0.1
+],
+[
+"The signal.",
+"impact-light-firm",
+0.1
+],
+[
+"You see the agents.",
+"riser-1s-strong",
+0
+],
+[
+"run for the alley",
+"whoosh-fast-hard",
+0.2
+],
+[
+"Remember the Jackrabbit?",
+"whoosh-slow-soft",
+0
+],
+[
+"you're not fast enough",
+"cinematic-metal-massive",
+0.4
+],
+[
+"You're shot dead at thirty-one.",
+"boom-drop-strong",
+0.1
+],
+[
+"Remember Audrey?",
+"whoosh-slow-soft",
+0
+],
+[
+"She's the one who names you.",
+"bass-rumble-long",
+0.2
+],
+[
+"fourteen months of fame",
+"impact-medium-firm",
+0.3
+],
+[
+"Tell me in the comments.",
+"pop-medium-in",
+0.2
+]
+]
