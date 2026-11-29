@@ -139,8 +139,8 @@ export function cityHall(o = {}) { // Cleveland City Hall office: tall windows o
   s += `<rect x="1100" y="110" width="700" height="470" fill="${mode === 'night' ? '#1A2238' : '#9FC4DE'}" ${OL()}/>`;
   s += `<rect x="1100" y="${mode === 'night' ? 400 : 400}" width="700" height="180" fill="${mode === 'night' ? '#14304A' : '#3A7AA0'}"/><rect x="1100" y="396" width="700" height="8" fill="#FFF" opacity=".35"/>`;
   s += `<path d="M1333 110 V580 M1566 110 V580 M1100 340 H1800" ${OL(8)}/>`;
-  s += `<rect x="200" y="160" width="300" height="220" fill="#F4ECD6" ${OL()}/><text x="350" y="230" text-anchor="middle" font-family="Playfair" font-weight="900" font-size="30" fill="#3A2A20">CITY OF</text><text x="350" y="280" text-anchor="middle" font-family="Playfair" font-weight="900" font-size="36" fill="#3A2A20">CLEVELAND</text><path d="M260 320 H440" stroke="#8A7A64" stroke-width="4"/>`;
-  s += `<rect x="600" y="140" width="30" height="300" fill="#4A3A2A" ${OL(3)}/><path d="M630 150 H800 Q780 200 800 250 H630Z" fill="#2E4A8A" ${OL(4)}/>` + [0, 1, 2].map(k => `<path d="M630 ${165 + k * 30} H${790 - k * 6}" stroke="#F4ECD6" stroke-width="10"/>`).join('');
+  s += `<rect x="420" y="220" width="300" height="220" fill="#F4ECD6" ${OL()}/><text x="570" y="290" text-anchor="middle" font-family="Playfair" font-weight="900" font-size="30" fill="#3A2A20">CITY OF</text><text x="570" y="340" text-anchor="middle" font-family="Playfair" font-weight="900" font-size="36" fill="#3A2A20">CLEVELAND</text><path d="M480 380 H660" stroke="#8A7A64" stroke-width="4"/>`;
+  s += `<rect x="820" y="140" width="30" height="300" fill="#4A3A2A" ${OL(3)}/><path d="M850 150 H1020 Q1000 200 1020 250 H850Z" fill="#2E4A8A" ${OL(4)}/>` + [0, 1, 2].map(k => `<path d="M850 ${165 + k * 30} H${1010 - k * 6}" stroke="#F4ECD6" stroke-width="10"/>`).join('');
   s += floor(hz, '#4A3424');
   return s;
 }
