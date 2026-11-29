@@ -89,9 +89,12 @@
     {
       "subject": "Eliot Ness",
       "slug": "ness",
-      "status": "rendering",
+      "status": "scheduled",
       "claimed_at": "2026-11-29T07:48:00Z",
-      "run": "A"
+      "run": "A",
+      "video_id": "NPY9FSNnqJg",
+      "publish_at": "2026-12-01T00:00:00Z",
+      "thumb": "inhouse"
     }
   ]
 }

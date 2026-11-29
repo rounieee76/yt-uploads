@@ -87,13 +87,13 @@ Sensitive, not yet: Stalin, JFK. Skip: living people (Ronaldo, Messi, Tyson, Gog
 13. People openly say "vibecoded / which AI?". The art has to look hand-made and consistent; don't claim "all original" if it isn't.
 
 ## 3. Our queue (real people, myths and legends; nobody owns them)
-Made (see livedit/schedule.json for publish slots): Genghis Khan · Al Capone · Miyamoto Musashi · Jesse James · King Leonidas · Blackbeard · Hassan-i Sabbah · Lucky Luciano · John Dillinger
+Made (see livedit/schedule.json for publish slots): Genghis Khan · Al Capone · Miyamoto Musashi · Jesse James · King Leonidas · Blackbeard · Hassan-i Sabbah · Lucky Luciano · John Dillinger · Eliot Ness
 Next, in order, re-ranked by demand 2026-11-29 (claim in livedit/schedule.json before starting):
 1. ~~**Blackbeard**~~ MADE (b82eWqPWf4Y, publishes Nov 29 00:00 UTC)
 2. ~~**Hassan-i Sabbah**~~ MADE (1QYvNEo2sSE, publishes Nov 29 13:00 UTC)
 3. ~~**Lucky Luciano**~~ MADE (Emj62IQzUAQ, publishes Nov 30 00:00 UTC; new mob.mjs kit)
 4. ~~**John Dillinger**~~ MADE (usTXT3WF4oE, publishes Nov 30 13:00 UTC; new dill.mjs kit)
-5. **Eliot Ness**, the lawman who chased Capone (closest real answer to Leon, ~67 this read, up from ~52; Capone kit)
+5. ~~**Eliot Ness**~~ MADE (NPY9FSNnqJg, publishes Dec 1 00:00 UTC = Nov 30 7 PM ET; new ness.mjs kit)
 6. **Sō Sukekuni**, the real samurai of Tsushima 1274 (Jin Sakai ~53 this read, 342 likes all-time; Mongol series with Genghis; sources are thin: if there is not enough for a whole life, make Napoleon instead and drop this to after Hercules)
 6b. **Napoleon**, asked directly
 7. **Hercules**, myth (Greek kit exists)
