@@ -95,6 +95,14 @@
       "video_id": "NPY9FSNnqJg",
       "publish_at": "2026-12-01T00:00:00Z",
       "thumb": "inhouse"
+    },
+    {
+      "subject": "Witold Pilecki",
+      "slug": "pilecki",
+      "status": "claimed",
+      "claimed_at": "2026-11-29T14:40:00Z",
+      "run": "main-session",
+      "publish": "public-on-finish"
     }
   ]
 }
