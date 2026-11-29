@@ -111,9 +111,12 @@
     {
       "subject": "Bumpy Johnson",
       "slug": "bumpy",
-      "status": "rendering",
+      "status": "scheduled",
       "claimed_at": "2026-11-29T19:48:28Z",
-      "run": "B"
+      "run": "B",
+      "video_id": "wF3zHQcttQc",
+      "publish_at": "2026-12-01T13:00:00Z",
+      "thumb": "inhouse"
     }
   ]
 }
