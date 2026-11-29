@@ -107,6 +107,13 @@
       "short_id": "i7UDyBVHyxQ",
       "published_at": "2026-11-29T15:34:13Z",
       "thumb": "chatgpt"
+    },
+    {
+      "subject": "Bumpy Johnson",
+      "slug": "bumpy",
+      "status": "claimed",
+      "claimed_at": "2026-11-29T19:48:28Z",
+      "run": "B"
     }
   ]
 }
