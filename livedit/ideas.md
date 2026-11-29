@@ -88,7 +88,19 @@ Sensitive, not yet: Stalin, JFK. Skip: living people (Ronaldo, Messi, Tyson, Gog
 
 ## 3. Our queue (real people, myths and legends; nobody owns them)
 Made (see livedit/schedule.json for publish slots): Genghis Khan · Al Capone · Miyamoto Musashi · Jesse James · King Leonidas · Blackbeard · Hassan-i Sabbah · Lucky Luciano · John Dillinger · Eliot Ness
-Next, in order, re-ranked by demand 2026-11-29 (claim in livedit/schedule.json before starting):
+Next, in order — OWNER'S ORDER 2026-11-29: remake Born in Lore's videos from most-viewed to least, as the REAL person/legend behind each game character (never the game character). Follow livedit/SCRIPT_RULES.md beat by beat (his formula) and copy his packaging (title pattern, split AGE 0 thumbnail, hook). Each video is PUBLISHED PUBLIC as soon as it is finished (owner's request) — no scheduled slot. Also cut a 45–55 s #shorts from each and publish it public too.
+A1. **Witold Pilecki** (his Ghost, 5.6M) — volunteered INTO Auschwitz, escaped, Warsaw Uprising, executed 1948. Title: "What If You Were Born as Witold Pilecki? | The Man Who Broke Into Auschwitz"
+A2. **Bumpy Johnson** (his CJ, 2.3M) — Harlem's street king
+A3. **Hercules** (his Kratos, 1.45M) — myth; Greek kit exists
+A4. **Audie Murphy** (his Master Chief, 1.34M) — most decorated US soldier of WWII
+A5. **Butch Cassidy** (his Arthur Morgan, 594K) — the Wild Bunch; west kit exists
+A6. **Cesare Borgia** (his Ezio, 541K; Hassan-i Sabbah already made) — Renaissance Italy
+A7. **Pablo Escobar** (his Tommy Vercetti, 511K)
+A8. **Pat Garrett** (his John Marston, 398K) — hunted his friend Billy the Kid
+A9. **Gilgamesh** (his Doom Slayer, 236K) — myth; walks into the underworld
+A10. **Beowulf** (his Geralt, 51K) — legend
+After A10, continue with the list below.
+Older list:
 1. ~~**Blackbeard**~~ MADE (b82eWqPWf4Y, publishes Nov 29 00:00 UTC)
 2. ~~**Hassan-i Sabbah**~~ MADE (1QYvNEo2sSE, publishes Nov 29 13:00 UTC)
 3. ~~**Lucky Luciano**~~ MADE (Emj62IQzUAQ, publishes Nov 30 00:00 UTC; new mob.mjs kit)
