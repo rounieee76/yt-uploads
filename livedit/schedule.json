@@ -99,10 +99,14 @@
     {
       "subject": "Witold Pilecki",
       "slug": "pilecki",
-      "status": "claimed",
+      "status": "public",
       "claimed_at": "2026-11-29T14:40:00Z",
       "run": "main-session",
-      "publish": "public-on-finish"
+      "publish": "public-on-finish",
+      "video_id": "mo4lK1rfm_E",
+      "short_id": "i7UDyBVHyxQ",
+      "published_at": "2026-11-29T15:34:13Z",
+      "thumb": "chatgpt"
     }
   ]
 }

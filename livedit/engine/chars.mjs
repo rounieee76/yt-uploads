@@ -103,6 +103,9 @@ function hat(o, r) {
     case 'straw': return `<g transform="translate(0 ${-r * 0.62})"><ellipse cx="0" cy="0" rx="${r * 1.5}" ry="${r * 0.28}" fill="${c}" ${OL()}/><path d="M${-r * 0.8} 0 L${-r * 0.75} ${-r * 0.6} L${r * 0.75} ${-r * 0.6} L${r * 0.8} 0Z" fill="${c}" ${OL()}/><rect x="${-r * 0.8}" y="${-r * 0.22}" width="${r * 1.6}" height="${r * 0.18}" fill="#7A2E22"/></g>`;
     case 'tricorn': { const tr = o.hatTrim; return `<g transform="translate(0 ${-r * 0.6})"><path d="M${-r * 0.82} ${-r * 0.05} Q${-r * 0.88} ${-r * 0.88} 0 ${-r * 0.92} Q${r * 0.88} ${-r * 0.88} ${r * 0.82} ${-r * 0.05}Z" fill="${c}" ${OL()}/><path d="M${-r * 1.45} ${-r * 0.4} Q${-r * 1.05} ${r * 0.06} 0 ${r * 0.24} Q${r * 1.05} ${r * 0.06} ${r * 1.45} ${-r * 0.4} Q${r * 1.0} ${-r * 0.3} 0 ${-r * 0.16} Q${-r * 1.0} ${-r * 0.3} ${-r * 1.45} ${-r * 0.4}Z" fill="${shade(c, -0.08)}" ${OL()}/>${tr ? `<path d="M${-r * 1.38} ${-r * 0.36} Q${-r * 1.0} ${r * 0.03} 0 ${r * 0.17} Q${r * 1.0} ${r * 0.03} ${r * 1.38} ${-r * 0.36}" fill="none" stroke="${tr}" stroke-width="${r * 0.08}"/>` : ''}<path d="M${-r * 0.5} ${-r * 0.62} Q${-r * 0.2} ${-r * 0.8} ${r * 0.1} ${-r * 0.78}" fill="none" stroke="${shade(c, 0.25)}" stroke-width="${r * 0.06}" stroke-linecap="round"/></g>`; }
     case 'bandana': return `<path d="M${-r * 1.04} ${-r * 0.22} Q${-r * 1.08} ${-r * 1.14} 0 ${-r * 1.16} Q${r * 1.08} ${-r * 1.14} ${r * 1.04} ${-r * 0.22} Q0 ${-r * 0.58} ${-r * 1.04} ${-r * 0.22}Z" fill="${c}" ${OL()}/><path d="M${r * 0.98} ${-r * 0.34} q${r * 0.42} ${r * 0.06} ${r * 0.52} ${r * 0.52} l${-r * 0.22} ${r * 0.02} Z M${r * 0.98} ${-r * 0.34} q${r * 0.5} ${-r * 0.1} ${r * 0.66} ${r * 0.22} l${-r * 0.22} ${r * 0.08}Z" fill="${c}" ${OL(3.5)}/>` + [[-0.5, -0.8], [0.1, -0.95], [0.6, -0.7], [-0.15, -0.6]].map(([dx, dy]) => `<circle cx="${r * dx}" cy="${r * dy}" r="${r * 0.07}" fill="#F3EEE2" opacity=".8"/>`).join('');
+    case 'rogatywka': return `<g transform="translate(0 ${-r * 0.62})"><path d="M${-r * 0.92} ${r * 0.12} L${-r * 0.98} ${-r * 0.45} L${-r * 1.18} ${-r * 0.72} L${r * 0.2} ${-r * 0.82} L${r * 1.2} ${-r * 0.66} L${r * 0.98} ${-r * 0.45} L${r * 0.92} ${r * 0.12}Z" fill="${c}" ${OL()}/><path d="M${-r * 0.98} ${-r * 0.45} L${r * 0.98} ${-r * 0.45}" stroke="${shade(c, -0.25)}" stroke-width="${r * 0.05}"/><rect x="${-r * 0.95}" y="${-r * 0.1}" width="${r * 1.9}" height="${r * 0.2}" fill="${o.bandColor || '#2A2A2E'}" ${OL(3)}/><path d="M${-r * 0.75} ${r * 0.1} Q0 ${r * 0.42} ${r * 0.85} ${r * 0.12} Z" fill="${INK}"/><path d="M${-r * 0.12} ${-r * 0.42} l${r * 0.12} ${-r * 0.16} l${r * 0.12} ${r * 0.16} l${-r * 0.12} ${r * 0.14}Z" fill="#C9C4BC" ${OL(2.5)}/></g>`;
+    case 'stahl': return `<g transform="translate(0 ${-r * 0.3})"><path d="M${-r * 1.22} ${r * 0.62} Q${-r * 1.28} ${r * 0.2} ${-r * 1.08} ${r * 0.1} Q${-r * 1.15} ${-r * 1.15} 0 ${-r * 1.2} Q${r * 1.15} ${-r * 1.15} ${r * 1.08} ${r * 0.1} Q${r * 1.28} ${r * 0.2} ${r * 1.22} ${r * 0.62} L${r * 0.9} ${r * 0.5} Q0 ${r * 0.28} ${-r * 0.9} ${r * 0.5}Z" fill="${c}" ${OL()}/><path d="M${-r * 0.6} ${-r * 0.85} Q${-r * 0.3} ${-r * 1.02} ${r * 0.05} ${-r * 1.02}" fill="none" stroke="${shade(c, 0.3)}" stroke-width="${r * 0.07}" stroke-linecap="round"/></g>`;
+    case 'peaked': return `<g transform="translate(0 ${-r * 0.62})"><path d="M${-r * 0.95} ${r * 0.12} L${-r * 1.15} ${-r * 0.42} Q0 ${-r * 0.78} ${r * 1.15} ${-r * 0.42} L${r * 0.95} ${r * 0.12}Z" fill="${c}" ${OL()}/><rect x="${-r * 0.95}" y="${-r * 0.08}" width="${r * 1.9}" height="${r * 0.2}" fill="${o.bandColor || '#8E2A24'}" ${OL(3)}/><path d="M${-r * 0.8} ${r * 0.12} Q0 ${r * 0.45} ${r * 0.9} ${r * 0.14}Z" fill="${INK}"/></g>`;
     case 'prisoncap': return `<g transform="translate(0 ${-r * 0.62})"><path d="M${-r * 0.95} ${r * 0.1} Q${-r * 1.0} ${-r * 0.55} 0 ${-r * 0.6} Q${r * 1.0} ${-r * 0.55} ${r * 0.95} ${r * 0.1}Z" fill="${c}" ${OL()}/></g>`;
     case 'turban': { const d = shade(c, -0.22); return `<g transform="translate(0 ${-r * 0.5})">${o.turbanTail ? `<path d="M${r * 0.85} ${-r * 0.05} Q${r * 1.35} ${r * 0.6} ${r * 1.05} ${r * 1.45}" fill="none" stroke="${INK}" stroke-width="${r * 0.42}" stroke-linecap="round"/><path d="M${r * 0.85} ${-r * 0.05} Q${r * 1.35} ${r * 0.6} ${r * 1.05} ${r * 1.45}" fill="none" stroke="${d}" stroke-width="${r * 0.3}" stroke-linecap="round"/>` : ''}<path d="M${-r * 1.1} ${r * 0.08} Q${-r * 1.32} ${-r * 0.95} 0 ${-r * 1.08} Q${r * 1.32} ${-r * 0.95} ${r * 1.1} ${r * 0.08} Q0 ${-r * 0.22} ${-r * 1.1} ${r * 0.08}Z" fill="${c}" ${OL()}/><path d="M${-r * 1.08} ${-r * 0.18} Q${-r * 0.2} ${-r * 0.75} ${r * 1.12} ${-r * 0.42}" fill="none" stroke="${d}" stroke-width="${r * 0.08}" stroke-linecap="round"/><path d="M${-r * 0.95} ${-r * 0.52} Q${r * 0.1} ${-r * 1.02} ${r * 1.02} ${-r * 0.7}" fill="none" stroke="${d}" stroke-width="${r * 0.07}" stroke-linecap="round"/><path d="M${-r * 0.5} ${-r * 0.88} Q${-r * 0.2} ${-r * 0.98} ${r * 0.15} ${-r * 0.97}" fill="none" stroke="${shade(c, 0.3)}" stroke-width="${r * 0.06}" stroke-linecap="round"/>${o.hatTrim ? `<circle cx="0" cy="${-r * 0.42}" r="${r * 0.12}" fill="${o.hatTrim}" ${OL(3)}/>` : ''}</g>`; }
     case 'helmSpike': { const m = '#9AA0A8'; return `<path d="M${-r * 1.02} ${-r * 0.1} L${-r * 1.08} ${r * 0.85} Q${-r * 0.8} ${r * 0.95} ${-r * 0.7} ${r * 0.6} L${-r * 0.8} ${-r * 0.05}Z M${r * 1.02} ${-r * 0.1} L${r * 1.08} ${r * 0.85} Q${r * 0.8} ${r * 0.95} ${r * 0.7} ${r * 0.6} L${r * 0.8} ${-r * 0.05}Z" fill="#7A7E86" ${OL(4)}/><g transform="translate(0 ${-r * 0.3})"><path d="M${-r * 1.06} ${r * 0.1} Q${-r * 1.0} ${-r * 0.75} 0 ${-r * 1.25} Q${r * 1.0} ${-r * 0.75} ${r * 1.06} ${r * 0.1}Z" fill="${c === '#9B9AA0' ? m : c}" ${OL()}/><rect x="${-r * 1.08}" y="${-r * 0.06}" width="${r * 2.16}" height="${r * 0.2}" fill="#C9A24A" ${OL(3)}/><path d="M0 ${-r * 1.25} V${-r * 1.6}" stroke="${INK}" stroke-width="${r * 0.12}" stroke-linecap="round"/><path d="M${-r * 0.5} ${-r * 0.75} Q${-r * 0.3} ${-r * 0.95} ${-r * 0.05} ${-r * 1.05}" fill="none" stroke="#E9ECF0" stroke-width="${r * 0.07}" stroke-linecap="round" opacity=".7"/></g>`; }
@@ -197,9 +200,14 @@ const OUTFIT = {
   merchant: { top: '#8A5A2A', legs: '#5A4A3A', shoes: '#3A2418', kimono: true, inner: '#E9DCC0', obi: '#3A2A1E', long: true },
   womanRobe: { top: '#7A4A5A', legs: '#7A4A5A', shoes: '#3A2418', dress: true, collar: '#E9DCC0' },
   kidRobe: { top: '#C9B48A', legs: '#C9B48A', shoes: '#6A4A2A', long: true, dress: true, kimono: true, inner: '#E9E2D2', obi: '#6A4A2A' },
+  uhlan: { top: '#6E7252', legs: '#5E6246', shoes: '#1E1612', buttons: '#C9A24A', belt: '#5A3A22', long: false },
+  camp: { top: '#C4C6C2', legs: '#C4C6C2', shoes: '#4A3A2A', stripes: '#3A4870', stripeW: 13, number: true },
+  guard: { top: '#64685E', legs: '#575B52', shoes: '#141010', buttons: '#8A8E86', belt: '#1E1612' },
+  insurgent: { top: '#5E5A4A', legs: '#4A4638', shoes: '#2A1A14', buttons: '#6A6A5A', belt: '#3A2A1E', armband: true },
+  secpol: { top: '#5E6248', legs: '#3E4A6A', shoes: '#141010', buttons: '#C9A24A', belt: '#3A2A1E' },
   kidK: { top: '#5A6A4A', legs: '#4A4A3A', shoes: '#9A8A6A', kimono: true, inner: '#E9E2D2', hakama: true, obi: '#3A2E22' },
 };
-function stripes(id, col, w = 14) { return `<pattern id="${id}" width="${w}" height="10" patternUnits="userSpaceOnUse"><rect width="${w}" height="10" fill="none"/><rect x="${w / 2}" width="2" height="10" fill="${col}" opacity=".55"/></pattern>`; }
+function stripes(id, col, w = 14, sw = 2, op = 0.55) { return `<pattern id="${id}" width="${w}" height="10" patternUnits="userSpaceOnUse"><rect width="${w}" height="10" fill="none"/><rect x="${w / 2}" width="${sw}" height="10" fill="${col}" opacity="${op}"/></pattern>`; }
 
 function limb(x1, y1, len, ang, w, col, end) { // ang in deg, 0 = down
   const a = ang * Math.PI / 180, x2 = x1 + Math.sin(a) * len, y2 = y1 + Math.cos(a) * len;
@@ -209,7 +217,7 @@ const POSES = { // [leftArm, rightArm] angles (0 down, + toward character's left
   stand: [[12, 0], [-12, 0]], hips: [[40, -70], [-40, 70]], point: [[12, 0], [-100, 0]], wave: [[12, 0], [-150, 20]],
   hold: [[-35, -60], [35, 60]], cross: [[30, 0], [-30, 0]], cigar: [[12, 0], [-150, -95]], up: [[150, 0], [-150, 0]],
   shrug: [[60, -40], [-60, 40]], reach: [[-80, 0], [-95, 0]], hand_face: [[12, 0], [-160, -110]], pockets: [[8, 0], [-8, 0]],
-  fist: [[12, 0], [-40, -30]], sit: [[-20, -50], [20, 50]], hug: [[-50, -70], [50, 70]], mop: [[-25, -40], [-10, -55]],
+  fist: [[12, 0], [-40, -30]], run: [[-45, -70], [55, 50]], sit: [[-20, -50], [20, 50]], hug: [[-50, -70], [50, 70]], mop: [[-25, -40], [-10, -55]],
 };
 export function body(o) {
   const H = o.h, k = o.age === 'kid' ? 'kid' : o.age === 'teen' ? 'teen' : 'adult';
@@ -223,7 +231,7 @@ export function body(o) {
   const legW = r * (k === 'kid' ? 0.34 : 0.38) * (o.heavy ? 1.15 : 1);
   const pid = `st${++UID}`;
   let defs = '', s = '';
-  if (of.stripes) defs += stripes(pid, of.stripes);
+  if (of.stripes) defs += of.stripeW ? stripes(pid, of.stripes, of.stripeW * 2, of.stripeW, 0.95) : stripes(pid, of.stripes);
   const pose = o.pose || 'stand';
   const [la, ra] = POSES[pose] || POSES.stand;
   const sitting = pose === 'sit' || o.sit;
@@ -246,7 +254,7 @@ export function body(o) {
         const L = limb(x, hipY, legLen - legW * 0.5, sx * spread, legW, of.bareLegs ? o.skinColor : of.shorts ? (of.socks || SKIN.olive) : of.legs);
         s += L.s;
         if (of.shorts) s += `<path d="M${x - legW * 0.75} ${hipY - 4} L${x + legW * 0.75} ${hipY - 4} L${x + legW * 0.8} ${hipY + legLen * 0.38} L${x - legW * 0.8} ${hipY + legLen * 0.38}Z" fill="${of.legs}" ${OL(4)}/>`;
-        if (of.stripes && o.outfit === 'pajamas') s += `<path d="M${x} ${hipY} L${L.x2} ${L.y2}" stroke="${of.stripes}" stroke-width="${legW * 0.18}" opacity=".7"/>`;
+        if (of.stripes && (o.outfit === 'pajamas' || of.stripeW)) s += `<path d="M${x} ${hipY} L${L.x2} ${L.y2}" stroke="${of.stripes}" stroke-width="${legW * 0.18}" opacity=".7"/>`;
         s += `<ellipse cx="${L.x2 + sx * legW * 0.25}" cy="${-legW * 0.28}" rx="${legW * 0.85}" ry="${legW * 0.42}" fill="${of.shoes}" ${OL(4)}/>`;
       }
     }
@@ -294,6 +302,7 @@ export function body(o) {
   if (of.apronLong) t += `<rect x="${-hipW * 0.8}" y="${hipY - r * 0.2}" width="${hipW * 1.6}" height="${r * 2}" fill="${of.apronLong}"/>`;
   if (of.buttons) t += [0, 1, 2, 3].map(i => `<circle cx="0" cy="${tTop + r * (0.4 + i * 0.45)}" r="${r * 0.07}" fill="${of.buttons}"/>`).join('') + `<rect x="${-hipW}" y="${hipY - r * 0.25}" width="${hipW * 2}" height="${r * 0.22}" fill="${of.belt}"/>`;
   if (of.number) t += `<rect x="${shoulderW * 0.15}" y="${tTop + r * 0.55}" width="${r * 0.75}" height="${r * 0.42}" fill="#F3EEE2" stroke="${INK}" stroke-width="3"/><text x="${shoulderW * 0.15 + r * 0.375}" y="${tTop + r * 0.88}" font-family="Oswald" font-weight="700" font-size="${r * 0.34}" text-anchor="middle" fill="${INK}">${o.number || '85'}</text>`;
+  if (of.armband) t += `<rect x="${-shoulderW * 1.02}" y="${tTop + r * 0.5}" width="${shoulderW * 0.42}" height="${r * 0.16}" fill="#F3EEE2" stroke="${INK}" stroke-width="3"/><rect x="${-shoulderW * 1.02}" y="${tTop + r * 0.66}" width="${shoulderW * 0.42}" height="${r * 0.16}" fill="#C9302A" stroke="${INK}" stroke-width="3"/>`;
   if (of.collar) t += `<path d="M${-shoulderW * 0.5} ${tTop} Q0 ${tTop + r * 0.5} ${shoulderW * 0.5} ${tTop}" fill="${of.collar}" stroke="${INK}" stroke-width="3"/>`;
   if (o.outfit === 'pajamas') t += `<path d="M0 ${tTop} L0 ${tBot}" stroke="${INK}" stroke-width="3"/>`;
   if (of.collarV) t += `<path d="M${-shoulderW * 0.4} ${tTop} L0 ${tTop + r * 0.9} L${shoulderW * 0.4} ${tTop}Z" fill="${of.collarV}"/><path d="M${-shoulderW * 0.4} ${tTop} L${-shoulderW * 0.25} ${tBot} M${shoulderW * 0.4} ${tTop} L${shoulderW * 0.25} ${tBot}" stroke="${shade(of.top, 0.25)}" stroke-width="5"/>`;
