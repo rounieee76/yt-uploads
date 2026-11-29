@@ -17,4 +17,4 @@
 - DESCRIPTION: flash-forward paragraph in 2nd person; one line listing story beats; question + "Who should be born
   next? Tell me in the comments."; chapters; sources; "All illustrations, animation and music are original."
 - TAGS: name, name + backstory/story/life, era terms, key people, "what if you were born as".
-- WHAT WINS (packaging tests on Lived It videos): none judged yet. As of Nov 28 07:45 UTC no video is 48 h old (Genghis reaches it Nov 28 16:28 UTC); no changes made, no experiments open.
+- WHAT WINS (packaging tests on Lived It videos): none judged yet. Open (Nov 29): exp-005 Genghis and exp-006 Capone switched to "Live <Name>'s Entire Life in 10 Minutes" (reach problem: 28 and 12 views at 63 h / 56 h). Check Dec 2 against Musashi / Jesse / Leonidas, which keep the "What If You Were Born as" title. Only use "in 10 Minutes" when the video really runs about 9–11 min.

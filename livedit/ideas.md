@@ -1,4 +1,4 @@
-# Lived It: video ideas from Born in Lore comments (updated 2026-11-28)
+# Lived It: video ideas from Born in Lore comments (updated 2026-11-29)
 Source: **every video** on Born in Lore (UCBV6H_ZzQHW8O1h7NoiaW_w). That covers 9 long videos and 1 Short:
 Witcher, the Short, Ezio, Arthur Morgan, Kratos, Master Chief, CJ, Ghost, John Marston and Tommy Vercetti.
 For each long video we read the 100 most-liked and the 100 newest comments, about 1,900 comments in total.
@@ -9,8 +9,19 @@ Coverage limit: the YouTube API (through Zapier) hides page tokens, so older com
 ## 0. Born in Lore watch (daily snapshot)
 | date | subs | newest upload | views of newest 3 | notes |
 |---|---|---|---|---|
+| 2026-11-29 | 58.1K, 12 videos, 12.83M total views | Doom Slayer (Nov 27) — **no new upload since** | Doom 218K (2.96K likes, 684 comments) · Doom Short 3.9K · Tommy 502K | Doom 131K→218K in a day (+87K) — still fast. Titles/thumbnails unchanged since last run. Ghost 5.55M, CJ 2.30M, Kratos 1.44M, Master Chief 1.33M, Arthur 590K, Ezio 537K, Marston 394K, Witcher 50K. |
 | 2026-11-28 | 55.3K, 12 videos, 12.12M total views | **Doom Slayer (Nov 27 12:30 UTC)** + its 49 s Short (Nov 27 13:00) | Doom 131K in ~19 h · Doom Short 2.6K · Tommy 468K | NEW TITLE PATTERN on Doom: "Live the Doom Slayer's Entire Life in 10 Minutes" (no "What If You Were Born as", no "\| Game"). **NEW ART STYLE** (more 3D-looking): his pinned comment says "hundreds of copycat channels have been ripping off our stuff" so he moved away from the flat 2D look. First Short that links the full video in the description. Description now pitches channel memberships. Ghost 5.26M, CJ 2.21M, Kratos ?, Master Chief 1.30M, Arthur 569K, Ezio 516K, Marston 373K. |
 | 2026-11-27 | 52.1K, 10 videos, 11.41M total views | Tommy Vercetti (Nov 22) — no new upload in 5 days | Tommy 430K · Marston 344K · Ghost Short 22K | Ghost 4.93M, CJ 2.12M, Kratos 1.38M, Master Chief 1.25M, Arthur 546K, Ezio 494K, Witcher 45K. Title pattern unchanged ("What If You Were Born as X? \| Game"). |
+
+### 2026-11-29 comment read (top 100 by relevance: Doom Slayer, Tommy, Doom Short; likes summed)
+Trevor ~125 · Niko Bellic ~91 · Michael De Santa ~78 · Vito Scaletta 67 · Leon ~67 · Jin Sakai ~53 · Claude (GTA III) ~52 · Agent 47 ~34 ·
+Captain Price ~13 · Franklin 9 · Shadow (Shadow Fight) 6 · Gordon Freeman 5 · Dexter 4 · Aiden Pearce 4 · Nathan Drake 4 · Max Payne 3 · GTA VI Jason/Lucia ~3 · Stalin 2.
+New this read: Kadash Vanderland, Ajay Ghale, Kyle Crane, Courier 6, Hollow Knight, Ethan Winters, Jimmy Hopkins, Alex Mercer, Makarov, Scorpion (all IP). Paul McCartney (1, real but living → skip). Tony Montana (fictional; real drug lords too recent/sensitive → skip).
+Can we make it? Trevor → no; real: Al Capone (made). Niko / Vito → no; real: Lucky Luciano (made, public Nov 30 00:00Z). Michael → no; real: John Dillinger (made, Nov 30 13:00Z).
+Leon → no; real: **Eliot Ness** (queue #1). Jin Sakai → no; real: **Sō Sukekuni** (queue #2). Agent 47 → Hassan-i Sabbah (made, public today 13:00Z). Captain Price → Paddy Mayne.
+Praise: "holy animation upgrade", "the new 3D style looks so good", a Russian viewer: "the whole Doom plot without losing details in just 10 minutes" (the "in 10 minutes" promise is what they repeat back). Rabbit callback timestamped again (01:50 → 02:22 → 08:44). Turkish, Persian and Hindi-dub viewers thank him for dubs.
+Complaints: "the old style is better", "pls come back with the old animation"; accuracy nitpicks in Portuguese (Slayer's family left out), Spanish (who revived him) and English (forgot the brass knuckles). Accuracy keeps getting checked.
+Our own videos (Genghis, Capone, Musashi, Jesse James, Leonidas, Blackbeard): 0 comments, no "who next" requests yet.
 
 ### 2026-11-28 comment read (top 100 by relevance: Doom Slayer, Doom Short, Tommy; likes summed)
 Trevor ~122 · Niko Bellic ~78 · Michael De Santa ~73 · Vito Scaletta 65 · Leon ~52 · Claude (GTA III) ~51 · Jin Sakai ~49 · Agent 47 ~34 ·
@@ -77,14 +88,14 @@ Sensitive, not yet: Stalin, JFK. Skip: living people (Ronaldo, Messi, Tyson, Gog
 
 ## 3. Our queue (real people, myths and legends; nobody owns them)
 Made (see livedit/schedule.json for publish slots): Genghis Khan · Al Capone · Miyamoto Musashi · Jesse James · King Leonidas · Blackbeard · Hassan-i Sabbah · Lucky Luciano · John Dillinger
-Next, in order, re-ranked by demand 2026-11-28 (claim in livedit/schedule.json before starting):
+Next, in order, re-ranked by demand 2026-11-29 (claim in livedit/schedule.json before starting):
 1. ~~**Blackbeard**~~ MADE (b82eWqPWf4Y, publishes Nov 29 00:00 UTC)
 2. ~~**Hassan-i Sabbah**~~ MADE (1QYvNEo2sSE, publishes Nov 29 13:00 UTC)
 3. ~~**Lucky Luciano**~~ MADE (Emj62IQzUAQ, publishes Nov 30 00:00 UTC; new mob.mjs kit)
 4. ~~**John Dillinger**~~ MADE (usTXT3WF4oE, publishes Nov 30 13:00 UTC; new dill.mjs kit)
-5. **Eliot Ness**, the lawman who chased Capone (closest real answer to Leon, ~52 this read; Capone kit)
-6. **Napoleon**, asked directly
-6b. **Sō Sukekuni**, the real samurai of Tsushima 1274 (Jin Sakai ~49 this read, 342 likes all-time; Mongol series with Genghis; check sources first)
+5. **Eliot Ness**, the lawman who chased Capone (closest real answer to Leon, ~67 this read, up from ~52; Capone kit)
+6. **Sō Sukekuni**, the real samurai of Tsushima 1274 (Jin Sakai ~53 this read, 342 likes all-time; Mongol series with Genghis; sources are thin: if there is not enough for a whole life, make Napoleon instead and drop this to after Hercules)
+6b. **Napoleon**, asked directly
 7. **Hercules**, myth (Greek kit exists)
 8. **Sun Wukong**, asked 3 times (myth)
 9. **Billy the Kid**, Wild West part 2 (west kit exists)

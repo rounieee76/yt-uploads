@@ -17,7 +17,7 @@
   Until a light-gray one beats 4% on 1,000+ impressions, default to the hit's style: photo scene, high contrast, a 2-4 word question or claim.
 
 # Lived It (new format, since Nov 26 2026) — measurements
-Old Money Encode videos above are private on purpose; their experiments (exp-001..004) can no longer be judged on public reach.
+Old Money Encode videos: the owner says they are meant to be private, BUT on 2026-11-29 the API shows 4 of them PUBLIC: DjbxaXK8hcw (6,227 views), syucMyOk2dE (267), UPrz3aBKHPk (34) and U0zRiFwix_8 (Advance Auto Parts, went public Nov 28 08:38Z, 20 views). Private: XQGpftHCcCg, _DMac623hvI. The review task never changes their privacy; owner was told.
 | date (UTC) | video | age | views | likes | comments | impressions / CTR | note |
 |---|---|---|---|---|---|---|---|
 | 2026-11-27 07:45 | Genghis Khan (amLt4aU1bYo) | 15 h | 6 | 1 | 0 | n/a (no Studio browser this run) | Analytics API empty (≈2-day lag) |
@@ -27,3 +27,10 @@ Old Money Encode videos above are private on purpose; their experiments (exp-001
 | 2026-11-28 07:45 | Miyamoto Musashi (EfuDs5yDhh8) | 19 h | 1 | 0 | 0 | n/a | too new |
 | 2026-11-28 07:45 | Jesse James (waDoCElmsSE) | 8 h | 0 | 0 | 0 | n/a | too new |
 Channel 2026-11-28: 20 subscribers, 6 public videos. Leonidas goes public Nov 28 13:00 UTC, Blackbeard Nov 29 00:00, Hassan-i Sabbah Nov 29 13:00.
+| 2026-11-29 07:45 | Genghis Khan (amLt4aU1bYo) | 63 h | 28 | 2 | 0 | n/a (no browser this run) | +7/day, slowing; API to Nov 26: Suggested 4, Browse 3, Search 2, avg 24.7% viewed. Reach problem → TITLE changed (exp-005) |
+| 2026-11-29 07:45 | Al Capone (Go3wvmMfxZQ) | 56 h | 12 | 0 | 0 | n/a | +2/day, flat. Reach problem → TITLE changed (exp-006) |
+| 2026-11-29 07:45 | Miyamoto Musashi (EfuDs5yDhh8) | 43 h | 1 | 0 | 0 | n/a | under 48 h, no change (48 h = Nov 29 13:00Z) |
+| 2026-11-29 07:45 | Jesse James (waDoCElmsSE) | 32 h | 6 | 0 | 0 | n/a | too new |
+| 2026-11-29 07:45 | King Leonidas (yiUs8QiOeww) | 19 h | 1 | 0 | 0 | n/a | too new |
+| 2026-11-29 07:45 | Blackbeard (b82eWqPWf4Y) | 8 h | 0 | 0 | 0 | n/a | too new |
+Channel 2026-11-29: 20 subscribers, 6,564 total views. Hassan-i Sabbah goes public Nov 29 13:00Z, Luciano Nov 30 00:00Z, Dillinger Nov 30 13:00Z.

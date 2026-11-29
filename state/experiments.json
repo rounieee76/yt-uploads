@@ -17,7 +17,14 @@
   },
   "hypothesis": "Problem is reach (only 398 impressions), not CTR. Our only hit anchored a price ($29.99). Try the price anchor in the title.",
   "check_after": "2026-11-29",
-  "result": null
+  "result": {
+   "checked_at": "2026-11-29T07:50Z",
+   "views_after": 34,
+   "impressions": null,
+   "ctr": null,
+   "note": "Video is PUBLIC (not private). 32 -> 34 views since Nov 26; CTR not readable (no Studio browser this run). Analytics API Nov 20-26: 32 views, avg 40.6% viewed.",
+   "verdict": "flat (views proxy)"
+  }
  },
  {
   "id": "exp-002",
@@ -37,7 +44,11 @@
   },
   "hypothesis": "2.1% CTR with an auto frame thumbnail. A real thumbnail + price-anchored title should lift CTR above 4%.",
   "check_after": "2026-11-29",
-  "result": null
+  "result": {
+   "checked_at": "2026-11-29T07:50Z",
+   "note": "Video is private; cannot be judged on public reach.",
+   "verdict": "not judgeable"
+  }
  },
  {
   "id": "exp-003",
@@ -56,7 +67,14 @@
   },
   "hypothesis": "2.2% CTR = packaging. Hit-style thumbnail (photo, high contrast, twist words) should beat 4%.",
   "check_after": "2026-11-29",
-  "result": null
+  "result": {
+   "checked_at": "2026-11-29T07:50Z",
+   "views_after": 267,
+   "impressions": null,
+   "ctr": null,
+   "note": "Video is PUBLIC. Views 32 (Nov 25) -> 267 (Nov 29 07:44Z) after the dark-photo 'NOT THE CAR' thumbnail; Analytics API (lags ~2 d) had only 36 through Nov 26, so ~230 views came Nov 27-29. CTR not readable this run; confirm in Studio.",
+   "verdict": "likely win (views proxy, CTR unconfirmed)"
+  }
  },
  {
   "id": "exp-004",
@@ -71,6 +89,54 @@
   },
   "hypothesis": "First comeuppance video launched with the hit's thumbnail style; compare its 72 h impressions/CTR with dealerships (834 / 2.2%).",
   "check_after": "2026-11-29",
+  "result": {
+   "checked_at": "2026-11-29T07:50Z",
+   "views_after": 20,
+   "note": "Went PUBLIC Nov 28 08:38Z; 20 views in 23 h. Needs its 72 h mark (Dec 1 08:38Z) and Studio impressions/CTR for the comparison with dealerships (834 / 2.2%).",
+   "verdict": "pending (too new)"
+  }
+ },
+ {
+  "id": "exp-005",
+  "video_id": "amLt4aU1bYo",
+  "changed_at": "2026-11-29T07:52Z",
+  "change": "title",
+  "before": {
+   "title": "What If You Were Born as Genghis Khan? | The Mongol Empire",
+   "impressions": null,
+   "ctr": null,
+   "views": 28,
+   "views_per_day": "6 (15 h) -> 21 (39 h) -> 28 (63 h): +7 last 24 h, slowing",
+   "avg_view_pct": "24.7% (API, Nov 26 only, 9 views)",
+   "traffic": "Suggested 4, Browse 3, Search 2 (API to Nov 26)",
+   "window": "published Nov 26 16:28Z, 63 h old"
+  },
+  "after": {
+   "title": "Live Genghis Khan's Entire Life in 10 Minutes"
+  },
+  "hypothesis": "Reach problem (28 views in 63 h; impressions unread, almost surely < 1,000). Born in Lore's newest title pattern ('Live the X's Entire Life in 10 Minutes') gave his fastest start (Doom 131K in 19 h, 218K in 43 h). The title is honest: the video is 9:40. Compare views/day and Studio impressions over the next 72 h with the 'What If You Were Born as' videos (Musashi, Jesse James, Leonidas) left unchanged.",
+  "check_after": "2026-12-02T07:52Z",
+  "result": null
+ },
+ {
+  "id": "exp-006",
+  "video_id": "Go3wvmMfxZQ",
+  "changed_at": "2026-11-29T07:51Z",
+  "change": "title",
+  "before": {
+   "title": "What If You Were Born as Al Capone? | Prohibition Chicago",
+   "impressions": null,
+   "ctr": null,
+   "views": 12,
+   "views_per_day": "3 (8 h) -> 10 (32 h) -> 12 (56 h): +2 last 24 h, flat",
+   "avg_view_pct": "58% (API, 3 views to Nov 26)",
+   "window": "published Nov 27 00:00Z, 56 h old"
+  },
+  "after": {
+   "title": "Live Al Capone's Entire Life in 10 Minutes"
+  },
+  "hypothesis": "Same as exp-005 (replicate the title pattern on a second video). Video is 9:29, so 'in 10 Minutes' is honest.",
+  "check_after": "2026-12-02T07:51Z",
   "result": null
  }
 ]
