@@ -109,7 +109,7 @@ export function forest(o = {}) { // Arcadian woods: pines on hills
   const mode = o.mode || 'day', hz = o.horizon ?? 720;
   let s = sky(mode, { sun: o.sun, clouds: true }) + mountains(mode, hz - 60);
   s += `<rect y="${hz}" width="1920" height="${1080 - hz}" fill="${mode === 'snow' ? '#E6EAF0' : '#5A7A3A'}"/>`;
-  const r = R(o.seed || 3); for (let i = 0; i < 9; i++) s += pine(60 + i * 230 + r() * 60, hz + 20 + r() * 30, 0.8 + r() * 0.4, mode === 'snow' ? '#3A5A4A' : '#2E5A32');
+  const r = R(o.seed || 3); for (let i = 0; i < 9; i++) s += pine(60 + i * 230 + r() * 60, hz + 20 + r() * 30, 0.42 + r() * 0.15, mode === 'snow' ? '#3A5A4A' : '#2E5A32');
   if (mode === 'snow') for (let i = 0; i < 9; i++) s += `<ellipse cx="${60 + i * 230}" cy="${hz + 30}" rx="120" ry="24" fill="#F4F6FA"/>`;
   return s;
 }
@@ -166,7 +166,7 @@ export function bull(x, y, s = 1, o = {}) {
   return `<g ${T(x, y, s, o.flip)}>${q.s}<path d="M170 ${q.by - 80} Q300 ${q.by - 100} 340 ${q.by - 20} Q340 ${q.by + 60} 260 ${q.by + 70} L170 ${q.by + 40}Z" fill="${c}" ${OL()}/><path d="M270 ${q.by - 90} q-20 -70 -70 -80 M310 ${q.by - 80} q40 -60 20 -110" stroke="${INK}" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M270 ${q.by - 90} q-20 -70 -70 -80 M310 ${q.by - 80} q40 -60 20 -110" stroke="#E9DCC0" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="290" cy="${q.by - 30}" r="9" fill="${INK}"/><ellipse cx="320" cy="${q.by + 40}" rx="30" ry="24" fill="#D9A08A" ${OL(4)}/><path d="M-240 ${q.by - 20} q-40 30 -30 110" stroke="${INK}" stroke-width="14" fill="none" stroke-linecap="round"/></g>`;
 }
 export function cerberus(x, y, s = 1, o = {}) {
-  const c = o.c || '#2A2228', q = quad(c, { leg: 170, bw: 250, bh: 110, hoof: '#1A1418' });
+  const c = o.c || '#4A3A4E', q = quad(c, { leg: 170, bw: 250, bh: 110, hoof: '#1A1418' });
   let t = `<g ${T(x, y, s, o.flip)}>${q.s}<path d="M-250 ${q.by} Q-360 ${q.by - 40} -380 ${q.by - 150}" stroke="${INK}" stroke-width="40" fill="none" stroke-linecap="round"/><path d="M-250 ${q.by} Q-360 ${q.by - 40} -380 ${q.by - 150}" stroke="#4A6A3A" stroke-width="26" fill="none" stroke-linecap="round"/>`;
   for (const [hx, hy, a] of [[200, q.by - 230, -25], [310, q.by - 150, 0], [210, q.by - 50, 25]]) {
     t += `<path d="M130 ${q.by - 20} L${hx - 30} ${hy}" stroke="${INK}" stroke-width="90" stroke-linecap="round"/><path d="M130 ${q.by - 20} L${hx - 30} ${hy}" stroke="${c}" stroke-width="76" stroke-linecap="round"/>`;
