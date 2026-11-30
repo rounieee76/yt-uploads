@@ -34,3 +34,13 @@ Channel 2026-11-28: 20 subscribers, 6 public videos. Leonidas goes public Nov 28
 | 2026-11-29 07:45 | King Leonidas (yiUs8QiOeww) | 19 h | 1 | 0 | 0 | n/a | too new |
 | 2026-11-29 07:45 | Blackbeard (b82eWqPWf4Y) | 8 h | 0 | 0 | 0 | n/a | too new |
 Channel 2026-11-29: 20 subscribers, 6,564 total views. Hassan-i Sabbah goes public Nov 29 13:00Z, Luciano Nov 30 00:00Z, Dillinger Nov 30 13:00Z.
+| 2026-11-30 07:45 | Genghis Khan (amLt4aU1bYo) | 87 h | 37 | 2 | 0 | n/a (no browser this run) | +9 in 24 h since exp-005 title (was +7). API to ~Nov 28: 22 views, 31.6% viewed. Locked until Dec 2 (72 h rule) |
+| 2026-11-30 07:45 | Al Capone (Go3wvmMfxZQ) | 80 h | 12 | 0 | 0 | n/a | +0 in 24 h since exp-006 title. API: 61.6% viewed (best retention, tiny sample). Locked until Dec 2 |
+| 2026-11-30 07:45 | Miyamoto Musashi (EfuDs5yDhh8) | 67 h | 1 | 0 | 0 | n/a | flat at 1 → reach problem → TITLE changed (exp-007, "Whole Life, But It's Yours") |
+| 2026-11-30 07:45 | Jesse James (waDoCElmsSE) | 56 h | 9 | 0 | 0 | n/a | +3/day (was +6), slowing; kept as "What If" control for exp-005/006 until Dec 2 |
+| 2026-11-30 07:45 | King Leonidas (yiUs8QiOeww) | 43 h | 2 | 0 | 0 | n/a | under 48 h (48 h = Nov 30 13:00Z); control |
+| 2026-11-30 07:45 | Blackbeard (b82eWqPWf4Y) | 32 h | 19 | 0 | 0 | n/a | RISING (0 → 19) and under 48 h — no change |
+| 2026-11-30 07:45 | Hassan-i Sabbah (1QYvNEo2sSE) | 19 h | 3 | 0 | 0 | n/a | too new |
+| 2026-11-30 07:45 | Witold Pilecki (mo4lK1rfm_E) | 16 h | 1 | 0 | 0 | n/a | too new; its Short i7UDyBVHyxQ has 246 views / 9 likes in 16 h — Short works, long video gets no click-through from it yet |
+| 2026-11-30 07:45 | Lucky Luciano (Emj62IQzUAQ) | 8 h | 1 | 0 | 0 | n/a | too new |
+Channel 2026-11-30: 20 subscribers, 6,641 total views, 14 public videos. API traffic (our new-format videos, Nov 26–~28): Browse 16, Suggested 15, Search 3, other 2. Dillinger public Nov 30 13:00Z, Ness Dec 1 00:00Z, Bumpy Dec 1 13:00Z.

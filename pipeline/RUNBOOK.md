@@ -237,7 +237,7 @@ Goal: raise CTR and reach of videos already out. Clone the repo (or `git pull`).
    - CTR ≥ 4% but views stalled and avg view % < 35% or >35% lost in first 10% → story problem: leave packaging,
      add a lesson to `state/lessons.md` (what the first 60 s did, what to change in future scripts).
    - Views still rising day over day → change nothing.
-3. **Change** (at most 2 videos per day): title via PUT `videos?part=snippet` with the full snippet (title,
+3. **Change** (at most 2 videos per day): title via PUT `videos?part=snippet` (through Zapier, put `part=snippet` in `querystring`, not in the URL — the URL form returns 400 unexpectedPart) with the full snippet (title,
    categoryId "27", the same description, tags, defaultLanguage, defaultAudioLanguage) — a missing description is
    wiped, so always send it; thumbnail via step 9 (ChatGPT, else thumb_mc.py), staged per step 11, set with
    `youtube_update_video_thumbnail`, branch cleared per step 13.

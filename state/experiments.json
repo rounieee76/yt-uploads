@@ -138,5 +138,26 @@
   "hypothesis": "Same as exp-005 (replicate the title pattern on a second video). Video is 9:29, so 'in 10 Minutes' is honest.",
   "check_after": "2026-12-02T07:51Z",
   "result": null
+ },
+ {
+  "id": "exp-007",
+  "video_id": "EfuDs5yDhh8",
+  "changed_at": "2026-11-30T07:50Z",
+  "change": "title",
+  "before": {
+   "title": "What If You Were Born as Miyamoto Musashi? | The Greatest Samurai",
+   "impressions": null,
+   "ctr": null,
+   "views": 1,
+   "views_per_day": "1 (19 h) -> 1 (43 h) -> 1 (67 h): flat at 1",
+   "avg_view_pct": "34.9% (API, 1 view to ~Nov 28)",
+   "window": "published Nov 27 13:00Z, 67 h old"
+  },
+  "after": {
+   "title": "Miyamoto Musashi's Whole Life, But It's Yours | The Greatest Samurai"
+  },
+  "hypothesis": "Reach problem (1 view in 67 h; impressions unread). Tests a THIRD title pattern, Born in Lore's Marston variant ('<Name>'s Whole Life, But It's Yours', 410K), instead of repeating 'in 10 Minutes' (exp-005/006, video is 7:55 so 'in 10 Minutes' would not be honest anyway). Jesse James and Leonidas stay on 'What If You Were Born as' as controls.",
+  "check_after": "2026-12-03T07:50Z",
+  "result": null
  }
 ]

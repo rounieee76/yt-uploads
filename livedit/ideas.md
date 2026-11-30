@@ -1,4 +1,4 @@
-# Lived It: video ideas from Born in Lore comments (updated 2026-11-29)
+# Lived It: video ideas from Born in Lore comments (updated 2026-11-30)
 Source: **every video** on Born in Lore (UCBV6H_ZzQHW8O1h7NoiaW_w). That covers 9 long videos and 1 Short:
 Witcher, the Short, Ezio, Arthur Morgan, Kratos, Master Chief, CJ, Ghost, John Marston and Tommy Vercetti.
 For each long video we read the 100 most-liked and the 100 newest comments, about 1,900 comments in total.
@@ -9,9 +9,21 @@ Coverage limit: the YouTube API (through Zapier) hides page tokens, so older com
 ## 0. Born in Lore watch (daily snapshot)
 | date | subs | newest upload | views of newest 3 | notes |
 |---|---|---|---|---|
+| 2026-11-30 | 60.0K, 12 videos, 13.33M total views | Doom Slayer (Nov 27) — **no new upload in 3 days** | Doom 276K (3.5K likes, 937 comments) · Doom Short 5.1K · Tommy 530K | Doom +58K in a day (218K→276K), slowing from +87K. Titles/thumbnails unchanged. Ghost 5.74M, CJ 2.39M, Kratos 1.47M, Master Chief 1.36M, Arthur 605K, Ezio 553K, Marston 410K, Witcher 52K, Ghost Short 25K. |
 | 2026-11-29 | 58.1K, 12 videos, 12.83M total views | Doom Slayer (Nov 27) — **no new upload since** | Doom 218K (2.96K likes, 684 comments) · Doom Short 3.9K · Tommy 502K | Doom 131K→218K in a day (+87K) — still fast. Titles/thumbnails unchanged since last run. Ghost 5.55M, CJ 2.30M, Kratos 1.44M, Master Chief 1.33M, Arthur 590K, Ezio 537K, Marston 394K, Witcher 50K. |
 | 2026-11-28 | 55.3K, 12 videos, 12.12M total views | **Doom Slayer (Nov 27 12:30 UTC)** + its 49 s Short (Nov 27 13:00) | Doom 131K in ~19 h · Doom Short 2.6K · Tommy 468K | NEW TITLE PATTERN on Doom: "Live the Doom Slayer's Entire Life in 10 Minutes" (no "What If You Were Born as", no "\| Game"). **NEW ART STYLE** (more 3D-looking): his pinned comment says "hundreds of copycat channels have been ripping off our stuff" so he moved away from the flat 2D look. First Short that links the full video in the description. Description now pitches channel memberships. Ghost 5.26M, CJ 2.21M, Kratos ?, Master Chief 1.30M, Arthur 569K, Ezio 516K, Marston 373K. |
 | 2026-11-27 | 52.1K, 10 videos, 11.41M total views | Tommy Vercetti (Nov 22) — no new upload in 5 days | Tommy 430K · Marston 344K · Ghost Short 22K | Ghost 4.93M, CJ 2.12M, Kratos 1.38M, Master Chief 1.25M, Arthur 546K, Ezio 494K, Witcher 45K. Title pattern unchanged ("What If You Were Born as X? \| Game"). |
+
+### 2026-11-30 comment read (top 100 by relevance: Doom Slayer, Tommy, Doom Short; likes summed)
+Trevor ~130 · Niko Bellic ~102 · Michael De Santa ~86 · Leon ~72 · Vito Scaletta ~71 · Jin Sakai ~58 · Claude (GTA III) ~55 · Agent 47 ~34 ·
+Captain Price ~13 · Franklin ~10 · Shadow (Shadow Fight) 7 · Gordon Freeman ~5 · Dexter ~5 · Aiden Pearce 4 · Max Payne 4 · Stalin 2 · Nathan Drake 2.
+New this read (all IP, skip): Dr. Doom, Guts (Berserk), Rick Sanchez, Superman, Punisher, Sonic, Toni Cipriani, Jason Brody, General Shepherd, Alex Mason, Strelok, Ellie, Jin Kazama, Steve (Minecraft), Prophet (Crysis), Blasphemous.
+Can we make it? Trevor → no; real: Al Capone (made). Niko / Vito → no; real: Lucky Luciano (made, public Nov 30). Michael → no; real: John Dillinger (made, public Nov 30 13:00Z).
+Leon → no; real: Eliot Ness (made, public Dec 1 00:00Z). Jin Sakai → no; real: **Sō Sukekuni** (still queued). Claude (silent GTA III criminal) → no good real twin. Agent 47 → Hassan-i Sabbah (made).
+Captain Price → **Paddy Mayne**. Franklin → Bumpy Johnson (made, Dec 1 13:00Z). Alex Mason / "James Bond" (Cold War agent) → **Sidney Reilly**.
+Praise: "holy animation upgrade", "the new 3d style look so good", the rabbit callback timestamped again (01:50 → 02:22 → 08:44), "I like how the ending matches the start" (symmetry wins again), Russian viewer again on "the whole Doom story in 10 minutes". Turkish, Persian, Arabic and Hindi-dub viewers thank him.
+Complaints: "pls come back with the old animation"; a Persian viewer found the order confusing (hard to piece together); Portuguese viewer: he left out the Slayer's family. **New warning:** a viewer compared three scripts — "almost identical hooks, transitions, sentence structures and endings… very template-driven… risk of demonetization." Applies to us (see FORMAT.md writing warning).
+Our own videos (14 public): 0 comments, no "who next" requests yet. The Pilecki Short is our best performer (246 views in 16 h).
 
 ### 2026-11-29 comment read (top 100 by relevance: Doom Slayer, Tommy, Doom Short; likes summed)
 Trevor ~125 · Niko Bellic ~91 · Michael De Santa ~78 · Vito Scaletta 67 · Leon ~67 · Jin Sakai ~53 · Claude (GTA III) ~52 · Agent 47 ~34 ·
@@ -100,23 +112,19 @@ A8. **Pat Garrett** (his John Marston, 398K) — hunted his friend Billy the Kid
 A9. **Gilgamesh** (his Doom Slayer, 236K) — myth; walks into the underworld
 A10. **Beowulf** (his Geralt, 51K) — legend
 After A10, continue with the list below.
-Older list:
-1. ~~**Blackbeard**~~ MADE (b82eWqPWf4Y, publishes Nov 29 00:00 UTC)
-2. ~~**Hassan-i Sabbah**~~ MADE (1QYvNEo2sSE, publishes Nov 29 13:00 UTC)
-3. ~~**Lucky Luciano**~~ MADE (Emj62IQzUAQ, publishes Nov 30 00:00 UTC; new mob.mjs kit)
-4. ~~**John Dillinger**~~ MADE (usTXT3WF4oE, publishes Nov 30 13:00 UTC; new dill.mjs kit)
-5. ~~**Eliot Ness**~~ MADE (NPY9FSNnqJg, publishes Dec 1 00:00 UTC = Nov 30 7 PM ET; new ness.mjs kit)
-6. **Sō Sukekuni**, the real samurai of Tsushima 1274 (Jin Sakai ~53 this read, 342 likes all-time; Mongol series with Genghis; sources are thin: if there is not enough for a whole life, make Napoleon instead and drop this to after Hercules)
-6b. **Napoleon**, asked directly
-7. **Hercules**, myth (Greek kit exists)
-8. **Sun Wukong**, asked 3 times (myth)
-9. **Billy the Kid**, Wild West part 2 (west kit exists)
-10. **Paddy Mayne**, SAS founder WWII (Captain Price 39 / Ghost / Soap fans)
-11. **Spartacus**, gladiator (Rome kit needed)
-12. **Vlad the Impaler**, the real Dracula
-13. **Sidney Reilly**, "Ace of Spies" (007 / Naked Snake fans)
+Older list (re-ranked by demand 2026-11-30):
+1. ~~**Blackbeard**~~ MADE (b82eWqPWf4Y) · 2. ~~**Hassan-i Sabbah**~~ MADE (1QYvNEo2sSE) · 3. ~~**Lucky Luciano**~~ MADE (Emj62IQzUAQ) · 4. ~~**John Dillinger**~~ MADE (usTXT3WF4oE, public Nov 30 13:00Z) · 5. ~~**Eliot Ness**~~ MADE (NPY9FSNnqJg, public Dec 1 00:00Z)
+6. **Sō Sukekuni**, the real samurai of Tsushima 1274 (Jin Sakai ~58 this read, 342 likes all-time; Mongol series with Genghis; sources are thin: if there is not enough for a whole life, make Napoleon instead)
+7. **Paddy Mayne**, SAS founder WWII (Captain Price ~13 every read, 99 all-time)
+8. **Sidney Reilly**, "Ace of Spies" (007 / Alex Mason / Naked Snake fans)
+9. **Napoleon**, asked directly
+10. **Sun Wukong**, asked 3 times (myth)
+11. **Billy the Kid**, Wild West part 2 (west kit exists; pairs with A8 Pat Garrett)
+12. **Spartacus**, gladiator (Rome kit needed)
+13. **Vlad the Impaler**, the real Dracula
 14. **Achilles**, myth (Greek kit)
 15. **Khalid ibn al-Walid**, asked directly
-16. **Jan Žižka**, the one-eyed general (for Kingdom Come fans)
+16. **Jan Žižka**, the one-eyed general (for Kingdom Come / Henry of Skalitz fans, asked again this read)
 17. **Doc Holliday**, Wild West part 3
 18. **Zeus** / **Hades**, myths (Greek kit)
+(Hercules moved up to A3.)
