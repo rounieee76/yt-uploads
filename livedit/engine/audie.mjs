@@ -55,8 +55,8 @@ export const A = {
     `<path d="M-220 -170 L-180 -300 L170 -300 L220 -170Z" fill="#666A4E" ${OL()}/><rect x="170" y="-262" width="420" height="34" rx="10" fill="#4E523E" ${OL()}/><rect x="560" y="-270" width="50" height="50" fill="#3E4232" ${OL(4)}/>` +
     `<circle cx="-40" cy="-235" r="34" fill="#F2EEE4" ${OL(4)}/><path d="M-40 -265 l8 20 22 2 -17 14 5 22 -18 -12 -18 12 5 -22 -17 -14 22 -2Z" fill="#F2EEE4" stroke="${INK}" stroke-width="2"/>` +
     `<rect x="-400" y="-70" width="800" height="90" rx="45" fill="#2E2E2A" ${OL()}/>` + Array.from({ length: 8 }, (_, i) => `<circle cx="${-340 + i * 97}" cy="-25" r="32" fill="#4A4A44" ${OL(4)}/>`).join('') +
-    (fire ? `<g opacity=".95"><path d="M-260 -170 Q-300 -330 -200 -420 Q-210 -320 -150 -300 Q-160 -440 -40 -520 Q-70 -380 20 -340 Q40 -460 140 -480 Q90 -360 160 -300 Q240 -360 230 -440 Q330 -300 250 -170Z" fill="#FF8A2A" ${OL(4)}/><path d="M-180 -170 Q-200 -280 -120 -340 Q-110 -260 -50 -250 Q-40 -360 40 -400 Q20 -290 90 -260 Q150 -300 160 -360 Q220 -260 170 -170Z" fill="#FFD25A"/></g>` +
-      `<g opacity=".7"><circle cx="-60" cy="-620" r="110" fill="#2A2624"/><circle cx="80" cy="-700" r="140" fill="#34302C"/><circle cx="-160" cy="-760" r="120" fill="#2A2624"/><circle cx="40" cy="-880" r="160" fill="#3A3632"/></g>` : ''), flip),
+    (fire ? `<g opacity=".95"><path d="M-380 -170 Q-410 -290 -330 -350 Q-330 -280 -290 -270 Q-290 -380 -200 -430 Q-220 -320 -160 -290 Q-130 -340 -120 -380 Q-60 -280 -110 -170Z" fill="#FF8A2A" ${OL(4)}/><path d="M-330 -170 Q-350 -250 -300 -290 Q-290 -240 -250 -230 Q-250 -320 -200 -350 Q-210 -270 -170 -250 Q-150 -270 -140 -300 Q-110 -240 -140 -170Z" fill="#FFD25A"/></g>` +
+      `<g opacity=".7"><circle cx="-260" cy="-500" r="90" fill="#2A2624"/><circle cx="-200" cy="-600" r="120" fill="#34302C"/><circle cx="-320" cy="-680" r="110" fill="#2A2624"/><circle cx="-230" cy="-800" r="150" fill="#3A3632"/></g>` : ''), flip),
   panzer: (x, y, s = 1, flip = false) => G(x, y, s, `<path d="M-320 -50 L-280 -150 L300 -150 L340 -50Z" fill="#8A8A82" ${OL()}/><rect x="-160" y="-250" width="300" height="100" rx="10" fill="#7A7A72" ${OL()}/><rect x="-520" y="-215" width="380" height="26" rx="10" fill="#6A6A62" ${OL(4)}/>` +
     `<rect x="-340" y="-60" width="680" height="80" rx="40" fill="#2E2E2A" ${OL()}/>` + Array.from({ length: 7 }, (_, i) => `<circle cx="${-290 + i * 97}" cy="-20" r="28" fill="#4A4A44" ${OL(4)}/>`).join(''), flip),
   mohMedal: (x, y, s = 1) => G(x, y, s, `<path d="M-80 -330 H80 L60 -170 H-60Z" fill="#7FB2E0" ${OL(4)}/>` + Array.from({ length: 13 }, (_, i) => `<circle cx="${-50 + (i % 5) * 25}" cy="${-300 + Math.floor(i / 5) * 40}" r="6" fill="#F7F4EC"/>`).join('') +
@@ -133,12 +133,12 @@ export function recruit(o = {}) { // recruiting office: posters, a flag, a scale
   const hz = o.horizon ?? 780;
   let s = `<rect width="1920" height="${hz}" fill="#C9BC9A"/><rect y="${hz - 260}" width="1920" height="260" fill="#8A7A5A"/><rect y="${hz - 270}" width="1920" height="14" fill="#6A5A3E"/>`;
   s += A.poster(420, 360, 1.0, 'ENLIST') + A.poster(1500, 360, 1.0, 'JOIN NOW') + A.flagUS(960, hz - 30, 0.75, 10);
-  s += `<rect x="760" y="${hz - 520}" width="400" height="80" fill="#2A3A6E" ${OL(4)}/><text x="960" y="${hz - 465}" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#F2EEE4">RECRUITING</text>`;
+  s += `<rect x="760" y="${hz - 680}" width="400" height="80" fill="#2A3A6E" ${OL(4)}/><text x="960" y="${hz - 625}" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#F2EEE4">RECRUITING</text>`;
   s += `<rect y="${hz}" width="1920" height="${1080 - hz}" fill="#6A5A44"/>` + Array.from({ length: 10 }, (_, i) => `<path d="M${i * 200} ${hz} L${i * 200 - 300} 1080" stroke="#5A4A38" stroke-width="4"/>`).join('');
   return s;
 }
-export const desk = (y = 760, c = '#6A4A30') => `<rect x="300" y="${y}" width="1320" height="${1080 - y}" fill="${c}" ${OL()}/><rect x="280" y="${y - 24}" width="1360" height="34" fill="${shade(c, 0.15)}" ${OL()}/>` +
-  `<rect x="460" y="${y - 60}" width="220" height="40" fill="#F2EAD6" ${OL(3)}/><rect x="1300" y="${y - 90}" width="120" height="70" fill="#2A2A2E" ${OL(4)}/>`;
+export const desk = (y = 760, x0 = 300, x1 = 1620, c = '#6A4A30') => `<rect x="${x0}" y="${y}" width="${x1 - x0}" height="${1080 - y}" fill="${c}" ${OL()}/><rect x="${x0 - 20}" y="${y - 24}" width="${x1 - x0 + 40}" height="34" fill="${shade(c, 0.15)}" ${OL()}/>` +
+  `<rect x="${x0 + 160}" y="${y - 60}" width="220" height="40" fill="#F2EAD6" ${OL(3)}/><rect x="${x1 - 260}" y="${y - 90}" width="120" height="70" fill="#2A2A2E" ${OL(4)}/>`;
 export function camp(o = {}) { // training camp: barracks, parade ground, flagpole
   const hz = o.horizon ?? 720, mode = o.mode || 'day';
   let s = sky(mode, { sun: [1600, 180], clouds: true });
@@ -162,7 +162,7 @@ export function beach(o = {}) { // landing beach at dawn: smoke, wrecked obstacl
   s += `<rect y="${hz}" width="1920" height="${1080 - hz}" fill="#D8C49A"/><path d="M0 ${hz + 170} Q480 ${hz + 140} 960 ${hz + 180} T1920 ${hz + 160} V1080 H0Z" fill="#5A7A8A"/>`;
   s += `<path d="M0 ${hz + 170} Q480 ${hz + 140} 960 ${hz + 180} T1920 ${hz + 160}" fill="none" stroke="#F2F4F6" stroke-width="8"/>`;
   for (const [x, y] of [[300, hz + 90], [820, hz + 60], [1380, hz + 100]]) s += `<path d="M${x - 40} ${y} L${x + 40} ${y - 80} M${x + 40} ${y} L${x - 40} ${y - 80} M${x} ${y} V${y - 90}" stroke="#3A3A3E" stroke-width="12" stroke-linecap="round"/>`;
-  if (o.boats !== false) s += A.boat(1550, hz + 330, 0.7, 6) + A.boat(380, hz + 360, 0.6, 5);
+  if (o.boats !== false) s += A.boat(1550, hz + 250, 0.6, 6) + A.boat(380, hz + 270, 0.5, 5);
   return s;
 }
 export function mud(o = {}) { // Italian mountains in winter mud and rain, shell craters, a ruined farmhouse
@@ -191,9 +191,9 @@ export function alsace(o = {}) { // frozen woods at the edge of a snowy field; v
   for (let i = 0; i < 6; i++) s += pineS(-40 + i * 80, hz + 40 + (i % 2) * 20, 1.0 + (i % 3) * 0.12, '#2E4A3A');
   for (let i = 0; i < 4; i++) s += oak(1600 + i * 110, hz + 50, 0.8 + (i % 2) * 0.2, '#000', true);
   s += `<rect y="${hz}" width="1920" height="${1080 - hz}" fill="#EEF1F4"/>` + Array.from({ length: 5 }, (_, i) => `<path d="M0 ${hz + 40 + i * i * 22} Q960 ${hz + 20 + i * i * 22} 1920 ${hz + 46 + i * i * 22}" fill="none" stroke="#C9D2DC" stroke-width="4"/>`).join('');
-  if (o.tanks) s += A.panzer(1250, hz + 70, 0.36, true) + A.panzer(1600, hz + 90, 0.42, true) + A.panzer(900, hz + 50, 0.28, true);
-  if (o.troops) { for (let i = 0; i < 18; i++) { const x = 700 + i * 62, y = hz + 40 + (i % 3) * 18; s += `<g transform="translate(${x} ${y}) scale(0.5)"><circle cy="-80" r="16" fill="#3A3A3E"/><rect x="-14" y="-64" width="28" height="64" fill="#5A5E5A"/></g>`; } }
-  if (o.m10x) s += A.m10(o.m10x, hz + 300, o.m10s ?? 0.9, !!o.fire);
+  if (o.tanks) s += A.panzer(1180, hz + 60, 0.42, true) + A.panzer(1600, hz + 110, 0.55, true) + A.panzer(820, hz + 40, 0.32, true);
+  if (o.troops) { for (let i = 0; i < 18; i++) { const x = 620 + i * 70, y = hz + 60 + (i % 3) * 22; s += `<g transform="translate(${x} ${y}) scale(0.7)"><circle cy="-80" r="16" fill="#3A3A3E"/><rect x="-14" y="-64" width="28" height="64" fill="#5A5E5A"/></g>`; } }
+  if (o.m10x) s += A.m10(o.m10x, hz + 200, o.m10s ?? 0.8, !!o.fire);
   return s;
 }
 export function soundStage(o = {}) { // Hollywood sound stage: dark walls, a painted western backdrop, lights
