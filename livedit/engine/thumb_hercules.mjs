@@ -1,0 +1,12 @@
+import { char, put } from './chars.mjs';
+import { chamber, underworld, cerberus, snake, M } from './myth.mjs';
+import { open, snap, close } from './snap.mjs';
+const txt = (x, y, t, size, fill, rot = 0) => `<g transform="rotate(${rot} ${x} ${y})"><text x="${x}" y="${y}" text-anchor="middle" font-family="Anton" font-size="${size}" fill="none" stroke="#0A0604" stroke-width="${size * 0.16}" stroke-linejoin="round">${t}</text><text x="${x}" y="${y}" text-anchor="middle" font-family="Anton" font-size="${size}" fill="${fill}">${t}</text></g>`;
+const HERC = { hair: 'curly', hairColor: '#2A1C14', beard: '#2A1C14', outfit: 'hero', skin: 'tan', heavy: true, h: 520, hat: 'lionhood', expr: 'angry', pose: 'hold', holding: M.club(300), holdHand: 'right' };
+let s = `<defs><clipPath id="L"><path d="M0 0 H900 L1020 1080 H0Z"/></clipPath><clipPath id="R"><path d="M900 0 H1920 V1080 H1020Z"/></clipPath><radialGradient id="g1" cx="0.25" cy="0.6" r="0.5"><stop offset="0" stop-color="#FFC86A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC86A" stop-opacity="0"/></radialGradient><radialGradient id="g2" cx="0.7" cy="0.6" r="0.6"><stop offset="0" stop-color="#FF4A2A" stop-opacity=".45"/><stop offset="1" stop-color="#FF4A2A" stop-opacity="0"/></radialGradient></defs>`;
+s += `<g clip-path="url(#L)">${chamber({ night: true, window: 760 })}<rect width="1920" height="1080" fill="url(#g1)"/>${snake(170, 1000, 1.0, '#4A8A3A')}${snake(820, 1000, 1.0, '#5A7A3A', true)}${M.cradle(470, 1080, 1.6)}${put(char({ age: 'baby', expr: 'angry', skin: 'tan', blanket: '#E9DCC0', hair: 'tuft', hairColor: '#2A1C14', h: 300 }), 470, 960, 1.35)}</g>`;
+s += `<g clip-path="url(#R)">${underworld({})}<rect width="1920" height="1080" fill="url(#g2)"/>${cerberus(1480, 880, 0.8)}${put(char(HERC), 1210, 1560, 1.95)}</g>`;
+s += `<path d="M900 0 L1020 1080" stroke="#0A0604" stroke-width="22"/><path d="M900 0 L1020 1080" stroke="#F4E6C8" stroke-width="8"/>`;
+s += `<g transform="rotate(-3 300 170)"><rect x="110" y="70" width="380" height="190" rx="14" fill="#E9D7AE" stroke="#0A0604" stroke-width="10"/></g>` + txt(300, 230, 'AGE 0', 160, '#1A120C', -3).replace(/stroke-width="25.6"/, 'stroke-width="0"');
+s += txt(1460, 200, '12 LABORS', 170, '#E8302A', 2);
+await open(1280 / 1920); await snap(s, '/home/claude/lived/hercules/out/thumbnail.png', '#000'); await close();
