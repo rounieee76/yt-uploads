@@ -127,6 +127,13 @@
       "video_id": "ZiSbUIOi4_k",
       "publish_at": "2026-12-02T00:00:00Z",
       "thumb": "inhouse"
+    },
+    {
+      "subject": "Audie Murphy",
+      "slug": "audie",
+      "status": "claimed",
+      "claimed_at": "2026-11-30T19:48:00Z",
+      "run": "B"
     }
   ]
 }
