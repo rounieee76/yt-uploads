@@ -131,9 +131,12 @@
     {
       "subject": "Audie Murphy",
       "slug": "audie",
-      "status": "rendering",
+      "status": "scheduled",
       "claimed_at": "2026-11-30T19:48:00Z",
-      "run": "B"
+      "run": "B",
+      "video_id": "KbO2uhC51pA",
+      "publish_at": "2026-12-02T13:00:00Z",
+      "thumb": "inhouse"
     }
   ]
 }

@@ -99,12 +99,12 @@ Sensitive, not yet: Stalin, JFK. Skip: living people (Ronaldo, Messi, Tyson, Gog
 13. People openly say "vibecoded / which AI?". The art has to look hand-made and consistent; don't claim "all original" if it isn't.
 
 ## 3. Our queue (real people, myths and legends; nobody owns them)
-Made (see livedit/schedule.json for publish slots): Genghis Khan · Al Capone · Miyamoto Musashi · Jesse James · King Leonidas · Blackbeard · Hassan-i Sabbah · Lucky Luciano · John Dillinger · Eliot Ness · Witold Pilecki · Bumpy Johnson · Hercules
+Made (see livedit/schedule.json for publish slots): Genghis Khan · Al Capone · Miyamoto Musashi · Jesse James · King Leonidas · Blackbeard · Hassan-i Sabbah · Lucky Luciano · John Dillinger · Eliot Ness · Witold Pilecki · Bumpy Johnson · Hercules · Audie Murphy
 Next, in order — OWNER'S ORDER 2026-11-29: remake Born in Lore's videos from most-viewed to least, as the REAL person/legend behind each game character (never the game character). Follow livedit/SCRIPT_RULES.md beat by beat (his formula) and copy his packaging (title pattern, split AGE 0 thumbnail, hook). Each video is PUBLISHED PUBLIC as soon as it is finished (owner's request) — no scheduled slot. Also cut a 45–55 s #shorts from each and publish it public too.
 A1. ~~**Witold Pilecki**~~ MADE + PUBLIC (mo4lK1rfm_E, short i7UDyBVHyxQ; new poland.mjs kit) (his Ghost, 5.6M) — volunteered INTO Auschwitz, escaped, Warsaw Uprising, executed 1948. Title: "What If You Were Born as Witold Pilecki? | The Man Who Broke Into Auschwitz"
 A2. ~~**Bumpy Johnson**~~ MADE by run B (wF3zHQcttQc, scheduled Dec 1 13:00 UTC = 8 AM ET; new harlem.mjs kit; in-house thumbnail) (his CJ, 2.3M) — Harlem's street king
 A3. ~~**Hercules**~~ MADE by run A (ZiSbUIOi4_k, scheduled Dec 2 00:00 UTC = Dec 1 7 PM ET; new myth.mjs kit; in-house thumbnail) (his Kratos, 1.45M)
-A4. **Audie Murphy** (his Master Chief, 1.34M) — most decorated US soldier of WWII
+A4. ~~**Audie Murphy**~~ MADE by run B (KbO2uhC51pA, scheduled Dec 2 13:00 UTC = 8 AM ET; new audie.mjs kit + M1 helmet/GI outfits; in-house thumbnail) (his Master Chief, 1.34M) — most decorated US soldier of WWII
 A5. **Butch Cassidy** (his Arthur Morgan, 594K) — the Wild Bunch; west kit exists
 A6. **Cesare Borgia** (his Ezio, 541K; Hassan-i Sabbah already made) — Renaissance Italy
 A7. **Pablo Escobar** (his Tommy Vercetti, 511K)
