@@ -12,8 +12,21 @@ const T = (x, y, size, txt, fill = INK, font = 'Playfair', w = 900, anchor = 'mi
 
 const sage = (x, y, s = 1, c = '#8A9A6A') => G(x, y, s, `<path d="M-60 0 Q-80 -40 -50 -60 Q-40 -95 0 -90 Q40 -100 55 -62 Q85 -40 62 0Z" fill="${c}" ${OL(4)}/><path d="M-20 -30 Q0 -50 20 -30" stroke="${shade(c, -0.3)}" stroke-width="4" fill="none"/>`);
 const poplar = (x, y, s = 1, c = '#5A7A3A') => G(x, y, s, `<rect x="-10" y="-60" width="20" height="60" fill="#5A3A26" ${OL(3)}/><path d="M0 -380 Q60 -250 46 -110 Q30 -50 0 -50 Q-30 -50 -46 -110 Q-60 -250 0 -380Z" fill="${c}" ${OL(4)}/>`);
-const mesa = (x, y, w, h, c) => `<path d="M${x} ${y} L${x + w * 0.08} ${y - h} H${x + w * 0.92} L${x + w} ${y}Z" fill="${c}" ${OL(4)}/>` +
-  Array.from({ length: Math.floor(h / 46) }, (_, i) => `<path d="M${x + w * 0.06} ${y - h + 40 + i * 46} H${x + w * 0.94}" stroke="${shade(c, -0.18)}" stroke-width="4"/>`).join('');
+const mesa = (x, base, w, h, c) => { // flat-topped butte with vertical cliffs, caprock and talus skirt
+  let g = `<path d="M${x - w * 0.06} ${base} Q${x + w * 0.02} ${base - h * 0.32} ${x + w * 0.06} ${base - h * 0.34} L${x + w * 0.08} ${base - h} H${x + w * 0.92} L${x + w * 0.94} ${base - h * 0.34} Q${x + w * 0.98} ${base - h * 0.32} ${x + w * 1.06} ${base}Z" fill="${c}" ${OL(4)}/>`;
+  g += `<rect x="${x + w * 0.07}" y="${base - h - 6}" width="${w * 0.86}" height="30" fill="${shade(c, 0.22)}" ${OL(4)}/>`;
+  for (let i = 1; i < 7; i++) { const xx = x + w * (0.08 + i * 0.12); g += `<path d="M${xx} ${base - h + 30} L${xx + 6} ${base - h * 0.4}" stroke="${shade(c, -0.25)}" stroke-width="4"/>`; }
+  g += `<path d="M${x - w * 0.06} ${base} Q${x + w * 0.5} ${base - h * 0.28} ${x + w * 1.06} ${base}Z" fill="${shade(c, 0.1)}" opacity=".6"/>`;
+  return g; };
+const tower = (side, hz, c) => { // foreground canyon wall, vertical cliff face
+  const L = side === 'L';
+  const pts = L ? [[0, 1080], [0, hz - 420], [150, hz - 430], [170, hz - 300], [250, hz - 290], [270, hz - 120], [360, hz - 100], [420, hz + 80], [470, 1080]]
+               : [[1920, 1080], [1920, hz - 460], [1770, hz - 470], [1750, hz - 330], [1660, hz - 320], [1640, hz - 140], [1550, hz - 120], [1490, hz + 80], [1440, 1080]];
+  let g = `<path d="M${pts.map(p => p.join(' ')).join(' L')}Z" fill="${c}" ${OL(5)}/>`;
+  const xs = L ? [40, 100, 200, 300] : [1880, 1820, 1710, 1610];
+  xs.forEach((x, i) => { g += `<path d="M${x} ${hz - 400 + i * 100} L${x + (L ? 8 : -8)} ${hz + 200}" stroke="${shade(c, -0.25)}" stroke-width="5"/>`; });
+  g += `<path d="M${pts[1][0]} ${pts[1][1]} L${pts[2][0]} ${pts[2][1]}" stroke="${shade(c, 0.25)}" stroke-width="16"/>`;
+  return g; };
 
 export function logCabin(x, y, s = 1, lit = false, o = {}) {
   const wood = o.wood || '#8A5A34';
@@ -44,12 +57,10 @@ export function canyon(o = {}) { // Robbers Roost: maze of red-rock mesas and ca
   const mode = o.mode || 'day', hz = o.horizon ?? 760;
   let s = sky(mode, { sun: o.sun, moon: o.moon, clouds: mode !== 'night' });
   const rock = { day: '#C2643A', dusk: '#A84A32', dawn: '#B86A4A', night: '#4A3040' }[mode] || '#C2643A';
-  s += mesa(-60, hz - 120, 620, 260, shade(rock, 0.12)) + mesa(700, hz - 140, 520, 300, shade(rock, 0.18)) + mesa(1300, hz - 100, 720, 240, shade(rock, 0.1));
-  s += `<path d="M0 1080 V${hz - 260} L160 ${hz - 300} L220 ${hz - 120} L420 ${hz - 60} L520 ${hz + 60} L620 1080Z" fill="${rock}" ${OL(5)}/>`;
-  s += `<path d="M1920 1080 V${hz - 320} L1720 ${hz - 360} L1660 ${hz - 160} L1480 ${hz - 70} L1380 ${hz + 60} L1300 1080Z" fill="${shade(rock, -0.08)}" ${OL(5)}/>`;
-  for (let i = 0; i < 7; i++) s += `<path d="M0 ${hz - 220 + i * 60} L${200 + i * 50} ${hz - 200 + i * 70}" stroke="${shade(rock, -0.22)}" stroke-width="5"/><path d="M1920 ${hz - 280 + i * 60} L${1700 - i * 50} ${hz - 250 + i * 70}" stroke="${shade(rock, -0.28)}" stroke-width="5"/>`;
+  s += mesa(380, hz + 40, 420, 300, shade(rock, 0.16)) + mesa(1080, hz + 40, 520, 380, shade(rock, 0.2)) + mesa(-80, hz + 40, 300, 220, shade(rock, 0.14)) + mesa(1700, hz + 40, 320, 240, shade(rock, 0.12));
+  s += tower('L', hz, rock) + tower('R', hz, shade(rock, -0.08));
   const sand = { day: '#D8A878', dusk: '#B8805A', dawn: '#C8987A', night: '#4A3A44' }[mode] || '#D8A878';
-  s += `<path d="M520 ${hz + 60} Q960 ${hz + 20} 1380 ${hz + 60} L1500 1080 H420Z" fill="${sand}"/>`;
+  s = s.replace(/(<path d="M0 1080)/, `<rect y="${hz + 30}" width="1920" height="${1050 - hz}" fill="${sand}"/>$1`);
   const r = R(17); for (let i = 0; i < 10; i++) s += sage(560 + r() * 800, hz + 110 + r() * 260, 0.35 + r() * 0.3, mode === 'night' ? '#3A4A3A' : '#7A8A5A');
   if (o.fire) s += `<g transform="translate(${o.fire[0]} ${o.fire[1]})"><path d="M-60 10 L60 10" stroke="#5A3A26" stroke-width="16"/><path d="M-40 0 Q-50 -70 0 -120 Q-10 -60 20 -55 Q20 -100 50 -130 Q60 -60 40 0Z" fill="#F08A2A" ${OL(3)}/></g>`;
   return s;
@@ -162,7 +173,7 @@ export function mule(x, y, s = 1, c = '#6A5040', flip = false, o = {}) {
   g += `<path d="M190 -380 L170 -470 L215 -390Z M215 -385 L235 -470 L245 -380Z" fill="${c}" ${OL(4)}/>`;
   g += `<ellipse cx="272" cy="-300" rx="26" ry="20" fill="${shade(c, 0.3)}" ${OL(3)}/><circle cx="228" cy="-340" r="7" fill="${INK}"/><path d="M-190 -230 Q-240 -180 -220 -110" stroke="${INK}" stroke-width="10" fill="none"/>`;
   if (o.pack) g += `<rect x="-120" y="-330" width="200" height="110" rx="12" fill="#A88A5A" ${OL(4)}/><path d="M-120 -280 H80" stroke="#5A3A26" stroke-width="8"/>`;
-  if (o.brand) g += `<path d="M-90 -230 L-70 -190 L-50 -230 M-30 -230 V-190" stroke="#2A1A14" stroke-width="6" fill="none"/>`;
+  if (o.brand) g += `<circle cx="-60" cy="-215" r="30" fill="none" stroke="#2A1A14" stroke-width="6"/><path d="M-76 -198 L-60 -236 L-44 -198 M-70 -210 H-50" stroke="#2A1A14" stroke-width="6" fill="none"/>`;
   return G(x, y, s, g, flip);
 }
 export function sheep(x, y, s = 1, flip = false) {
@@ -191,16 +202,21 @@ export const B = {
   dynamite: (x, y, s = 1) => G(x, y, s, [-40, 0, 40].map(dx => `<rect x="${dx - 18}" y="-120" width="36" height="120" rx="6" fill="#C83A2A" ${OL(3)}/>`).join('') + `<path d="M-60 -60 H60" stroke="#5A3A26" stroke-width="10"/><path d="M0 -120 Q20 -170 60 -180" stroke="${INK}" stroke-width="4" fill="none"/><circle cx="62" cy="-182" r="10" fill="#FFC85A"/>`),
   moneySack: (x, y, s = 1, txt = '$') => G(x, y, s, `<path d="M-90 0 Q-130 -120 -40 -170 L-60 -210 H60 L40 -170 Q130 -120 90 0Z" fill="#C8B080" ${OL(5)}/><path d="M-50 -190 H50" stroke="#5A3A26" stroke-width="10"/>${T(0, -60, 70, txt, '#3A5A2A')}`),
   map: (x, y, s = 1, step = 3) => { // Americas route: Utah -> New York -> Buenos Aires -> Cholila -> Bolivia
-    let g = `<rect x="-420" y="-300" width="840" height="600" fill="#E9D8A8" ${OL(5)}/>`;
-    g += `<path d="M-260 -260 L-80 -250 L-20 -200 L-60 -140 L-120 -100 L-150 -40 L-110 -10 L-60 10 L0 60 L40 120 L20 200 L-20 260 L-50 280 L-60 200 L-80 100 L-110 40 L-170 -20 L-250 -120Z" fill="#B8A878" ${OL(4)}/>`;
-    const pts = { utah: [-200, -170], ny: [-70, -170], ba: [10, 170], cho: [-40, 220], bol: [-40, 80] };
+    let g = `<rect x="-420" y="-300" width="840" height="600" fill="#BFD4E0" ${OL(5)}/>`;
+    g += `<path d="M-400 -280 L-60 -290 L40 -240 L20 -170 L-40 -120 L-80 -60 L-110 -30 L-60 0 L-30 20 L-50 26 L-130 -20 L-200 -70 L-300 -130 L-400 -190Z" fill="#C8B888" ${OL(4)}/>`;
+    g += `<path d="M-30 34 L90 24 L200 90 L190 150 L130 210 L80 270 L40 292 L20 230 L10 160 L-20 100Z" fill="#C8B888" ${OL(4)}/>`;
+    const pts = { utah: [-260, -180], ny: [-20, -200], ba: [140, 170], cho: [50, 240], bol: [70, 90] };
     const seq = [['utah', 'ny'], ['ny', 'ba'], ['ba', 'cho'], ['cho', 'bol']].slice(0, step);
-    seq.forEach(([a, b]) => { const [x1, y1] = pts[a], [x2, y2] = pts[b]; g += `<path d="M${x1} ${y1} Q${(x1 + x2) / 2 + 80} ${(y1 + y2) / 2} ${x2} ${y2}" stroke="#A82A2A" stroke-width="7" stroke-dasharray="16 10" fill="none"/>`; });
-    const lab = { utah: 'UTAH', ny: 'NEW YORK', ba: 'BUENOS AIRES', cho: 'CHOLILA', bol: 'BOLIVIA' };
+    seq.forEach(([a, b]) => { const [x1, y1] = pts[a], [x2, y2] = pts[b]; g += `<path d="M${x1} ${y1} Q${(x1 + x2) / 2 + 90} ${(y1 + y2) / 2 - 20} ${x2} ${y2}" stroke="#A82A2A" stroke-width="7" stroke-dasharray="16 10" fill="none"/>`; });
+    const lab = { utah: ['UTAH', -22, 'end'], ny: ['NEW YORK', 22, 'start'], ba: ['BUENOS AIRES', 22, 'start'], cho: ['CHOLILA', -22, 'end'], bol: ['BOLIVIA', 22, 'start'] };
     const shown = new Set(seq.flat()); if (!shown.size) shown.add('utah');
-    for (const k of shown) { const [px, py] = pts[k]; g += `<circle cx="${px}" cy="${py}" r="12" fill="#A82A2A" ${OL(3)}/>${T(px + 24, py + 10, 28, lab[k], INK, 'Oswald', 700, 'start')}`; }
+    for (const k of shown) { const [px, py] = pts[k], [t, dx, an] = lab[k]; g += `<circle cx="${px}" cy="${py}" r="12" fill="#A82A2A" ${OL(3)}/>${T(px + dx, py + 10, 30, t, INK, 'Oswald', 700, an)}`; }
     return G(x, y, s, g);
   },
+  wanted: (x, y, s = 1, name = 'BUTCH CASSIDY', rot = -3) => G(x, y, s, `<rect x="-200" y="-280" width="400" height="560" fill="#E9D8A8" ${OL(5)}/>${T(0, -200, 72, 'WANTED')}<rect x="-130" y="-170" width="260" height="220" fill="#B89A6A" ${OL(3)}/><circle cx="0" cy="-90" r="56" fill="#8A6A4A"/><path d="M-62 -110 Q-60 -170 0 -172 Q60 -170 62 -110 L100 -104 Q0 -84 -100 -104Z" fill="#4A3A2A"/><path d="M-110 50 Q0 -40 110 50Z" fill="#5A4030"/>${T(0, 125, name.length > 12 ? 38 : 46, name, INK, 'Oswald', 700)}${T(0, 205, 64, 'REWARD', '#8E2A24', 'Anton', 400)}`, false, rot),
+  bill: (x, y, s = 1, n = '5') => G(x, y, s, `<rect x="-260" y="-120" width="520" height="240" rx="10" fill="#B8CCA0" ${OL(5)}/><rect x="-230" y="-92" width="460" height="184" rx="6" fill="none" stroke="#5A7A4A" stroke-width="5"/><circle cx="0" cy="0" r="70" fill="#D8E4C4" ${OL(4)}/>${T(0, 30, 90, n, '#3A5A2A', 'Anton', 400)}${T(-180, -40, 56, n, '#3A5A2A', 'Anton', 400)}${T(180, 80, 56, n, '#3A5A2A', 'Anton', 400)}`, false, -4),
+  hatFloor: (x, y, s = 1, c = '#4A3E32') => G(x, y, s, `<ellipse cx="0" cy="0" rx="120" ry="26" fill="${c}" ${OL(4)}/><path d="M-60 -4 Q-62 -60 0 -64 Q62 -60 60 -4Z" fill="${shade(c, 0.1)}" ${OL(4)}/>`),
+  flash: (x, y, s = 1) => G(x, y, s, `<path d="M0 -60 L14 -16 L60 -20 L22 6 L40 50 L0 22 L-40 50 L-22 6 L-60 -20 L-14 -16Z" fill="#FFB848" ${OL(3)}/>`),
   dna: (x, y, s = 1) => G(x, y, s, `<rect x="-200" y="-260" width="400" height="520" fill="#F2F4F6" ${OL(5)}/>` + Array.from({ length: 11 }, (_, i) => { const yy = -210 + i * 40, dx = Math.sin(i * 0.7) * 90; return `<path d="M${-dx} ${yy} H${dx}" stroke="#8A9AB0" stroke-width="6"/><circle cx="${-dx}" cy="${yy}" r="10" fill="#3A6A9A"/><circle cx="${dx}" cy="${yy}" r="10" fill="#C84A3A"/>`; }).join('') + `<g transform="rotate(-14)"><rect x="-170" y="150" width="340" height="80" fill="none" stroke="#B82A2A" stroke-width="8"/>${T(0, 208, 52, 'NO MATCH', '#B82A2A')}</g>`),
   candle: (x, y, s = 1) => G(x, y, s, `<rect x="-14" y="-80" width="28" height="80" fill="#F2EADA" ${OL(3)}/><path d="M0 -80 Q-16 -110 0 -136 Q16 -110 0 -80Z" fill="#FFC85A"/>`),
   cross: (x, y, s = 1) => G(x, y, s, `<rect x="-12" y="-200" width="24" height="200" fill="#6A4A30" ${OL(3)}/><rect x="-70" y="-160" width="140" height="22" fill="#6A4A30" ${OL(3)}/><ellipse cx="0" cy="6" rx="110" ry="24" fill="#5A4A3A"/>`),

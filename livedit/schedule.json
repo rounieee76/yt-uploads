@@ -141,9 +141,12 @@
     {
       "subject": "Butch Cassidy",
       "slug": "butch",
-      "status": "rendering",
+      "status": "scheduled",
       "claimed_at": "2026-12-01T07:48:03Z",
-      "run": "A"
+      "run": "A",
+      "video_id": "v7wSdOWP0vw",
+      "publish_at": "2026-12-03T00:00:00Z",
+      "thumb": "inhouse"
     }
   ]
 }
