@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#0E1A12"/>
+<circle cx="400" cy="400" r="330" fill="#13281A" stroke="#7CFC4A" stroke-width="26"/>
+<text x="400" y="530" text-anchor="middle" font-family="Anton" font-size="400" fill="#7CFC4A">$</text>
+<text x="190" y="490" text-anchor="middle" font-family="Anton" font-size="220" fill="#F2F5EE">&lt;</text>
+<text x="610" y="490" text-anchor="middle" font-family="Anton" font-size="220" fill="#F2F5EE">&gt;</text>
+</svg>

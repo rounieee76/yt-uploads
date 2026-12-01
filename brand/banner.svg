@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A12"/><stop offset="1" stop-color="#16301F"/></linearGradient>
+<pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#7CFC4A" stroke-opacity=".07" stroke-width="2"/></pattern></defs>
+<rect width="2560" height="1440" fill="url(#g)"/><rect width="2560" height="1440" fill="url(#grid)"/>
+<polyline points="520,900 760,820 960,860 1180,700 1380,740 1600,560 1820,600 2040,470" fill="none" stroke="#7CFC4A" stroke-opacity=".28" stroke-width="10"/>
+<text x="1280" y="725" text-anchor="middle" font-family="Anton" font-size="150" letter-spacing="5" fill="#F2F5EE">MONEY <tspan fill="#7CFC4A">ENCODEE</tspan></text>
+<text x="1280" y="810" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" letter-spacing="2" fill="#C9D6C4">HOW BUSINESSES REALLY MAKE MONEY — AND WHO PAYS FOR IT</text>
+</svg>
