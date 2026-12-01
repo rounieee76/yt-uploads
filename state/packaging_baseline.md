@@ -44,3 +44,16 @@ Channel 2026-11-29: 20 subscribers, 6,564 total views. Hassan-i Sabbah goes publ
 | 2026-11-30 07:45 | Witold Pilecki (mo4lK1rfm_E) | 16 h | 1 | 0 | 0 | n/a | too new; its Short i7UDyBVHyxQ has 246 views / 9 likes in 16 h — Short works, long video gets no click-through from it yet |
 | 2026-11-30 07:45 | Lucky Luciano (Emj62IQzUAQ) | 8 h | 1 | 0 | 0 | n/a | too new |
 Channel 2026-11-30: 20 subscribers, 6,641 total views, 14 public videos. API traffic (our new-format videos, Nov 26–~28): Browse 16, Suggested 15, Search 3, other 2. Dillinger public Nov 30 13:00Z, Ness Dec 1 00:00Z, Bumpy Dec 1 13:00Z.
+| 2026-12-01 07:45 | Genghis Khan (amLt4aU1bYo) | 111 h | 37 | 2 | 0 | n/a (no browser this run) | +0 in 24 h (exp-005 title). API to ~Nov 28: 28 views, 31.6% viewed. Locked until Dec 2 07:52Z |
+| 2026-12-01 07:45 | Al Capone (Go3wvmMfxZQ) | 104 h | 16 | 0 | 0 | n/a | +4 in 24 h (exp-006 title). API: 61.6% viewed. Locked until Dec 2 07:51Z |
+| 2026-12-01 07:45 | Miyamoto Musashi (EfuDs5yDhh8) | 91 h | 1 | 0 | 0 | n/a | still 1 view after exp-007 title. Locked until Dec 3 |
+| 2026-12-01 07:45 | Jesse James (waDoCElmsSE) | 80 h | 9 | 0 | 0 | n/a | +0 in 24 h; flat → reach problem, but kept as "What If" control until exp-005/006 are judged Dec 2 |
+| 2026-12-01 07:45 | King Leonidas (yiUs8QiOeww) | 67 h | 3 | 0 | 0 | n/a | +1; reach problem; second control until Dec 2, then first title change candidate |
+| 2026-12-01 07:45 | Blackbeard (b82eWqPWf4Y) | 56 h | 28 | 0 | 0 | n/a | RISING (19 → 28) — no change. API retention (11 organic viewers): 64% gone by 3% (~15 s), 73% by 10%, 13.1% avg viewed → story lesson #3 |
+| 2026-12-01 07:45 | Hassan-i Sabbah (1QYvNEo2sSE) | 43 h | 13 | 0 | 0 | n/a | RISING (3 → 13), under 48 h — no change |
+| 2026-12-01 07:45 | Witold Pilecki (mo4lK1rfm_E) | 40 h | 1 | 0 | 0 | n/a | under 48 h (48 h = Dec 1 15:34Z). Short i7UDyBVHyxQ 246 → 255 views in 24 h: the Short has stalled too |
+| 2026-12-01 07:45 | Lucky Luciano (Emj62IQzUAQ) | 32 h | 3 | 0 | 0 | n/a | too new |
+| 2026-12-01 07:45 | John Dillinger (usTXT3WF4oE) | 19 h | 0 | 0 | 0 | n/a | too new |
+| 2026-12-01 07:45 | Eliot Ness (NPY9FSNnqJg) | 8 h | 0 | 0 | 0 | n/a | too new |
+Channel 2026-12-01: 20 subscribers, 7,349 total views. API traffic (channel, Nov 26–28): Browse 280, Suggested 50, Search 9, other 4 (most Browse views are the old business videos). Bumpy public Dec 1 13:00Z, Hercules Dec 2 00:00Z, Audie Dec 2 13:00Z.
+Old business videos 2026-12-01: Advance Auto Parts (U0zRiFwix_8) jumped 20 → 577 views; Planet Fitness (XQGpftHCcCg) now shows PUBLIC (was private on Nov 29), 205 views; dealerships 264, car-wash hit 6,228. Not touched (owner's rule).

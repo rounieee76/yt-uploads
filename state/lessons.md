@@ -7,3 +7,7 @@
    at the end; no slow "in the news" montage before the promise; no channel intro.
 2. **Comeuppance videos hold viewers longer once they click** (avg 4:26–4:31 vs 3:03) — the story structure works; the
    problem there was reach and packaging, not the script.
+3. **Don't open on "nobody knows".** Blackbeard (b82eWqPWf4Y, Lived It): of 11 organic viewers, 64% left by ~15 s and 73% by ~50 s
+   (13% avg viewed; small sample, read 2026-12-01). Its prologue spends lines 5–11 on uncertainty: "born in Bristol, maybe Jamaica",
+   six spellings of his name, "nobody wrote down your childhood". When the early life is undocumented, give it ONE line and jump
+   straight to the first documented dramatic scene; never spend the first 30 s telling the viewer what we don't know.

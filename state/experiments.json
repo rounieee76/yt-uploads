@@ -46,7 +46,7 @@
   "check_after": "2026-11-29",
   "result": {
    "checked_at": "2026-11-29T07:50Z",
-   "note": "Video is private; cannot be judged on public reach.",
+   "note": "Video is private; cannot be judged on public reach. 2026-12-01: API now shows it PUBLIC, still 205 views (no reach since).",
    "verdict": "not judgeable"
   }
  },
@@ -90,10 +90,12 @@
   "hypothesis": "First comeuppance video launched with the hit's thumbnail style; compare its 72 h impressions/CTR with dealerships (834 / 2.2%).",
   "check_after": "2026-11-29",
   "result": {
-   "checked_at": "2026-11-29T07:50Z",
-   "views_after": 20,
-   "note": "Went PUBLIC Nov 28 08:38Z; 20 views in 23 h. Needs its 72 h mark (Dec 1 08:38Z) and Studio impressions/CTR for the comparison with dealerships (834 / 2.2%).",
-   "verdict": "pending (too new)"
+   "checked_at": "2026-12-01T07:45Z",
+   "views_after": 577,
+   "impressions": null,
+   "ctr": null,
+   "note": "20 views at 23 h -> 577 at ~71 h (Data API). Analytics API (lags ~2 d) had 47 through Nov 28, so ~530 came Nov 29-Dec 1. Dealerships comparison: 32 views at the same stage, 264 now. CTR not readable (no Studio browser this run).",
+   "verdict": "likely win on reach (views proxy; CTR unread) — dark-photo launch thumbnail"
   }
  },
  {
