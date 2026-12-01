@@ -1,6 +1,87 @@
 {
- "note": "Work top-down through status=todo. Outlier-found topics are added with origin=outlier and status=candidate (see RUNBOOK step 1).",
+ "note": "Ranked Dec 1 2026 (see research/2026-12-01 and the Topic List doc). Car-owner territory first; paradox title format default.",
  "queue": [
+  {
+   "rank": 1,
+   "working_title": "Why Gas Stations Barely Make Money on Gas",
+   "format": "paradox",
+   "status": "next",
+   "evidence": "Gas Stations Just Got Caught 276K (18x, Fired Carl); Real Reason You Pay $4.50/gal 1.33M; playbook #02 gap",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 2,
+   "working_title": "Car Dealers Don't Want to Sell You a Car",
+   "format": "paradox",
+   "status": "next",
+   "evidence": "'selling loans not cars' comment 2,166 likes; Thomas Sieber dealerships 788K; Snap-on credit 495K (64x)",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 3,
+   "working_title": "Why AutoZone Reads Your Check Engine Light for Free",
+   "format": "paradox",
+   "status": "next",
+   "evidence": "Dark Business of AutoZone 80K (10x); AutoZone/O'Reilly/NAPA 102K; our Advance Auto rising",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 4,
+   "working_title": "Jeep Is (Finally) Getting What They Deserve",
+   "format": "comeuppance",
+   "status": "check-facts",
+   "evidence": "'$90K for a Jeep' 2,715 likes; comeuppance wins only on household brands",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 5,
+   "working_title": "Why Ford Wants You in an $80,000 Truck",
+   "format": "paradox",
+   "status": "queue",
+   "evidence": "$80K truck comments 2,175 likes; Business Seagull version 2.2K = packaging miss",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 6,
+   "working_title": "Why Costco Sells Gas Cheaper Than Anyone",
+   "format": "paradox",
+   "status": "queue",
+   "evidence": "Costco demand; negative: Business Decoded Costco videos 1x/0.6x",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 7,
+   "working_title": "Why Your Car Insurance Went Up When You Didn't Crash",
+   "format": "hidden-cost",
+   "status": "research",
+   "evidence": "More Perfect Union State Farm video 2.13M",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 8,
+   "working_title": "Why Jiffy Lube Wants You Back Every 3,000 Miles",
+   "format": "paradox",
+   "status": "research",
+   "evidence": "hypothesis, no outlier yet",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 9,
+   "working_title": "Why Discount Tire Fixes Your Flat for Free",
+   "format": "paradox",
+   "status": "research",
+   "evidence": "hypothesis, no outlier yet",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
   {
    "slate_no": "05",
    "working_title": "A $5 Basket at Dollar General: How Much Does the Store Keep?",
@@ -8,7 +89,7 @@
    "demand": "1.83M median (strongest in study)",
    "sources_to_pull": "Dollar General 10-K; earnings releases",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -18,7 +99,7 @@
    "demand": "1M+ top video",
    "sources_to_pull": "Costco 10-K and quarterly releases",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -28,7 +109,7 @@
    "demand": "248K median",
    "sources_to_pull": "Public Storage and Extra Space 10-Ks",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -38,7 +119,7 @@
    "demand": "228K median",
    "sources_to_pull": "City permit fee schedules; owner disclosures",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -48,7 +129,7 @@
    "demand": "133K median",
    "sources_to_pull": "Coin Laundry Association; state utility rates",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -58,7 +139,7 @@
    "demand": "112K median",
    "sources_to_pull": "DoorDash 10-K; Gridwise driver-pay data",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -68,7 +149,7 @@
    "demand": "Gap: universal topic, few US videos (7K median)",
    "sources_to_pull": "NACS State of the Industry; EIA gasoline data",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -78,7 +159,7 @@
    "demand": "66K median",
    "sources_to_pull": "ATRI Operational Costs of Trucking; DAT spot rates",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -88,7 +169,7 @@
    "demand": "234K median",
    "sources_to_pull": "Owner disclosures; Starbucks 10-K for contrast",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -98,7 +179,7 @@
    "demand": "138K median",
    "sources_to_pull": "NAMA data; operator disclosures",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -108,7 +189,7 @@
    "demand": "n/a",
    "sources_to_pull": "Cinemark and AMC 10-Ks",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -118,7 +199,7 @@
    "demand": "195K (Topgolf)",
    "sources_to_pull": "Topgolf Callaway filings; operator data",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -128,7 +209,7 @@
    "demand": "n/a",
    "sources_to_pull": "State ratio rules; BLS wages; Child Care Aware",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -138,7 +219,7 @@
    "demand": "n/a",
    "sources_to_pull": "Operator disclosures; insurance quotes",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
@@ -148,35 +229,35 @@
    "demand": "n/a",
    "sources_to_pull": "EIA; AAA cost-to-own",
    "origin": "playbook",
-   "status": "todo",
+   "status": "wait",
    "video_id": null
   },
   {
    "slate_no": "01",
    "working_title": "$20/Month Unlimited Car Wash",
    "origin": "playbook",
-   "status": "done",
+   "status": "wait",
    "video_id": "DjbxaXK8hcw"
   },
   {
    "slate_no": "06",
    "working_title": "5 Boring Businesses",
    "origin": "playbook",
-   "status": "done",
+   "status": "wait",
    "video_id": "_DMac623hvI"
   },
   {
    "slate_no": "11",
    "working_title": "Planet Fitness",
    "origin": "playbook",
-   "status": "done",
+   "status": "wait",
    "video_id": "XQGpftHCcCg"
   },
   {
    "slate_no": "15",
    "working_title": "Car dealer profit",
    "origin": "playbook",
-   "status": "done",
+   "status": "wait",
    "video_id": "syucMyOk2dE"
   }
  ]
