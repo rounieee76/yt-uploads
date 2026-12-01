@@ -137,6 +137,13 @@
       "video_id": "KbO2uhC51pA",
       "publish_at": "2026-12-02T13:00:00Z",
       "thumb": "inhouse"
+    },
+    {
+      "subject": "Butch Cassidy",
+      "slug": "butch",
+      "status": "claimed",
+      "claimed_at": "2026-12-01T07:48:03Z",
+      "run": "A"
     }
   ]
 }
