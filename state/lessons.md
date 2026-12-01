@@ -11,3 +11,4 @@
    (13% avg viewed; small sample, read 2026-12-01). Its prologue spends lines 5–11 on uncertainty: "born in Bristol, maybe Jamaica",
    six spellings of his name, "nobody wrote down your childhood". When the early life is undocumented, give it ONE line and jump
    straight to the first documented dramatic scene; never spend the first 30 s telling the viewer what we don't know.
+4. **The hit's real format is "follow the payment" (owner, Dec 1 2026): business breakdowns, not car videos.** DjbxaXK8hcw follows one $29.99 through Mister Car Wash ($16.60 ops / $3.50 rent / ~$7 wear+interest+tax / $2.94 kept), then answers "is it worth it?". Planet Fitness used the same idea but had NO custom thumbnail → 2.1% CTR, test stopped at 4.1K impressions. Every video = one payment followed dollar by dollar + paradox title with the price + dark high-contrast price thumbnail.
