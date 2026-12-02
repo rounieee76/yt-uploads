@@ -1,9 +1,15 @@
 {
- "date": "2026-12-01",
- "video_id": "v7wSdOWP0vw",
- "title": "What If You Were Born as Butch Cassidy? | The Wild West",
- "channel_format": "Lived It \u2014 born as",
- "subject": "Butch Cassidy",
- "status": "scheduled_public_2026-12-03T00:00:00Z",
- "thumbnail": "in-house (thumb_butch.mjs): AGE 0 baby by a Utah log cabin | Butch with revolver in front of a blown express car, 'TRAIN ROBBER' \u2014 ChatGPT replacement pending (Chrome not reachable from this run)"
+ "date": "2026-12-02",
+ "video_id": "dbFGu4Q4xok",
+ "title": "Why Gas Stations Barely Make Money on Your $3.50 Gallon",
+ "topic": "Gas stations: follow one $3.50 gallon through Casey's FY2026 ($2.56 oil/refining/truck, 52c taxes, 6c card fees, 28c station costs, 2c income tax, ~7c kept); twist: pump is the ad, pizza (58.6% margin) is the business",
+ "category": "gas / convenience stores",
+ "origin": "research-2026-12-01 (queue rank 1)",
+ "title_format": "paradox + price",
+ "payment": "$3.50 gallon",
+ "publish_at": "2026-12-02T19:00:00Z",
+ "status": "scheduled",
+ "thumbnail": "in-house HTML (no Chrome this run): night forecourt pump showing $3.50, 'IT'S THE PIZZA' with PIZZA in red box",
+ "voice": "Sarvam svc-f196aeee (8,150 chars)",
+ "duration": "9:11"
 }

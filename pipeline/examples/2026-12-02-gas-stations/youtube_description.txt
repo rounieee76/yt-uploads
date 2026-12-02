@@ -1,0 +1,33 @@
+This week the average gallon of regular gas in America costs about $3.50 (EIA, week of Nov 30, 2026). Fill up 12 gallons and $42 leaves your card. But out of every $3.50 gallon, the station keeps only about 7 cents - our estimate, built from Casey's own full-year numbers. So where does the rest go, and why does a gas station chain from Iowa rank as the fifth-largest pizza chain in America?
+
+So what really happens to your $3.50? We follow one gallon cent by cent: the oil, the refinery and the truck, federal and state taxes, the card fee, the cost of running the station, and the few cents left at the end. Then the twist: why the pump is the ad and the store is the business.
+
+Chapters
+0:00 Your $3.50 gallon
+1:08 A gas station that sells pizza
+2:35 The number they really watch
+3:45 Follow one $3.50 gallon
+6:34 Who really wins
+8:05 So is cheap gas worth chasing?
+
+Our rough model of a $3.50 gallon (estimates): about $2.56 for crude oil, refining, pipelines and trucking; about 52 cents in federal (18.4) and average state (33.3) taxes; about 6 cents in card fees; about 28 cents to run the station; about 2 cents of income tax; about 7 cents kept. Casey's average fuel margin for the year to April 30, 2026 was 42.6 cents a gallon. The per-gallon cost and profit split is our own allocation of Casey's costs by fuel's share of gross profit (about 35%) - treat every slice as an estimate. Prices vary by state and by day.
+
+Sources
+- EIA, Gasoline and Diesel Fuel Update (Dec 1, 2026 release; Sept 2026 price breakdown): https://www.eia.gov/petroleum/gasdiesel/
+- EIA, How much tax do we pay on a gallon of gasoline: https://www.eia.gov/tools/faqs/faq.php?id=10&t=5
+- EIA, Today in Energy, state gasoline taxes and fees (Feb 12, 2026): https://www.eia.gov/todayinenergy/detail.php?id=67165
+- Casey's, Fourth Quarter and Fiscal Year 2026 results (Jun 9, 2026): https://www.businesswire.com/news/home/20260609792833/en/Caseys-Announces-Fourth-Quarter-and-Fiscal-Year-Results
+- NACS, U.S. Convenience In-Store Sales Top $340 Billion (Apr 15, 2026): https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-%24340-billion
+- Fortune, Casey's gas station pizza chain (Aug 29, 2026): https://fortune.com/2026/08/29/caseys-gas-station-pizza-chain-fortune-500-gen-z-texas/
+- Casey's, 50th anniversary (2018): https://www.caseys.com/about-us/news/caseys-celebrates-50th-anniversary
+- Casey's, 40 years of pizza: https://blog.caseys.com/articles/celebrate-40-years-of-caseys-pizza-perfection
+- Wikipedia, Casey's: https://en.wikipedia.org/wiki/Casey%27s
+
+Music: "Surreptitious" and "Syntheticity" by Tanner Helland, licensed under CC BY 4.0 - https://github.com/tannerhelland/free-music
+Sound effects: SFX Kit by Wyzowl (CC0) - https://github.com/wyzowl/sfx-kit
+
+Per-gallon splits are our estimates from public filings and government data, labelled on screen. Not financial advice. Not affiliated with Casey's or any company shown.
+
+Do you go inside when you stop for gas - and what do you usually buy? Tell us in the comments.
+
+#gasprices #business #moneyencode

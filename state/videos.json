@@ -74,5 +74,20 @@
   "origin": "format proven: 'Your Life as Genghis Khan' 105K/8 days; Born in Lore format",
   "status": "deleted (2026-12-01, owner channel reset; API returns no item on 2026-12-02)",
   "thumbnail": "ChatGPT split AGE 0 baby with blood clot | khan, 'ABANDONED'"
+ },
+ {
+  "date": "2026-12-02",
+  "video_id": "dbFGu4Q4xok",
+  "title": "Why Gas Stations Barely Make Money on Your $3.50 Gallon",
+  "topic": "Gas stations: follow one $3.50 gallon through Casey's FY2026 ($2.56 oil/refining/truck, 52c taxes, 6c card fees, 28c station costs, 2c income tax, ~7c kept); twist: pump is the ad, pizza (58.6% margin) is the business",
+  "category": "gas / convenience stores",
+  "origin": "research-2026-12-01 (queue rank 1)",
+  "title_format": "paradox + price",
+  "payment": "$3.50 gallon",
+  "publish_at": "2026-12-02T19:00:00Z",
+  "status": "scheduled",
+  "thumbnail": "in-house HTML (no Chrome this run): night forecourt pump showing $3.50, 'IT'S THE PIZZA' with PIZZA in red box",
+  "voice": "Sarvam svc-f196aeee (8,150 chars)",
+  "duration": "9:11"
  }
 ]
