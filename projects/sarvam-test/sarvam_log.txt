@@ -1,0 +1,10 @@
+1 sentences (3 phrases generated, 117 chars billed)
+2 sentences (4 phrases generated, 149 chars billed)
+3 sentences (7 phrases generated, 242 chars billed)
+4 sentences (8 phrases generated, 273 chars billed)
+5 sentences (12 phrases generated, 428 chars billed)
+6 sentences (14 phrases generated, 462 chars billed)
+7 sentences (15 phrases generated, 502 chars billed)
+8 sentences (16 phrases generated, 513 chars billed)
+9 sentences (17 phrases generated, 532 chars billed)
+DONE 9 sentences, 17 phrases generated, 532 characters sent to Sarvam
