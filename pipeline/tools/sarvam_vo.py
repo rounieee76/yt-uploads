@@ -9,7 +9,7 @@ from these files without calling Kokoro.
 
 Usage: python sarvam_vo.py <project dir containing script/narration.json>
 Env:   SARVAM_API_KEY (required), SARVAM_VOICE (default: owner's voice),
-       SARVAM_PACE (default 1.0), SARVAM_LANG (default en-IN)
+       SARVAM_PACE (default 1.1), SARVAM_LANG (default en-IN)
 """
 import base64, hashlib, io, json, os, sys, time
 import requests, soundfile as sf
@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from voice import normalize  # same text normalisation as the Kokoro path
 
 VOICE = os.environ.get("SARVAM_VOICE", "svc-f196aeee-d970-4c31-9628-ff0c2fe591f2")
-PACE = os.environ.get("SARVAM_PACE", "1.0")
+PACE = os.environ.get("SARVAM_PACE", "1.1")
 LANG = os.environ.get("SARVAM_LANG", "en-IN")
 URL = "https://api.sarvam.ai/voices/clone"
 
@@ -44,7 +44,7 @@ def main():
     key = os.environ.get("SARVAM_API_KEY")
     if not key:
         raise SystemExit("SARVAM_API_KEY is not set (add it as a repo secret)")
-    speed = os.environ.get("SPEED", "1.12")  # voice.py hashes with SPEED; keep the default in step
+    speed = PACE  # voice.py hashes Sarvam clips with SARVAM_PACE; keep the defaults in step
     script = json.load(open(f"{root}/script/narration.json"))
     os.makedirs(f"{root}/work/vo", exist_ok=True)
     i, made, chars = 0, 0, 0

@@ -25,12 +25,32 @@ def year(m):
         return num2words(y)
     return num2words(y, to="year")
 
+def decimal(m):
+    """1.05 -> 'one point zero five' (digit by digit after the point)."""
+    whole, frac = m.group(0).split(".")
+    return num2words(int(whole)) + " point " + " ".join(num2words(int(d)) for d in frac)
+
+def money(m):
+    """$29.99 -> 'twenty-nine ninety-nine', $3 -> 'three dollars', $1.05 billion -> 'one point zero five billion dollars'."""
+    whole = int(m.group(1).replace(",", "")); cents = m.group(2); scale = (m.group(3) or "").strip()
+    if scale:
+        n = decimal(re.match(r".*", f"{whole}.{cents}")) if cents else num2words(whole)
+        return f"{n} {scale} dollars"
+    if cents and len(cents) == 2 and cents != "00":
+        if whole == 0:
+            return f"{num2words(int(cents))} cents"
+        return f"{num2words(whole)} {num2words(int(cents))}" if whole < 100 else f"{num2words(whole)} dollars and {num2words(int(cents))} cents"
+    return f"{num2words(whole)} dollar" + ("" if whole == 1 else "s")
+
 def normalize(t):
     t = t.replace("CDK", "C D K").replace("CARS Rule", "Cars Rule").replace("CEO", "C E O").replace("GM ", "G M ").replace("AutoNation", "Auto Nation").replace("pretax", "pre-tax")
     t = t.replace("U.S.", "U S").replace("FTC", "F T C").replace("IPO", "I P O")
     t = t.replace("SUVs", "S U Vs").replace("Take 5", "Take Five").replace("CoStar", "Co-Star")
     t = t.replace("Worldpac", "World Pac").replace("Carquest", "Car Quest").replace("AutoZone", "Auto Zone").replace("NAPA", "Napa").replace("S and P", "S and P")
     t = t.replace("…", ".").replace("—", ", ")
+    t = re.sub(r"(\d)%", r"\1 percent", t)
+    t = re.sub(r"\$(\d[\d,]*)(?:\.(\d+))?(\s+(?:million|billion|trillion))?", money, t)
+    t = re.sub(r"\b\d+\.\d+\b", decimal, t)
     t = re.sub(r"\b(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m.group(1)), to="ordinal"), t)
     t = re.sub(r"\b(19|20)\d{2}\b", year, t)
     t = re.sub(r"\b\d{1,3}(,\d{3})+\b", lambda m: num2words(int(m.group(0).replace(",", ""))), t)
@@ -43,6 +63,7 @@ def main():
     if not sarvam:
         from kokoro_onnx import Kokoro
         k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
+    spd = os.environ.get("SARVAM_PACE", "1.1") if sarvam else SPEED  # must match sarvam_vo.py
     script = json.load(open(f"{ROOT}/script/narration.json"))
     os.makedirs(f"{ROOT}/work/vo", exist_ok=True)
     out, tl, t, i = [], [], 0.0, 0
@@ -50,7 +71,7 @@ def main():
         for pi, para in enumerate(sec["paras"]):
             for si, text in enumerate(para):
                 say = normalize(text)
-                h = hashlib.md5(f"{VOICE}{SPEED}{say}".encode()).hexdigest()[:10]
+                h = hashlib.md5(f"{VOICE}{spd}{say}".encode()).hexdigest()[:10]
                 fn = f"{ROOT}/work/vo/s{i:04d}_{h}.wav"
                 if not os.path.exists(fn) and sarvam:
                     raise SystemExit(f"missing Sarvam clip {fn}: run the sarvam-voice GitHub Action (or sarvam_vo.py) first")
