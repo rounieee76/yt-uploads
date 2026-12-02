@@ -28,7 +28,7 @@ MOODS = {  # pace multiplier, gain in dB
     "fast":  (1.10, 0.0),
     "punch": (0.97, 2.0),
 }
-STRESS_PACE, STRESS_GAIN = 0.88, 2.5
+STRESS = {"": (1.0, 0.0), "lean": (0.94, 1.5), "full": (0.88, 2.5)}  # pace, dB
 
 MARK = re.compile(r"\[(slow|fast|soft|punch|calm)\]\s*")
 
@@ -41,7 +41,7 @@ def clean(text):
 
 
 def parse(text):
-    """-> mood, [(phrase, stressed, pause_after_seconds), ...]"""
+    """-> mood, [(phrase, stress "" | "lean" | "full", pause_after_seconds), ...]"""
     m = MARK.match(text)
     mood = m.group(1) if m else None
     t = MARK.sub("", text).replace("…", "||").replace("...", "||")
@@ -50,14 +50,18 @@ def parse(text):
         chunk = parts[i]
         gap = {"||": LONG, "|": BEAT}.get(parts[i + 1], JOIN) if i + 1 < len(parts) else 0.0
         bits = [b for b in re.split(r"(\*[^*]+\*)", chunk) if b.strip()]
-        for j, b in enumerate(bits):
-            stressed = b.startswith("*")
-            words = b.strip("*").strip()
-            if not re.search(r"\w", words):        # a lone comma/period: glue to previous phrase
-                if out:
-                    out[-1] = (out[-1][0] + words, out[-1][1], out[-1][2])
-                continue
-            out.append((words, stressed, gap if j == len(bits) - 1 else JOIN))
+        words = "".join(b.strip("*") for b in bits).strip()
+        if not re.search(r"\w", words):          # a lone comma/period: glue to previous phrase
+            if out:
+                out[-1] = (out[-1][0] + words, out[-1][1], out[-1][2])
+            continue
+        # Splitting mid-line makes each piece sound like its own sentence (choppy), so a phrase
+        # is never cut around a stressed word: a phrase that IS the stress (after a pause) gets
+        # full stress; stress inside a phrase leans the whole phrase (a little slower and louder).
+        real = [b for b in bits if b.startswith("*") or re.search(r"\w", b)]
+        whole = len(real) == 1 and real[0].startswith("*")
+        lean = not whole and any(b.startswith("*") for b in bits)
+        out.append((words, "full" if whole else "lean" if lean else "", gap))
     return mood, out
 
 

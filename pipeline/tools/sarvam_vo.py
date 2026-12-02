@@ -40,7 +40,7 @@ def say_one(text, key, pace=None):
 
 
 def main():
-    from direct import parse, assemble, MOODS, STRESS_PACE, STRESS_GAIN
+    from direct import parse, assemble, MOODS, STRESS
     root = os.path.abspath(sys.argv[1])
     key = os.environ.get("SARVAM_API_KEY")
     if not key:
@@ -60,9 +60,12 @@ def main():
                     mp, mg = MOODS[mood]
                     pieces = []
                     for words, stressed, pause in phrases:
-                        p = round(float(PACE) * mp * (STRESS_PACE if stressed else 1.0), 2)
+                        sp, sg = STRESS[stressed]
+                        p = round(float(PACE) * mp * sp, 2)
                         p = min(2.0, max(0.5, p))
                         spoken = normalize(words)
+                        if pause > 0 and not spoken.rstrip()[-1:] in ",.?!:;":
+                            spoken = spoken.rstrip() + ","  # unfinished thought: keep the voice up, not a full stop
                         ph = hashlib.md5(f"{VOICE}{p}{spoken}".encode()).hexdigest()[:12]
                         pf = f"{root}/work/vo/ph/{ph}.wav"
                         if not os.path.exists(pf):
@@ -72,7 +75,7 @@ def main():
                             assert sr == 24000, f"expected 24 kHz, got {sr}"
                             sf.write(pf, a, sr); made += 1; chars += len(spoken)
                         a, _ = sf.read(pf, dtype="float32")
-                        pieces.append((a, mg + (STRESS_GAIN if stressed else 0.0), pause))
+                        pieces.append((a, mg + sg, pause))
                     sf.write(fn, assemble(pieces), 24000)
                 i += 1
                 print(f"{i} sentences ({made} phrases generated, {chars} chars billed)", flush=True)
