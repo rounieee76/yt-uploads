@@ -25,6 +25,8 @@ def year(m):
         return num2words(y)
     return num2words(y, to="year")
 
+from direct import clean  # strips delivery markup (| || *stress* [mood]) for captions
+
 def decimal(m):
     """1.05 -> 'one point zero five' (digit by digit after the point)."""
     whole, frac = m.group(0).split(".")
@@ -83,7 +85,7 @@ def main():
                 nz = np.where(np.abs(a) > 0.01)[0]
                 if len(nz):
                     a = a[max(0, nz[0] - 240): nz[-1] + 1200]
-                tl.append({"i": i, "sec": sec["id"], "para": f"{sec['id']}.{pi}", "text": text, "say": say,
+                tl.append({"i": i, "sec": sec["id"], "para": f"{sec['id']}.{pi}", "text": clean(text), "say": say,
                            "start": round(t, 3), "end": round(t + len(a) / SR, 3)})
                 out.append(a); t += len(a) / SR
                 last_s = si == len(para) - 1

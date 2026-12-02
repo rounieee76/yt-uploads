@@ -1,4 +1,24 @@
-{"title": "Sarvam voice test 2", "sections": [{"id": "open", "chapter": "Test", "paras": [[
-"Every single month, 2.3 million members pay one company to wash their cars, whether the car is dirty or not.",
-"Out of every $29.99 a member pays, the company keeps about $3.",
-"In 2025, Mister brings in $1.05 billion, and members make up 79% of its wash sales."]]}]}
+{
+ "title": "Sarvam directed test 3",
+ "sections": [
+  {
+   "id": "open",
+   "chapter": "Test",
+   "paras": [
+    [
+     "[slow] Every single month, | 2.3 million people pay one company to wash their cars... whether the car is dirty or not.",
+     "That company is Mister Car Wash.",
+     "[slow] And out of every $29.99 a member pays... the company keeps about || *$3*."
+    ],
+    [
+     "[calm] You've probably seen the offer.",
+     "You pull up to a bright blue tunnel off the highway, | and a screen asks: | $15 for one wash, | or unlimited washes for $29.99 a month.",
+     "[fast] Wash twice, | and it pays for itself.",
+     "[punch] It feels like you're beating the system.",
+     "[soft] You're not.",
+     "[punch] You *are* the system."
+    ]
+   ]
+  }
+ ]
+}

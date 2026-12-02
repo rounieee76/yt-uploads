@@ -23,11 +23,11 @@ LANG = os.environ.get("SARVAM_LANG", "en-IN")
 URL = "https://api.sarvam.ai/voices/clone"
 
 
-def say_one(text, key):
+def say_one(text, key, pace=None):
     for attempt in range(5):
         r = requests.post(URL, headers={"api-subscription-key": key},
                           files={"voice_id": (None, VOICE), "text": (None, text),
-                                 "language_code": (None, LANG), "pace": (None, PACE),
+                                 "language_code": (None, LANG), "pace": (None, str(pace or PACE)),
                                  "output_audio_codec": (None, "wav"),
                                  "speech_sample_rate": (None, "24000")},
                           timeout=120)
@@ -40,32 +40,43 @@ def say_one(text, key):
 
 
 def main():
+    from direct import parse, assemble, MOODS, STRESS_PACE, STRESS_GAIN
     root = os.path.abspath(sys.argv[1])
     key = os.environ.get("SARVAM_API_KEY")
     if not key:
         raise SystemExit("SARVAM_API_KEY is not set (add it as a repo secret)")
     speed = PACE  # voice.py hashes Sarvam clips with SARVAM_PACE; keep the defaults in step
     script = json.load(open(f"{root}/script/narration.json"))
-    os.makedirs(f"{root}/work/vo", exist_ok=True)
+    os.makedirs(f"{root}/work/vo/ph", exist_ok=True)
     i, made, chars = 0, 0, 0
     for sec in script["sections"]:
         for para in sec["paras"]:
             for text in para:
                 say = normalize(text)
-                if len(say) > 1000:
-                    raise SystemExit(f"sentence {i} is {len(say)} chars; Sarvam allows 1000. Split it.")
                 h = hashlib.md5(f"{VOICE}{speed}{say}".encode()).hexdigest()[:10]
                 fn = f"{root}/work/vo/s{i:04d}_{h}.wav"
                 if not os.path.exists(fn):
-                    a, sr = sf.read(io.BytesIO(say_one(say, key)), dtype="float32")
-                    if a.ndim > 1:
-                        a = a.mean(axis=1)
-                    assert sr == 24000, f"expected 24 kHz, got {sr}"
-                    sf.write(fn, a, sr)
-                    made += 1; chars += len(say)
+                    mood, phrases = parse(text)
+                    mp, mg = MOODS[mood]
+                    pieces = []
+                    for words, stressed, pause in phrases:
+                        p = round(float(PACE) * mp * (STRESS_PACE if stressed else 1.0), 2)
+                        p = min(2.0, max(0.5, p))
+                        spoken = normalize(words)
+                        ph = hashlib.md5(f"{VOICE}{p}{spoken}".encode()).hexdigest()[:12]
+                        pf = f"{root}/work/vo/ph/{ph}.wav"
+                        if not os.path.exists(pf):
+                            a, sr = sf.read(io.BytesIO(say_one(spoken, key, p)), dtype="float32")
+                            if a.ndim > 1:
+                                a = a.mean(axis=1)
+                            assert sr == 24000, f"expected 24 kHz, got {sr}"
+                            sf.write(pf, a, sr); made += 1; chars += len(spoken)
+                        a, _ = sf.read(pf, dtype="float32")
+                        pieces.append((a, mg + (STRESS_GAIN if stressed else 0.0), pause))
+                    sf.write(fn, assemble(pieces), 24000)
                 i += 1
-                print(f"\r{i} sentences ({made} new, {chars} chars billed)", end="", flush=True)
-    print(f"\nDONE {i} sentences, {made} generated, {chars} characters sent to Sarvam")
+                print(f"{i} sentences ({made} phrases generated, {chars} chars billed)", flush=True)
+    print(f"DONE {i} sentences, {made} phrases generated, {chars} characters sent to Sarvam")
 
 
 if __name__ == "__main__":
