@@ -39,8 +39,10 @@ def normalize(t):
     return t.replace("-", " ") if False else t
 
 def main():
-    from kokoro_onnx import Kokoro
-    k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
+    sarvam = VOICE.startswith("svc-")  # owner's Sarvam AI cloned voice: clips come from sarvam_vo.py
+    if not sarvam:
+        from kokoro_onnx import Kokoro
+        k = Kokoro(f"{ROOT}/models/kokoro-v1.0.onnx", f"{ROOT}/models/voices-v1.0.bin")
     script = json.load(open(f"{ROOT}/script/narration.json"))
     os.makedirs(f"{ROOT}/work/vo", exist_ok=True)
     out, tl, t, i = [], [], 0.0, 0
@@ -50,6 +52,8 @@ def main():
                 say = normalize(text)
                 h = hashlib.md5(f"{VOICE}{SPEED}{say}".encode()).hexdigest()[:10]
                 fn = f"{ROOT}/work/vo/s{i:04d}_{h}.wav"
+                if not os.path.exists(fn) and sarvam:
+                    raise SystemExit(f"missing Sarvam clip {fn}: run the sarvam-voice GitHub Action (or sarvam_vo.py) first")
                 if not os.path.exists(fn):
                     a, sr = k.create(say, voice=VOICE, speed=SPEED, lang="en-us")
                     sf.write(fn, a, sr)
