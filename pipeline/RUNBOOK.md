@@ -1,9 +1,12 @@
 # Money Encode daily video — production runbook
 
-This is what the daily scheduled run does, start to finish. It produces one faceless explainer for the
-**Money Encode** channel ("Money Encodee", channel ID `UC_4MlW0Gh4XhvooLjLZCigA`), uploads it **private**, and
-records it in `state/latest.json`. A separate scheduled task flips it to **public at ~2 PM ET** (see the end).
-Worked example of every file: `pipeline/examples/car-washes-2026-11-24/` (published as `UPrz3aBKHPk`).
+This is what the daily scheduled run does, start to finish. It produces one faceless **business breakdown** for the
+**Money Encode** channel ("Money Encodee", channel ID `UC_4MlW0Gh4XhvooLjLZCigA`), voiced in the owner's own
+**Sarvam AI cloned voice**, uploads it private and **schedules it to go public at 2:00 PM ET** (YouTube `publishAt`).
+**Read first:** `state/lessons.md` rule 4 and the "follow the payment" spine in step 3. Our only hit
+(DjbxaXK8hcw, 6.2K) followed one $29.99 payment through a business; every video now does that for a different
+business most Americans pay (NOT car-only — owner, Dec 1 2026). Ranked topics: `state/topic_queue.json`; research
+behind them: `research/2026-12-01/` and the doc "Money Encodee — Topic List & Research".
 
 Budget: ~2.5–3 h of work (render alone ~25 min). Work unattended: never stop to ask; if a step cannot be done to
 the quality bar, do not upload, and tell the owner why (step 16).
@@ -66,22 +69,18 @@ learn from their titles:
 6. Note: whether a channel is monetized is not visible in the API; do not claim it. Views, subs, dates and titles are.
 
 **c. Choose today's topic.**
-- Default (2 of every 3 days): the **first `status:"todo"` item** in `state/topic_queue.json` (the playbook slate,
-  in priority order: Dollar General, Costco hot dog, self storage, food truck, laundromat, DoorDash, gas station,
-  trucking, then Tier B).
-- Every 3rd day (count the last two entries in `state/videos.json`; if neither came from an outlier): the strongest
-  outlier candidate. A very strong outlier (≥ 1M views or ratio ≥ 10, published ≤ 30 days ago) may jump the queue any day.
-- Never repeat a subject from `state/videos.json` in the last 30 days; at most 2 car-related videos per 7 days.
-- Title: read `state/title_patterns.md` first and write 3 title options from the strongest **rising** patterns that
-  honestly fit the facts, then pick one and record its pattern name in `title_format`. Without a better-evidenced
-  pattern, the playbook title style (price + question, e.g. "A $5 Basket at Dollar General: How Much Does the Store
-  Keep?") is the default for slate topics. Use the comeuppance title ("<Brand> Is (Finally) Getting What They
-  Deserve…") only when there is a real, dated, verified fall AND it is a household brand. For outlier topics, follow the
-  outlier's proven title pattern in our own words.
-- Mark the chosen item `status:"in_progress"`; after upload set `status:"done"` and `video_id`. If the run fails, set
-  it back to `todo`.
-- Record `origin` (playbook / outlier), `title_format` and `slate_no` in the `state/videos.json` entry.
-- Write the decision, the data behind it and the outlier list to `research/topic.md`.
+- Take the **lowest `rank` item with `status` "next", then "retest", then "queue"** in `state/topic_queue.json`
+  (ranked Dec 1 2026 from the playbook + outliers + comments). Skip "check-facts" items until the facts check out,
+  and "research" items until the daily review task has found a second outlier for them.
+- A new outlier topic from step b may go first only if it fits the format (one payment most Americans make, followed
+  dollar by dollar) AND has ≥ 3x its channel median AND repeated demand in comments on 2+ channels.
+- Mix businesses: at most 2 car-related videos in any 7 days. Never repeat a subject from the last 30 days.
+- Title: default = the **paradox family with the price** ("Car Washes Want You on $29.99/Month.", "Costco Wants Your
+  $65, Not Your Groceries", "Why Gas Stations Barely Make Money on Gas"): median 10x its channel, 6 of 8 ≥ 3x
+  (research/2026-12-01). Never copy an existing outlier's exact title on the same topic (8 buffet copies flopped).
+  Comeuppance only for a household brand with a verified, dated fall. ≤ 60 characters, honest.
+- Mark the item `status:"in_progress"`; after upload `status:"done"` + `video_id`; on failure set it back.
+- Record `origin`, `title_format`, `payment` in the `state/videos.json` entry; write the decision to `research/topic.md`.
 
 ## 2. Research and fact-check
 WebSearch + WebFetch; prefer primary sources (SEC filings, company releases, court dockets, regulator releases).
@@ -91,24 +90,55 @@ description. Copyright: never reproduce more than a short exact quote from any s
 
 ## 3. Script → `script/narration.json`
 First read `state/lessons.md` and apply every rule in it (they come from our own retention data).
-Same structure as the example (sections → paragraphs → sentences; section `id` + `chapter`). 1,800–2,600 words.
-Comeuppance spine (when the title is "[X] Is/Are (Finally) Getting What They Deserve…"): dated cold open (3-4 facts,
-each worse) → paradox line → promise → [sting] → glory days → how the money works (our identity segment: who pays,
-what one dollar becomes) → fall #1/#2/#3 → the other side → it happened before → verdict that answers the title →
-"Next on Money Encode: …".
-Playbook spine (default for slate topics with a price-question title; PLAYBOOK.txt section 7): 0:00–0:40 open
-inside a specific US scene in present tense (you at the Dollar General register with a $5 basket; a price on a screen),
-no logo, no "in this video" → 0:40–1:10 one sentence that makes the ordinary strange + a quick list of what's coming
-→ sting → how it got here with one human character (founder/CEO, name card) → re-hook every 60–120 s, each reveal
-bigger → ~5:00 return to the opening scene → the math as a scene (what we searched, what is missing, an estimate in
-2–3 labelled parts with assumptions out loud, real documents) → the twist (who really wins) → payoff that answers the
-title in one number and calls back to the opening scene → "Next on Money Encode: …". Rules: median sentence 10-13 words; ≤ 1 viewer question per 2 min; numbers tied to a
-picture; ≥ 1 honest admission; US English and units; write money as words the voice reads well ("654 million dollars",
-"22 dollars and 40 cents"); avoid symbols in narration. The first section's last sentence is followed by the logo sting.
+Same JSON structure as the examples (sections → paragraphs → sentences; section `id` + `chapter`). **1,300–1,900
+words (8–12 min)**: the hit was 9:04.
 
-## 4. Voice
-`cd /home/claude/ce && nohup tools/venv/bin/python tools/voice.py > work/voice.log 2>&1 &` then poll the log
-(~1 min per minute of audio). Output `work/voice.wav`, `work/timeline.json`. Voice: Kokoro `am_michael`, speed 1.12 (~158 wpm).
+**Follow-the-payment spine (default; copied from the hit DjbxaXK8hcw, chapters in its description):**
+1. *0:00 cold open* — the scale in one line ("Every single month, 2.3 million people pay one company…"), the price,
+   and the shock number: what the company actually keeps from it. Then put the viewer in the scene (the screen, the
+   receipt, the card) in present tense, and the flip: "It feels like you're beating the system. You're not. You ARE
+   the system." Then the promise list: where the rest of the money goes + the twist teaser. **The first 15 s must
+   restate the title's promise with its price on screen** (the hit lost 43% by 0:55). No logo before the promise.
+2. *How it became this business* — one founder/company, present tense, the mechanism that changed the math.
+3. *The viewer's paradox* — the one number the business really cares about (visits, refills, cancellations); one
+   honest admission ("we tried to find the real number…").
+4. *Follow one payment* — split the price into 3–5 labelled slices from the latest 10-K / earnings / trade data, with
+   assumptions out loud ("a rough model; treat every slice as an estimate"); plant "remember that number".
+5. *The twist* — who really wins (landlord, private equity, the membership, the float, the data).
+6. *Payoff* — recap every slice on the price, answer "is it worth it for you?", then "Next time…" teasing the next
+   queue topic.
+Rules: median sentence 10–13 words; ≤ 1 viewer question per 2 min; numbers tied to a picture; US English and units.
+Write money as **digits with $** ("$29.99", "$1.05 billion", "79%"): `voice.py` turns them into natural speech.
+
+**Delivery direction (required — the owner's Sarvam voice has no emotion controls, so we direct it):**
+`pipeline/tools/direct.py` performs this markup; captions show the words without it.
+- `[slow]` hook lines and reveals · `[calm]` setup/explanations · `[fast]` quick asides · `[soft]` the quiet beat
+  before or after a twist ("You're not.") · `[punch]` confident punchlines and section endings. One tag per sentence,
+  at its start; untagged sentences read at normal pace. Vary it: never the same tag on more than 3 sentences in a row.
+- `|` a short beat (lists, "a screen asks: | $15 for one wash, | or…"); `...` or `||` a long pause before every
+  reveal number ("the company keeps about || *$3*."). 2–5 long pauses per minute, never two in one sentence.
+- `*word*` stress: only the reveal word/number or the contrast word ("You *are* the system"). A stressed phrase that
+  follows a pause gets full stress; stress inside a phrase leans the whole phrase. ≤ 1 stress per sentence.
+- Sentences ≤ 1,000 characters (Sarvam's limit; ours are far shorter).
+Comeuppance spine (only when that title is used): dated cold open → paradox line → promise → glory days → how the
+money works → falls → the other side → verdict → "Next on Money Encode".
+
+## 4. Voice (owner's Sarvam AI voice, via the GitHub Action `sarvam-voice`)
+The workspace cannot reach api.sarvam.ai; the Action in this repo can (repo secret `SARVAM_API_KEY`; never print or
+ask for the key). Voice id `svc-f196aeee-d970-4c31-9628-ff0c2fe591f2`, pace 1.1, `en-IN`.
+```
+S=<slug>; mkdir -p /home/claude/yt-uploads/projects/$S/script
+cp /home/claude/ce/script/narration.json /home/claude/yt-uploads/projects/$S/script/
+cd /home/claude/yt-uploads && git add projects/$S && git commit -qm "voice $S" && git pull -q --rebase && git push -q
+old=$(git ls-remote origin refs/heads/vo/$S | cut -f1)   # then poll every 30 s (max 20 min) until it changes
+git fetch -q origin +refs/heads/vo/$S:refs/remotes/origin/vo/$S
+git show origin/vo/$S:projects/$S/sarvam_log.txt | tail -3       # must end "DONE …", not "FAILED"
+for f in $(git ls-tree -r --name-only origin/vo/$S projects/$S/work/vo); do r=${f#projects/$S/work/vo/}; mkdir -p /home/claude/ce/work/vo/$(dirname $r); git show origin/vo/$S:$f > /home/claude/ce/work/vo/$r; done
+cd /home/claude/ce && VOICE=svc-f196aeee-d970-4c31-9628-ff0c2fe591f2 tools/venv/bin/python tools/voice.py
+```
+Any change to a sentence's text or markup after this needs the Action again (it only re-voices changed phrases).
+If the log says FAILED (quota 402, key 403) or no branch appears in 20 min: do **not** fall back to another voice;
+stop, set the topic back to "next", and tell the owner exactly what failed.
 
 ## 5. Scenes → `/home/claude/ce/tools/scenes.mjs`
 Copy the example's structure and components from `tools/lib.mjs` (text, count, doc, headline, person, usmap, kiosk,
@@ -148,8 +178,9 @@ impressions; the light-gray minimal style got 2.2% on dealerships. Default = **p
 shows the story + 2–4 huge words** (white, thick black outline, ALL CAPS, one word/number in a red box). Text must
 add a hook the title does not say (title = the topic, thumbnail = the twist). No real logos, no faces of real people.
 1. **Preferred — ChatGPT in the owner's Chrome** (only if `mcp__claude-in-chrome__*` tools are present and respond):
-   load the chrome-browser skill; if several browsers are connected, use "Browser 1 (macOS)" deviceId
-   `f12d6f9c-d4c0-43a7-9562-90df22077005` (`select_browser`); new tab → `https://chatgpt.com/`; send:
+   load the chrome-browser skill; use the owner's "Rounit Main" profile: `select_browser` deviceId
+   `ea97dc27-10ac-40c3-a84d-cdf229087593` (owner's request, Nov 27 2026); if it is not connected use "Browser 1 (macOS)"
+   `f12d6f9c-d4c0-43a7-9562-90df22077005`, else the fallback below; new tab → `https://chatgpt.com/`; send:
    > Create an image: a 16:9 YouTube thumbnail, 1280x720, photorealistic, high contrast, saturated, cinematic
    > lighting. Scene: <ONE CONCRETE SCENE THAT SHOWS THE STORY, foreground object + background>. Big bold text across
    > the top-left in white with a thick black outline, all caps: "<2-4 WORDS>". The word <WORD> has a red highlight box
@@ -184,17 +215,22 @@ git add v && git commit -qm "stage" && git push -qf origin stage && git checkout
 URLs: `https://raw.githubusercontent.com/rounieee76/yt-uploads/stage/v/video.mp4` and `…/v/thumbnail.jpg`
 (check both return 200 with curl -I).
 
-## 12. Upload (private)
+## 12. Upload (private) and schedule
 `youtube_upload_video` with: title, description, `video` and `thumbnail` = the raw URLs, `privacy_status: private`,
-`category_id: "27"`, 8–12 tags, `made_for_kids: "false"`, `notify_subscribers: "false"`, `default_language: "en"`,
+`category_id: "27"`, 8–12 tags, `made_for_kids: "false"`, `notify_subscribers: "true"`, `default_language: "en"`,
 `default_audio_language: "en"`, `license: "youtube"`. Keep the returned video `id`.
+Then schedule it: `publishAt` = the next **2:00 PM America/New_York** that is ≥ 2 h away and not used by another video in
+`state/videos.json` (EST = UTC−5 until 2027-03-14, then UTC−4). PUT `https://www.googleapis.com/youtube/v3/videos`
+(tool `youtube_make_api_mutating_request`, `querystring {"part":"status"}`) with body
+`{"id":"<id>","status":{"privacyStatus":"private","publishAt":"<UTC ISO>","selfDeclaredMadeForKids":false,"embeddable":true,"license":"youtube","publicStatsViewable":true}}`;
+GET it back and confirm `publishAt` and the custom thumbnail.
 
 ## 13. Clean up
 Overwrite the branch with a placeholder so the files leave the repo (deleting is blocked):
 `git checkout -q --orphan clr && git rm -rqf . ; echo staging > STAGE.md && git add STAGE.md && git commit -qm clear && git push -qf origin clr:stage && git checkout -q -f main && git branch -D clr`
 
 ## 14. Record state (main branch)
-Write `state/latest.json` = `{"date","video_id","title","topic","category","origin","title_format","status":"private_awaiting_publish"}` and
+Write `state/latest.json` = `{"date","video_id","title","topic","category","origin","title_format","publish_at":"<UTC>","status":"scheduled"}` and
 append the same object to `state/videos.json`; update `state/topic_queue.json` and `state/outliers.json`. Copy `script/narration.json`, `script/sfx_cues.json`,
 `research/claims.md`, `research/topic.md`, `tools/scenes.mjs` into `pipeline/examples/<date>-<slug>/` so the next run
 can learn from it. Commit and push main.
@@ -206,20 +242,15 @@ file < 95 MB · thumbnail text spelled correctly.
 
 ## 16. Tell the owner
 Send one short message (SendUserMessage; PushNotification if available): the video link, title, why this topic
-(one line with the data), and "It goes public at about 2 PM ET (12:30 AM IST). To stop it, set it to Unlisted in
-YouTube Studio before then." If you did not upload, say exactly what failed.
+(one line with the data), and "It goes public at 2 PM ET (12:30 AM IST). To stop it, set it to Unlisted or Draft in
+YouTube Studio before then." Send the thumbnail with SendUserFile. If you did not upload, say exactly what failed.
 
 ---
-## Publish task (separate schedule, ~1:53 PM ET daily)
-Read `https://raw.githubusercontent.com/rounieee76/yt-uploads/main/state/latest.json` (or clone the repo). GET
-`videos?part=status,processingDetails&id=<id>`. Only if `privacyStatus` is `private` and `uploadStatus` is
-`processed`: PUT `https://www.googleapis.com/youtube/v3/videos?part=status` with body
-`{"id":"<id>","status":{"privacyStatus":"public","selfDeclaredMadeForKids":false,"embeddable":true,"publicStatsViewable":true,"license":"youtube"}}`
-and header `Content-Type: application/json`. If it is `unlisted` (owner vetoed) or already `public`, do nothing.
-Then message the owner with the result.
+## Publish (no separate task any more)
+Videos are scheduled with `publishAt` in step 12, so YouTube publishes them itself at 2 PM ET.
 
 ---
-## Review & re-package task (separate schedule, ~2:41 AM ET = 1:11 PM IST daily, when the owner's laptop is usually on)
+## Review, research & re-package task (separate schedule, ~1:41 AM ET = 12:11 PM IST daily, before the production run)
 Goal: raise CTR and reach of videos already out. Clone the repo (or `git pull`). Push with `git pull --rebase` first (the production task also writes state files).
 1. **Measure.** For every public video ≤ 45 days old:
    - Studio (best — has impressions and CTR): if Claude in Chrome responds, open
@@ -250,5 +281,16 @@ Goal: raise CTR and reach of videos already out. Clone the repo (or `git pull`).
    experiments past `check_after`: CTR and impressions/day after vs before, verdict win/loss/flat. Add wins and losses
    to `state/title_patterns.md` (titles) and the "thumbnail rules" list in `state/packaging_baseline.md`; add story
    lessons to `state/lessons.md`. The production task reads these files in step 1 and step 3.
-5. Commit and push main; message the owner: one line per video (impr · CTR · views · diagnosis), changes made,
+5. **Research for the queue (Jake Trinder's method, research/2026-12-01/jake_trinder_talk*.txt).**
+   - Comments: read the top 40 comments (`commentThreads`, order relevance) on our videos from the last 14 days and on
+     the 3 newest outliers in `state/outliers.json`. Log repeated asks in `research/comments.md` (ask, video, likes).
+     A comment counts as demand only when the same ask appears on 2+ channels AND an outlier (≥ 3x its channel
+     median) backs the topic — never a single comment.
+   - Outliers: run 4–6 searches from the seed list (business-breakdown phrases like "how * makes money", "why * don't
+     care how much", "want you to", "where does your * go", plus everyday payments: subscriptions, memberships, fees,
+     fast food, groceries, gas, insurance, phone, streaming, rent, delivery). Score uploads against their own channel
+     median; throw out paid-looking views (huge views, very few comments/likes); log flops of a format too.
+   - Re-rank `state/topic_queue.json`: add a candidate only if it fits the format (one payment most Americans make,
+     followed dollar by dollar), with its evidence; move "research" items to "queue" once a second outlier backs them.
+6. Commit and push main; message the owner: one line per video (impr · CTR · views · diagnosis), changes made,
    experiment results.
