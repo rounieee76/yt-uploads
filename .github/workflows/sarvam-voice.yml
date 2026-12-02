@@ -1,22 +1,25 @@
 name: sarvam-voice
 # Voices a video script with the owner's Sarvam AI cloned voice.
 # Needs the repo secret SARVAM_API_KEY (Settings -> Secrets and variables -> Actions).
-# Output: branch vo/<project name> holding <project>/work/vo/*.wav, ready for pipeline/tools/voice.py.
+# Starts by itself when projects/<name>/script/narration.json is pushed to main,
+# or by hand from the Actions tab. Output: branch vo/<name> holding projects/<name>/work/vo/*.wav,
+# ready for pipeline/tools/voice.py (VOICE=<voice id>).
 on:
+  push:
+    branches: [main]
+    paths: ["projects/*/script/narration.json"]
   workflow_dispatch:
     inputs:
       project:
         description: "Repo folder that contains script/narration.json (e.g. projects/gas-station)"
         required: true
-      pace:
-        description: "Sarvam pace 0.5-2.0"
-        default: "1.0"
-      voice:
-        description: "Sarvam voice id"
-        default: "svc-f196aeee-d970-4c31-9628-ff0c2fe591f2"
 
 permissions:
   contents: write
+
+env:
+  SARVAM_VOICE: svc-f196aeee-d970-4c31-9628-ff0c2fe591f2
+  SARVAM_PACE: "1.0"
 
 jobs:
   voice:
@@ -24,22 +27,36 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install requests soundfile numpy num2words
-      - name: Voice every sentence
+      - name: Find the projects to voice
+        id: find
+        run: |
+          if [ -n "${{ inputs.project }}" ]; then
+            echo "list=${{ inputs.project }}" >> "$GITHUB_OUTPUT"
+          else
+            list=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'projects/*/script/narration.json' | xargs -r -n1 dirname | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
+            echo "list=$list" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Voice and push clips to vo/<name>
         env:
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
-          SARVAM_VOICE: ${{ inputs.voice }}
-          SARVAM_PACE: ${{ inputs.pace }}
-        run: python pipeline/tools/sarvam_vo.py "${{ inputs.project }}"
-      - name: Push clips to branch vo/<project>
         run: |
-          name=$(basename "${{ inputs.project }}")
           git config user.name rounieee76
           git config user.email rounieee76@users.noreply.github.com
-          git checkout -b "vo/$name"
-          git add -f "${{ inputs.project }}/work/vo"
-          git commit -m "Sarvam voice clips for $name"
-          git push -f origin "vo/$name"
+          for p in ${{ steps.find.outputs.list }}; do
+            name=$(basename "$p")
+            echo "== $p"
+            mkdir -p "$p/work/vo"
+            python pipeline/tools/sarvam_vo.py "$p" > "$p/sarvam_log.txt" 2>&1 || echo "FAILED (exit $?)" >> "$p/sarvam_log.txt"
+            cat "$p/sarvam_log.txt"
+            git checkout -q -B "vo/$name" "${{ github.sha }}"
+            git add -f "$p/work/vo" "$p/sarvam_log.txt"
+            git commit -qm "Sarvam voice clips for $name"
+            git push -qf origin "vo/$name"
+            git checkout -q "${{ github.sha }}"
+          done
