@@ -1,0 +1,213 @@
+{
+ "title": "Why Gas Stations Barely Make Money on Your $3.50 Gallon",
+ "sections": [
+  {
+   "id": "open",
+   "chapter": "Your $3.50 gallon",
+   "paras": [
+    [
+     "[slow] This week, | the average gallon of regular gas in America costs about $3.50.",
+     "[calm] You fill up 12 gallons, | and $42 leaves your card.",
+     "[slow] And out of every $3.50 gallon, | the station you just bought it from keeps about || *7 cents*.",
+     "[fast] That's our estimate, built from one big chain's own numbers, and we'll show you every step of the math."
+    ],
+    [
+     "[calm] Picture the pump at night.",
+     "The numbers spin faster than you can read them, and the total climbs past $30, then $40.",
+     "[punch] It feels like the station is the one getting rich.",
+     "[soft] It isn't.",
+     "[punch] The gas is the *ad*. | The store is the business."
+    ],
+    [
+     "[calm] So today we're following one $3.50 gallon from the pump, all the way through the company, cent by cent.",
+     "We'll see who takes the biggest cut, | who gets paid just because you used a card, | and why a gas station chain from Iowa ended up as one of the biggest pizza sellers in America.",
+     "[slow] And at the end, | the one number that decides whether the station wins or loses on you."
+    ]
+   ]
+  },
+  {
+   "id": "casey",
+   "chapter": "A gas station that sells pizza",
+   "paras": [
+    [
+     "[calm] It's 1968, in Boone, Iowa.",
+     "A man named Don Lamberti buys a small service station from the Square Deal Oil Company.",
+     "He's done this before: for nine years, he's run a station in Des Moines that he turned into a little convenience store.",
+     "He names the new one after his friend and gasoline supplier, K.C. Fish.",
+     "[soft] Casey's."
+    ],
+    [
+     "[calm] Then he makes an unusual choice.",
+     "Instead of chasing big cities, Casey's goes from small town to small town.",
+     "One of its executives later put it simply: they went from small town to small town, building Casey's.",
+     "Today, about two thirds of its stores are in places with 20,000 people or fewer."
+    ],
+    [
+     "[slow] And in 1984, | Casey's starts selling *pizza*.",
+     "[calm] A year later, the pizza is being made from scratch, inside the store.",
+     "In a lot of those towns, there's no Domino's or Pizza Hut down the road.",
+     "Casey's says about half of its stores have no national pizza chain competing nearby."
+    ],
+    [
+     "[slow] Now jump to April 2026.",
+     "[calm] Casey's has 2,944 stores, | $17.6 billion in yearly revenue, | and $714 million in profit.",
+     "It's the third-largest convenience store chain in the country.",
+     "And by Bank of America's count, measured by prepared food and fountain drink sales, it's the fifth-largest pizza chain in the United States.",
+     "[punch] A gas station company, | fifth in *pizza*."
+    ]
+   ]
+  },
+  {
+   "id": "paradox",
+   "chapter": "The number they really watch",
+   "paras": [
+    [
+     "[calm] Here's the strange part.",
+     "Across the whole industry, fuel is 65% of everything America's convenience stores sell.",
+     "[slow] But it brings in only || *38.8%* of their gross profit.",
+     "The other 61% comes from inside the store: the coffee, the energy drinks, the cigarettes, the hot food."
+    ],
+    [
+     "[calm] And the biggest piece of that is food.",
+     "Across the industry, foodservice is 28.5% of in-store sales, but 38.9% of in-store gross profit.",
+     "[punch] The hot case by the register earns more than its share."
+    ],
+    [
+     "[calm] So the number a gas station really cares about isn't how many gallons you pump.",
+     "[punch] It's whether you walk through the door."
+    ],
+    [
+     "[calm] We tried to find out how many people who stop for gas also go inside.",
+     "Casey's doesn't publish that number, | and neither does NACS, the industry's own trade group.",
+     "What NACS does publish is this.",
+     "In 2025, the average convenience store rang up about 45,000 transactions a month.",
+     "[slow] And that number *fell*, | by 2.7%.",
+     "[soft] Fewer people are coming in.",
+     "[calm] Keep that in mind, | because it's the real threat to this whole business."
+    ]
+   ]
+  },
+  {
+   "id": "follow",
+   "chapter": "Follow one $3.50 gallon",
+   "paras": [
+    [
+     "[calm] Now let's follow the money.",
+     "This is a rough model, so treat every slice as an estimate.",
+     "We start with this week's national average, about $3.50 a gallon, and Casey's numbers for its last full year, which ended in April 2026."
+    ],
+    [
+     "[slow] The first and biggest slice leaves before the gas ever reaches the station.",
+     "[calm] The crude oil, | the refinery, | the pipeline, | and the tanker truck.",
+     "[slow] Together, | about || *2 dollars and 56 cents*.",
+     "In September, the government's own breakdown put crude oil alone at about half the price of a gallon."
+    ],
+    [
+     "[calm] Slice two is taxes.",
+     "The federal government takes 18.4 cents a gallon, a number that hasn't changed since 1993.",
+     "The average state adds another 33.3 cents.",
+     "[fast] In California it's almost 71 cents, | in Alaska it's 9, | which is a big part of why your price isn't the national average.",
+     "[slow] Federal and state together, | about || *52 cents*."
+    ],
+    [
+     "[calm] And here's something most drivers never think about.",
+     "Convenience stores sell about 80% of all the fuel Americans buy.",
+     "In 2025, their average price fell from $3.30 to $3.11 a gallon, | so their fuel sales fell 5.4%, to $476.3 billion, | even though they sold slightly more gallons.",
+     "[soft] The station doesn't set most of that price. | It mostly passes it along."
+    ],
+    [
+     "[calm] What's left for the station is the fuel margin.",
+     "At Casey's, over the whole year, it averaged 42.6 cents a gallon.",
+     "[punch] And out of that, | the station has to pay for *everything*."
+    ],
+    [
+     "[calm] First, your card.",
+     "Casey's paid $279 million in credit card fees last year.",
+     "That's about 1.6% of every dollar it took in, | or roughly *6 cents* on a $3.50 gallon."
+    ],
+    [
+     "[calm] Then the store itself.",
+     "The people at the register, | the electricity, | the land and the building, | the pumps and the underground tanks, | and the interest on the loans that paid for them.",
+     "If we give the fuel side its fair share of those costs, based on how much of the gross profit it brings in, that's about *28 cents* a gallon.",
+     "[fast] Then income tax on what's left, | about 2 cents."
+    ],
+    [
+     "[slow] And what Casey's actually keeps, | after everything, | is about || *7 cents*.",
+     "[punch] Remember that number.",
+     "[calm] On your 12-gallon, $42 fill-up, that's about 84 cents."
+    ],
+    [
+     "[calm] And it moves.",
+     "A year earlier, Casey's fuel margin was 38.7 cents, about 4 cents lower.",
+     "[slow] Four cents doesn't sound like much, | but when you only keep seven, | four cents is *everything*."
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "chapter": "Who really wins",
+   "paras": [
+    [
+     "[calm] So who really wins on a gallon of gas?",
+     "[soft] Not the station.",
+     "[calm] Governments take about 52 cents, more than seven times what Casey's keeps.",
+     "The card companies take about 6 cents, almost as much as Casey's keeps, without pumping a drop.",
+     "[fast] Across the whole industry, card fees hit a record $21.3 billion in 2025."
+    ],
+    [
+     "[soft] But here's the twist.",
+     "[calm] The station isn't really trying to win on gas.",
+     "[punch] It's trying to win on *you*."
+    ],
+    [
+     "[calm] Inside a Casey's, prepared food and fountain drinks carry a 58.6% gross margin.",
+     "On a $3.50 gallon, the fuel margin works out to about 12%.",
+     "[slow] So do the math.",
+     "Your whole $42 fill-up leaves Casey's about 5 dollars and 11 cents of gross profit, before any costs.",
+     "To make that same money inside, it only has to sell you about 8 dollars and 72 cents of pizza and fountain drinks.",
+     "[punch] The gas gets you to stop. | The *pizza* pays the bills."
+    ],
+    [
+     "[calm] You can see it in the totals.",
+     "Last year, Casey's made $2.68 billion of gross profit inside its stores, and $1.5 billion from fuel.",
+     "[slow] Inside sales were just over a third of its revenue, | but they brought in almost || *two thirds* of its gross profit."
+    ],
+    [
+     "[soft] Now remember those 45,000 transactions a month, | falling.",
+     "[calm] That's the real danger.",
+     "Not a cheaper station across the street.",
+     "[punch] Fewer people walking *in*."
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "chapter": "So is cheap gas worth chasing?",
+   "paras": [
+    [
+     "[calm] So, one more time, | your $3.50 gallon.",
+     "About 2 dollars and 56 cents for the oil, the refinery and the truck.",
+     "About 52 cents in taxes.",
+     "About 6 cents to the card companies.",
+     "[fast] About 28 cents to run the station, | and about 2 cents in income tax.",
+     "[slow] And about || *7 cents* for the company."
+    ],
+    [
+     "[calm] Is it worth driving across town to save 10 cents a gallon?",
+     "On 12 gallons, that's $1.20, and most of the price was set before the station ever saw the gas.",
+     "[calm] Shopping around is smart, | but mostly you're shopping oil prices and taxes.",
+     "[fast] Some stations post a lower price for cash, | and that gap is the card fee, showing itself."
+    ],
+    [
+     "[soft] And here's the thing.",
+     "[calm] The station doesn't mind you hunting for cheap gas.",
+     "[punch] Because the number that decides whether it wins on you isn't the price on the sign.",
+     "[slow] It's whether you || *walk inside*."
+    ],
+    [
+     "[calm] Next time on Money Encode: a $5 basket at Dollar General, and how much of it the store really keeps."
+    ]
+   ]
+  }
+ ]
+}
