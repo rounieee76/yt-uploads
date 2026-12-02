@@ -118,7 +118,14 @@
   },
   "hypothesis": "Reach problem (28 views in 63 h; impressions unread, almost surely < 1,000). Born in Lore's newest title pattern ('Live the X's Entire Life in 10 Minutes') gave his fastest start (Doom 131K in 19 h, 218K in 43 h). The title is honest: the video is 9:40. Compare views/day and Studio impressions over the next 72 h with the 'What If You Were Born as' videos (Musashi, Jesse James, Leonidas) left unchanged.",
   "check_after": "2026-12-02T07:52Z",
-  "result": null
+  "result": {
+   "checked_at": "2026-12-02T06:45Z",
+   "views_after": null,
+   "impressions": null,
+   "ctr": null,
+   "note": "Video deleted Dec 1 2026 when the owner moved the channel back to Money Encodee business breakdowns (commit 7557b30); API returns no item.",
+   "verdict": "not judgeable (video deleted)"
+  }
  },
  {
   "id": "exp-006",
@@ -139,7 +146,14 @@
   },
   "hypothesis": "Same as exp-005 (replicate the title pattern on a second video). Video is 9:29, so 'in 10 Minutes' is honest.",
   "check_after": "2026-12-02T07:51Z",
-  "result": null
+  "result": {
+   "checked_at": "2026-12-02T06:45Z",
+   "views_after": null,
+   "impressions": null,
+   "ctr": null,
+   "note": "Video deleted Dec 1 2026 when the owner moved the channel back to Money Encodee business breakdowns (commit 7557b30); API returns no item.",
+   "verdict": "not judgeable (video deleted)"
+  }
  },
  {
   "id": "exp-007",
@@ -160,6 +174,37 @@
   },
   "hypothesis": "Reach problem (1 view in 67 h; impressions unread). Tests a THIRD title pattern, Born in Lore's Marston variant ('<Name>'s Whole Life, But It's Yours', 410K), instead of repeating 'in 10 Minutes' (exp-005/006, video is 7:55 so 'in 10 Minutes' would not be honest anyway). Jesse James and Leonidas stay on 'What If You Were Born as' as controls.",
   "check_after": "2026-12-03T07:50Z",
+  "result": {
+   "checked_at": "2026-12-02T06:45Z",
+   "views_after": null,
+   "impressions": null,
+   "ctr": null,
+   "note": "Video deleted Dec 1 2026 when the owner moved the channel back to Money Encodee business breakdowns (commit 7557b30); API returns no item.",
+   "verdict": "not judgeable (video deleted)"
+  }
+ },
+ {
+  "id": "exp-008",
+  "video_id": "UPrz3aBKHPk",
+  "changed_at": "2026-12-02T06:52Z",
+  "change": "title (2nd title change on this video; 2 of max 3 changes)",
+  "before": {
+   "title": "The $29.99 Car Wash Bubble Just Popped",
+   "impressions": null,
+   "ctr": null,
+   "views": 34,
+   "views_per_day": "~0/day since Nov 28 (32 on Nov 26 -> 34 on Nov 29 -> 34 on Dec 2)",
+   "avg_view_pct": "37% (API, 34 views lifetime)",
+   "traffic": "Suggested 22, Subscriber/Browse 6, Search 4 (API to Nov 29)",
+   "last_studio": "398 impressions / 4.3% CTR (Nov 25)",
+   "window": "published Nov 24 08:45Z, 8.9 days old; last change Nov 26 10:47Z (exp-001, flat)"
+  },
+  "after": {
+   "title": "Car Washes Get $29.99/Month. So Why Did Zips Go Bankrupt?",
+   "note": "A 70-char draft ('Millions Pay $29.99/Month for Car Washes. So Why Did Zips Go Bankrupt?') was live ~1 min at 06:51Z, replaced at 06:52Z to meet the <= 60-char rule. Description, tags, category, languages re-sent unchanged and verified in the API response."
+  },
+  "hypothesis": "Reach problem (impressions far below 1,000; views flat 6 days after exp-001). exp-001's 'Bubble Just Popped' is a news/decline frame (Decline/'Anymore' patterns 0.5x median, research/2026-12-01). Switch to the paradox family with the price (median 10.4x, 6 of 8 >= 3x; Dec 2: Business Decoded paradox titles 24x/16x/7.3x/5.9x while same-channel 'How X Turns...' titles 0.4-0.5x). Honest: the video opens on Zips' $654M bankruptcy and says members are paying more than ever. Judge by views/day and Studio impressions vs the 0/day baseline.",
+  "check_after": "2026-12-05T06:52Z",
   "result": null
  }
 ]

@@ -11,3 +11,12 @@ Format: **pattern** · formula · examples (views, date) · channels using it ·
 - **Paradox** ("Why <Business> Wants You To / Gives You So Much / Doesn't Care How Much You Eat") · median 10.4x, middle half 2.2–22x, 6 of 8 ≥3x · OUR DEFAULT. Copied topics flop (8 buffet copies: 76–8.3K) — new topic only.
 - **Comeuppance** · median 1.7x, 0.6–9.6x, 9 of 23 ≥3x · household brands with a verified fall only.
 - Dark business 1.9x (2/5) · Self-destruct 1.2x (0/8) · Caught 0.9x · Decline/"Anymore" 0.5x — avoid the last three.
+
+## Dec 2 2026 measurement (82 uploads, 3 channels scored vs own median; research/2026-12-02)
+- **Tiny-price survival** · "How Do $<tiny price> <Business> Survive in <City>?" · Boss Talks Money: $1 Pizza Shops 117x (417K), $2 Hot Dog Carts 17x (61K), $2 Taco Stands 1.8x (6.4K) → median 17x, 2 of 3 ≥3x · RISING (channel is 11 weeks old). Close cousin "How $5 Pizza Chains Actually Make Money?" 48x. Swap test: Business Decoded "How a $1.50 Pizza Slice Makes No Sense in NYC" 1.3x — same topic 8 days later; copies still flop.
+- **Paradox, restaurant value** · "Why <Chain> Gives You So Much Food for $X" · Business Decoded: Chili's 24x, Olive Garden 16x, Cheesecake 7.3x, Five Guys 5.9x. Same channel, same month: "How Applebee's Turns a Cheap Deal Into a Massive Profit" 0.5x, "How Restaurants Turn a $15 Meal Into a $30 Bill" 0.4x, "Red Lobster's Second Bet on Endless Shrimp" 0.4x → the generous-paradox frame wins, the "they're tricking you" frame flops.
+- **It's not the X** · "How <Business> Really Makes Money (It's Not the <Y>)" · The Hidden Cut median 136 views; 4 of 24 ≥3x (dollar stores 54x); its copies of OUR topics flopped: Planet Fitness 0.5x, Costco 0.4x, car dealerships 1.1x, car washes 1.7x, movie popcorn 0.5x · mixed — topic does the work, not the formula.
+- **Why your <bill> keeps going up** (phone, streaming) · 11 faceless videos Oct-Nov: 1-133 views, 0 outliers · AVOID.
+- **Why <chains> want you to order in the app** · 3 videos, 14-31 views · AVOID.
+- **Costco business-model explainers** · 11 videos since Sep on 11 small channels: 132-829 views each, none broke out · SATURATED.
+- Our exp-008 (Dec 2): UPrz3aBKHPk "The $29.99 Car Wash Bubble Just Popped" → "Car Washes Get $29.99/Month. So Why Did Zips Go Bankrupt?" (decline frame → paradox + price). Result due Dec 5.

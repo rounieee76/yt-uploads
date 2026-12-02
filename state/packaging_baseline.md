@@ -57,3 +57,13 @@ Channel 2026-11-30: 20 subscribers, 6,641 total views, 14 public videos. API tra
 | 2026-12-01 07:45 | Eliot Ness (NPY9FSNnqJg) | 8 h | 0 | 0 | 0 | n/a | too new |
 Channel 2026-12-01: 20 subscribers, 7,349 total views. API traffic (channel, Nov 26–28): Browse 280, Suggested 50, Search 9, other 4 (most Browse views are the old business videos). Bumpy public Dec 1 13:00Z, Hercules Dec 2 00:00Z, Audie Dec 2 13:00Z.
 Old business videos 2026-12-01: Advance Auto Parts (U0zRiFwix_8) jumped 20 → 577 views; Planet Fitness (XQGpftHCcCg) now shows PUBLIC (was private on Nov 29), 205 views; dealerships 264, car-wash hit 6,228. Not touched (owner's rule).
+
+# Money Encodee — Dec 2 2026 (back to business breakdowns; Lived It videos deleted Dec 1)
+Studio not reachable this run (no Chrome in a cloud run) → impressions/CTR unread. Data API views at 06:45Z; Analytics API (to Nov 29).
+| video | age | views (Dec 1 → Dec 2) | avg % viewed | lost by 10% | traffic (API) | diagnosis | action |
+|---|---|---|---|---|---|---|---|
+| Car Washes Want You on $29.99/Month. (DjbxaXK8hcw) | 29 d | 6,228 → 6,228 | 24-32% | 43% (Nov) | Browse 178, Suggested 24 (Nov 20-29) | flat 9+ days; old Studio CTR 3.9% on 34K impr = best we have; problem was retention | none — rule allows a thumbnail swap after 7 flat days, but no ChatGPT thumbnail path this run and the current one is our best-CTR thumbnail |
+| Car Washes comeuppance (UPrz3aBKHPk) | 8.9 d | 34 → 34 | 37% | n/a (34 views) | Suggested 22, Browse 6, Search 4 | reach (398 impr Nov 25; 0 views/day since Nov 28) | TITLE → "Car Washes Get $29.99/Month. So Why Did Zips Go Bankrupt?" (exp-008) |
+| Car Dealerships (syucMyOk2dE) | 6.5 d | 264 → 264 | 31% | 51% | Browse 228, Suggested 30 | story: 51% gone by ~75 s, rel. retention 0.42-0.53 early | none (lesson 5) |
+| Advance Auto Parts (U0zRiFwix_8) | 4 d public | 577 → 621 (+44; peak day Nov 29 = 272) | 34% | 51% | Browse 293, Suggested 16, Search 6 | story: Browse test ran, retention ended it | none (lesson 5) |
+Deleted (API: no item): Planet Fitness XQGpftHCcCg, 5 Boring Businesses _DMac623hvI, all Lived It videos. Channel: 20 subs, 7,716 views, 4 public videos.
