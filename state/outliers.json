@@ -664,5 +664,19 @@
   "fits_format": true,
   "note": "gas demand confirmed again (our gas video already out)",
   "date_found": "2026-12-03"
+ },
+ {
+  "date_found": "2026-12-03",
+  "video_id": "vX2qy1RGtb8",
+  "channel": "The Aisle Report",
+  "title": "Dollar General Just Got Caught Doing What No Store Would Dare",
+  "views": 128590,
+  "subs": 1370,
+  "ratio": "94x subs; ~14x channel average (278K views / 31 videos); channel created 2026-08-02",
+  "published": "2026-11-02",
+  "topic": "Dollar General FTC pricing lawsuit",
+  "format": "scandal explainer",
+  "title_pattern": "<Brand> Just Got Caught ...",
+  "note": "likes 630 / comments 57 - engagement on the low side"
  }
 ]

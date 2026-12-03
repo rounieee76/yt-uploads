@@ -1,0 +1,38 @@
+Spend $5 at Dollar General and the company keeps about 18 cents - our estimate, built from Dollar General's own full-year results for the year ended January 30, 2026. And yet in October 2026, the FTC and 20 states sued Dollar General, alleging it charged customers more at the register than the price on the shelf. These are allegations; nothing has been proven in court, and Dollar General says it will defend the case.
+
+So what really happens to your $5? We follow one basket cent by cent: the products, the warehouses and the trucks; the cost of running 20,000+ stores; interest and taxes; the few cents left at the end - and who collects more of your $5 than the company keeps.
+
+Chapters
+0:00 Your $5 at Dollar General
+1:12 Nothing over a dollar
+2:27 The number they really watch
+3:44 Follow one $5 basket
+5:25 Who really wins
+7:49 So should you shop there?
+
+Our rough model of $5 spent at Dollar General (estimates, scaled from fiscal 2025 results): about $3.47 for the products, warehouses and trucking (cost of goods sold, 69.3% of sales); about $1.28 for running the stores and the company (SG&A, 25.5%); about 3 cents of interest; about 5 cents of income tax; about 18 cents kept (net income, 3.5%). Lease cost was $1.99 billion in fiscal 2025, about 23 cents of every $5, spread across the first two slices. Per-store figures are our arithmetic (net sales and net income divided by 20,893 stores).
+
+The lawsuit: FTC et al. v. Dollar General Corporation, No. 3:26-cv-01693, U.S. District Court for the Middle District of Tennessee, filed October 26, 2026. Figures quoted from the complaint (29,265 consumer complaints; the Cleveland undercover purchase; the egg price example; staffing) are allegations. Past settlements (Pennsylvania 2025, Ohio 2023) were made without any admission of wrongdoing.
+
+Sources
+- Dollar General, Fourth Quarter and Fiscal Year 2025 results (Mar 12, 2026): https://www.sec.gov/Archives/edgar/data/29534/000110465926026697/tm268519d1_ex99.htm
+- Dollar General 10-K for fiscal 2025, lease note (filed Mar 20, 2026), via edgar.tools: https://app.edgar.tools/companies/DG/disclosures/leases
+- Dollar General 10-K for fiscal 2024 (store staffing, leased stores, price points): https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/dg-20250131x10k.htm
+- FTC complaint, FTC et al. v. Dollar General: https://www.ftc.gov/system/files/ftc_gov/pdf/DollarGeneral-Complaint.pdf
+- AP via ABC11, "Dollar General is sued by the FTC and 20 states..." (Oct 27, 2026): https://abc11.com/story/dollar-general-is-sued-ftc-20-states-whats-being-described-deceptive-pricing/19984515/
+- FOX Business via KTVU, Dollar General's response (Oct 29, 2026): https://www.ktvu.com/news/dollar-general-sued-ftc-20-states-accused-overcharging-customers
+- Pennsylvania Attorney General, $1.55 million settlement (Dec 9, 2025): https://www.attorneygeneral.gov/?p=32538
+- Ohio Attorney General, lawsuit (Nov 1, 2022): https://ohioattorneygeneral.gov/Media/News-Releases/November-2022/AG-Yost-Sues-Dollar-General-Over-Deceptive-Pricing
+- Journal-News, $1 million Ohio settlement: https://www.journal-news.com/news/investigation-of-area-dollar-general-stores-prompts-1m-settlement/CXSU5RDAIZCDLMPFPB42AWA6MQ/
+- Dollar General company history: https://www.dg.com/content/dollargeneral/en/about-us/history
+- Cal Turner Jr., Vanderbilt News (Nov 19, 2018): https://news.vanderbilt.edu/2018/11/19/the-value-of-a-dollar-how-a-simple-pricing-idea-launched-the-retail-giant-dollar-general/
+- Dollar General Newsroom, Fast Facts: https://newscenter.dollargeneral.com/company-facts/fast-facts
+
+Music: "Surreptitious" and "Syntheticity" by Tanner Helland, licensed under CC BY 4.0 - https://github.com/tannerhelland/free-music
+Sound effects: SFX Kit by Wyzowl (CC0) - https://github.com/wyzowl/sfx-kit
+
+Per-basket splits are our estimates from public filings, labelled on screen. Lawsuit claims are allegations, not findings. Prices shown on tags and receipts in illustrations are examples. Not financial or legal advice. Not affiliated with Dollar General or any company shown.
+
+Have you ever caught a shelf tag and a receipt that didn't match? Where - and what happened at the counter? Tell us in the comments.
+
+#dollargeneral #business #moneyencode

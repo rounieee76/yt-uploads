@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(file:///home/claude/ce/tools/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:M;src:url(file:///home/claude/ce/tools/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;font-family:M;background:radial-gradient(ellipse at 75% 45%,#3a3218 0%,#15120a 50%,#050403 100%);position:relative}
+.shelf{position:absolute;left:0;width:1280px;height:26px;background:linear-gradient(#6b6250,#2c271c);box-shadow:0 12px 30px rgba(0,0,0,.8)}
+.prod{position:absolute;border-radius:8px;opacity:.55;filter:blur(1.5px)}
+.tag{position:absolute;left:640px;top:300px;width:300px;background:#fff;border-top:22px solid #FFD23F;padding:14px 20px 18px;transform:rotate(-4deg);box-shadow:0 20px 40px rgba(0,0,0,.7)}
+.tag .l{font-size:22px;font-weight:800;color:#555;letter-spacing:.08em}.tag .p{font-size:96px;font-weight:900;color:#111;line-height:1}
+.rc{position:absolute;left:960px;top:150px;width:290px;height:560px;background:#f3efe2;transform:rotate(6deg);padding:26px 24px;font-family:monospace;box-shadow:0 30px 60px rgba(0,0,0,.8)}
+.rc div{display:flex;justify-content:space-between;font-size:26px;font-weight:700;color:#333;margin:10px 0}
+.circle{position:absolute;left:1115px;top:248px;width:165px;height:92px;border:8px solid #ff2a1f;border-radius:50%;transform:rotate(-8deg);box-shadow:0 0 20px rgba(255,40,30,.6)}
+.t{position:absolute;left:40px;font-weight:900;color:#fff;-webkit-text-stroke:12px #000;paint-order:stroke fill;letter-spacing:-1px;line-height:1}
+.box{background:#e1131a;padding:0 20px 8px;border-radius:10px;-webkit-text-stroke:0;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+</style></head><body>
+<div class="shelf" style="top:250px"></div><div class="shelf" style="top:560px"></div>
+<div class="prod" style="left:600px;top:120px;width:90px;height:130px;background:#3a6fd1"></div>
+<div class="prod" style="left:700px;top:90px;width:110px;height:160px;background:#e8e3d4"></div>
+<div class="prod" style="left:820px;top:140px;width:80px;height:110px;background:#d9472b"></div>
+<div class="prod" style="left:610px;top:430px;width:120px;height:130px;background:#c9a24a"></div>
+<div class="prod" style="left:860px;top:450px;width:90px;height:110px;background:#4c8c3a"></div>
+<div class="tag"><div class="l">SHELF PRICE</div><div class="p">$3.95</div></div>
+<div class="rc">
+ <div style="justify-content:center;letter-spacing:.25em">RECEIPT</div>
+ <div><span>BREAD</span><span>2.25</span></div>
+ <div style="color:#c4140c;font-size:34px"><span>EGGS</span><span>4.25</span></div>
+ <div><span>TOWELS</span><span>3.00</span></div>
+ <div><span>SOAP</span><span>1.50</span></div>
+ <div style="border-top:3px dashed #999;padding-top:10px"><span>TOTAL</span><span>11.00</span></div>
+</div>
+<div class="circle"></div>
+<svg style="position:absolute;left:900px;top:250px" width="240" height="160" viewBox="0 0 240 160"><path d="M10 150 Q120 150 190 60" stroke="#ff2a1f" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M168 50 L215 35 L210 85 Z" fill="#ff2a1f"/></svg>
+<div class="t" style="top:70px;font-size:120px">CHECK</div>
+<div class="t" style="top:200px;font-size:120px">YOUR</div>
+<div class="t" style="top:330px;font-size:118px"><span class="box">RECEIPT</span></div>
+</body></html>
