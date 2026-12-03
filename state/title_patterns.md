@@ -20,3 +20,8 @@ Format: **pattern** · formula · examples (views, date) · channels using it ·
 - **Why <chains> want you to order in the app** · 3 videos, 14-31 views · AVOID.
 - **Costco business-model explainers** · 11 videos since Sep on 11 small channels: 132-829 views each, none broke out · SATURATED.
 - Our exp-008 (Dec 2): UPrz3aBKHPk "The $29.99 Car Wash Bubble Just Popped" → "Car Washes Get $29.99/Month. So Why Did Zips Go Bankrupt?" (decline frame → paradox + price). Result due Dec 5.
+
+## Gas station niche check (Dec 3 2026)
+- WIN: "Gas Stations Don't Want You to Know These 6 Secrets (Save $500 a Year)" 1.43M on a 3.8K-sub channel (Ray Carter; thumb: yellow "STOP PRESSING THIS", red circle on pump button). "The Real Reason You Pay $4.50 a Gallon" 1.33M. "Gas Stations Just Got Caught…" 276K (18x; thumb "IT'S A SCAM!" + price sign).
+- FLOP: explainer framing — "Why Gas Stations Don't Make Money on Gas (The Real Business Model)" 334; "How Gas Stations Actually Make Money" 2.9K; ours "Why Gas Stations Barely Make Money on Your $3.50 Gallon" 3 views/16h. The fact is already common knowledge (a 35 s short has 2.5M).
+- Rule: when the business fact is already known, frame the title around the VIEWER's money + a secret/scandal ("don't want you to know", "you pay", "caught"); thumbnail = yellow text, red circle on the real price, arrow to where the money really goes.

@@ -211,14 +211,17 @@
   "id": "exp-gas-thumb-1",
   "video_id": "dbFGu4Q4xok",
   "changed_at": "2026-12-03T06:30:00Z",
-  "change": "thumbnail: in-house HTML 'IT'S THE PIZZA' -> ChatGPT photoreal night pump $3.50 + 'THEY KEEP 7\u00a2' (owner: CTR very bad)",
+  "change": "title + thumbnail at 3 views/16h (reach failure; owner asked for research-based package): title 'Why Gas Stations Barely Make Money on Your $3.50 Gallon' -> 'Gas Stations Don't Want You to Know Where Your $3.50 Goes'; thumbnail -> ChatGPT yellow 'THEY KEEP 7\u00a2', red circle on $3.50, red arrow to pizza",
   "before": {
-   "thumbnail": "in-house"
+   "title": "Why Gas Stations Barely Make Money on Your $3.50 Gallon",
+   "thumbnail": "in-house HTML 'IT'S THE PIZZA'",
+   "views": 3
   },
   "after": {
-   "thumbnail": "state/thumbs/dbFGu4Q4xok_chatgpt_2026-12-03.jpg"
+   "title": "Gas Stations Don't Want You to Know Where Your $3.50 Goes",
+   "thumbnail": "state/thumbs/dbFGu4Q4xok_chatgpt_v2_2026-12-03.jpg"
   },
-  "hypothesis": "photoreal dark scene with price + shock number lifts CTR",
+  "hypothesis": "Winning gas-station videos frame it as the viewer's money + secret/scandal; explainer framing flops (334 / 2.9K views)",
   "check_after": "2026-12-06T06:30:00Z",
   "result": null
  }
