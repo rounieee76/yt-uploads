@@ -1,0 +1,822 @@
+[
+ {
+  "channel": "Barry Explains",
+  "title": "How Cruise Lines Trap You at Every Level ($300 Inside Cabin to $50,000 Owner's Suite)",
+  "views": 462333,
+  "date": "2026-10-04",
+  "likes": 2134,
+  "comments": 362,
+  "median": 2791.5,
+  "mult": 165.62
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How All-You-Can-Eat Buffets Trap You at Every Level ($8 to $100)",
+  "views": 56595,
+  "date": "2026-10-12",
+  "likes": 553,
+  "comments": 120,
+  "median": 2791.5,
+  "mult": 20.27
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Cruise Lines Trap You at Every Level ($0 Buffet to $10,000 VIP Package) Part 2",
+  "views": 42325,
+  "date": "2026-11-02",
+  "likes": 203,
+  "comments": 66,
+  "median": 2791.5,
+  "mult": 15.16
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Hotels Trap You at Every Level ($10 Motel to 5-Star)",
+  "views": 41387,
+  "date": "2026-09-25",
+  "likes": 434,
+  "comments": 88,
+  "median": 2791.5,
+  "mult": 14.83
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "Why You Can Never Beat an All-You-Can-Eat Buffet",
+  "views": 31656,
+  "date": "2026-11-11",
+  "likes": 194,
+  "comments": 57,
+  "median": 2791.5,
+  "mult": 11.34
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Steakhouses Trap You at Every Level ($14 a Pound to a $175 Steak)",
+  "views": 22050,
+  "date": "2026-10-19",
+  "likes": 149,
+  "comments": 23,
+  "median": 2791.5,
+  "mult": 7.9
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Private Islands Trap You at Every Level ($200K to $200M)",
+  "views": 18609,
+  "date": "2026-11-09",
+  "likes": 54,
+  "comments": 4,
+  "median": 2791.5,
+  "mult": 6.67
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Timeshares Trap You at Every Level ($150 Vacation to $100,000 Lifetime Cost)",
+  "views": 14138,
+  "date": "2026-10-17",
+  "likes": 73,
+  "comments": 37,
+  "median": 2791.5,
+  "mult": 5.06
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Restaurants Trap You at Every Level of Dining ($5 to $500)",
+  "views": 11131,
+  "date": "2026-09-29",
+  "likes": 37,
+  "comments": 25,
+  "median": 2791.5,
+  "mult": 3.99
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "Why You Can Never Beat a Cruise Ship (No Matter How Smart You Are)",
+  "views": 8636,
+  "date": "2026-11-13",
+  "likes": 45,
+  "comments": 16,
+  "median": 2791.5,
+  "mult": 3.09
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How All-Inclusive Resorts Trap You at Every Level ($99 Deal to $10,000 Private Villa)",
+  "views": 8074,
+  "date": "2026-10-31",
+  "likes": 48,
+  "comments": 17,
+  "median": 2791.5,
+  "mult": 2.89
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Theme Parks Trap You at Every Level ($119 Ticket to $9,500 VIP Tour)",
+  "views": 7539,
+  "date": "2026-10-10",
+  "likes": 63,
+  "comments": 6,
+  "median": 2791.5,
+  "mult": 2.7
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Supermarkets Trap You at Every Level ($3 Impulse Buy to Thousands a Year)",
+  "views": 7459,
+  "date": "2026-10-27",
+  "likes": 44,
+  "comments": 32,
+  "median": 2791.5,
+  "mult": 2.67
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Coffee Shops Trap You at Every Level ($3 Coffee to a $75 Cup)",
+  "views": 5178,
+  "date": "2026-10-21",
+  "likes": 41,
+  "comments": 10,
+  "median": 2791.5,
+  "mult": 1.85
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Airports Trap You at Every Level ($5 Water to a $4,950 Private Suite)",
+  "views": 4842,
+  "date": "2026-11-15",
+  "likes": 13,
+  "comments": 9,
+  "median": 2791.5,
+  "mult": 1.73
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Watch Brands Trap You at Every Level ($20 Casio to $31 Million Patek Philippe)",
+  "views": 4623,
+  "date": "2026-11-07",
+  "likes": 25,
+  "comments": 12,
+  "median": 2791.5,
+  "mult": 1.66
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Airlines Charge You at Every Level (Economy to First Class)",
+  "views": 4259,
+  "date": "2026-09-16",
+  "likes": 80,
+  "comments": 10,
+  "median": 2791.5,
+  "mult": 1.53
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Water Parks Charge You More at Every Level (Where the Real Money Isn't the Ticket)",
+  "views": 3995,
+  "date": "2026-11-05",
+  "likes": 24,
+  "comments": 16,
+  "median": 2791.5,
+  "mult": 1.43
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Travel Agencies Trap You at Every Level ($500 Group Tour to $100,000 Private Jet Vacation)",
+  "views": 3333,
+  "date": "2026-10-08",
+  "likes": 29,
+  "comments": 11,
+  "median": 2791.5,
+  "mult": 1.19
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "Why Las Vegas Is Designed to Take More at Every Level ($29 to $50,000)",
+  "views": 3302,
+  "date": "2026-10-29",
+  "likes": 25,
+  "comments": 9,
+  "median": 2791.5,
+  "mult": 1.18
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Do $3 Taco Trucks Survive in Los Angeles?",
+  "views": 2966,
+  "date": "2026-11-21",
+  "likes": 12,
+  "comments": 4,
+  "median": 2791.5,
+  "mult": 1.06
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "Why You Can Never Beat a Costco Shopping Trip",
+  "views": 2617,
+  "date": "2026-11-29",
+  "likes": 14,
+  "comments": 7,
+  "median": 2791.5,
+  "mult": 0.94
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Ski Resorts Turn a Simple Ski Trip Into a Money Trap",
+  "views": 2575,
+  "date": "2026-11-19",
+  "likes": 13,
+  "comments": 4,
+  "median": 2791.5,
+  "mult": 0.92
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Pizza Chains Trap You at Every Level ($5 Carryout to $35 Receipt)",
+  "views": 1829,
+  "date": "2026-11-17",
+  "likes": 27,
+  "comments": 6,
+  "median": 2791.5,
+  "mult": 0.66
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Hotel Loyalty Programs Charge You at Every Level ($0 to $23,000)",
+  "views": 1820,
+  "date": "2026-10-25",
+  "likes": 20,
+  "comments": 0,
+  "median": 2791.5,
+  "mult": 0.65
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Luxury Brands Trap You at Every Level ($200 Card Holder to $1M Custom Bag)",
+  "views": 1742,
+  "date": "2026-10-06",
+  "likes": 46,
+  "comments": 21,
+  "median": 2791.5,
+  "mult": 0.62
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How All-Inclusive Resorts Make Money When Everything Is \"Free\"",
+  "views": 1699,
+  "date": "2026-12-02",
+  "likes": 8,
+  "comments": 8,
+  "median": 2791.5,
+  "mult": 0.61
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Fast Food Chains Trap You at Every Level ($9 Meal to $148 a Month)",
+  "views": 1668,
+  "date": "2026-11-27",
+  "likes": 14,
+  "comments": 3,
+  "median": 2791.5,
+  "mult": 0.6
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Credit Cards Trap You at Every Level of Debt?",
+  "views": 1630,
+  "date": "2026-09-18",
+  "likes": 21,
+  "comments": 3,
+  "median": 2791.5,
+  "mult": 0.58
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "Why Wedding Vendors Charge You Double and How They Get Away With It",
+  "views": 1455,
+  "date": "2026-10-15",
+  "likes": 15,
+  "comments": 3,
+  "median": 2791.5,
+  "mult": 0.52
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Car Dealerships Squeeze You at Every Level ($1,000 Beater to $500,000 Supercar)",
+  "views": 1345,
+  "date": "2026-10-03",
+  "likes": 34,
+  "comments": 5,
+  "median": 2791.5,
+  "mult": 0.48
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Black Friday Traps You at Every Level ($15 a Week to $250K+)",
+  "views": 1226,
+  "date": "2026-11-25",
+  "likes": 10,
+  "comments": 1,
+  "median": 2791.5,
+  "mult": 0.44
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Shopping Malls Manipulate You at Every Level of Spending",
+  "views": 915,
+  "date": "2026-09-17",
+  "likes": 16,
+  "comments": 9,
+  "median": 2791.5,
+  "mult": 0.33
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Landlords Quietly Steal $385,000 From You at Every Level of Renting",
+  "views": 892,
+  "date": "2026-09-26",
+  "likes": 14,
+  "comments": 15,
+  "median": 2791.5,
+  "mult": 0.32
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Gyms Trap You at Every Level of Membership?",
+  "views": 737,
+  "date": "2026-09-21",
+  "likes": 13,
+  "comments": 19,
+  "median": 2791.5,
+  "mult": 0.26
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How The Economy Actually Works (And Why You're Falling Behind)",
+  "views": 565,
+  "date": "2026-10-23",
+  "likes": 14,
+  "comments": 4,
+  "median": 2791.5,
+  "mult": 0.2
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Payday Lenders Bleed You at Every Level of Emergency (The 80% Trap)",
+  "views": 530,
+  "date": "2026-09-27",
+  "likes": 9,
+  "comments": 4,
+  "median": 2791.5,
+  "mult": 0.19
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Airbnb Charge You at Every Level of Renting ($40 Shared Room to $50,000 Mega-Villa)",
+  "views": 518,
+  "date": "2026-09-30",
+  "likes": 7,
+  "comments": 2,
+  "median": 2791.5,
+  "mult": 0.19
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Power Companies Secretly Bill You at Every Level of Electricity Use?",
+  "views": 488,
+  "date": "2026-09-22",
+  "likes": 7,
+  "comments": 7,
+  "median": 2791.5,
+  "mult": 0.17
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Hospitals Bill You at Every Level of Medical Care?",
+  "views": 337,
+  "date": "2026-09-24",
+  "likes": 10,
+  "comments": 9,
+  "median": 2791.5,
+  "mult": 0.12
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Insurance Denies You at Every Level of a Claim?",
+  "views": 229,
+  "date": "2026-09-15",
+  "likes": 7,
+  "comments": 1,
+  "median": 2791.5,
+  "mult": 0.08
+ },
+ {
+  "channel": "Barry Explains",
+  "title": "How Banks Drain You at Every Level of Wealth?",
+  "views": 221,
+  "date": "2026-09-14",
+  "likes": 15,
+  "comments": 3,
+  "median": 2791.5,
+  "mult": 0.08
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Do Restaurants Give You Free Bread? | The Hidden Economics",
+  "views": 43705,
+  "date": "2026-09-04",
+  "likes": 259,
+  "comments": 21,
+  "median": 1057,
+  "mult": 41.35
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Are There So Many Mattress Stores?",
+  "views": 33900,
+  "date": "2026-08-17",
+  "likes": 753,
+  "comments": 137,
+  "median": 1057,
+  "mult": 32.07
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Golden Corral Wants You FULL Before the Steak",
+  "views": 13830,
+  "date": "2026-10-21",
+  "likes": 82,
+  "comments": 30,
+  "median": 1057,
+  "mult": 13.08
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why You Can't Beat All-You-Can-Eat Sushi",
+  "views": 9358,
+  "date": "2026-10-30",
+  "likes": 16,
+  "comments": 17,
+  "median": 1057,
+  "mult": 8.85
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Car Companies Let Brand-New Cars Rot in Fields",
+  "views": 7696,
+  "date": "2026-10-04",
+  "likes": 20,
+  "comments": 4,
+  "median": 1057,
+  "mult": 7.28
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Coffee Shops Make So Much Money",
+  "views": 4145,
+  "date": "2026-08-21",
+  "likes": 28,
+  "comments": 6,
+  "median": 1057,
+  "mult": 3.92
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Furniture Stores Are Always Going Out of Business?",
+  "views": 1438,
+  "date": "2026-11-02",
+  "likes": 6,
+  "comments": 2,
+  "median": 1057,
+  "mult": 1.36
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Chick-fil-A Turns Down $4 Billion a Year (On Purpose)",
+  "views": 1057,
+  "date": "2026-10-28",
+  "likes": 3,
+  "comments": 4,
+  "median": 1057,
+  "mult": 1.0
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Nightclubs Let Women In Free (And Men Pay for Everything)",
+  "views": 859,
+  "date": "2026-10-17",
+  "likes": 2,
+  "comments": 0,
+  "median": 1057,
+  "mult": 0.81
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Fancy Menus Don't Use Dollar Signs",
+  "views": 759,
+  "date": "2026-10-27",
+  "likes": 0,
+  "comments": 0,
+  "median": 1057,
+  "mult": 0.72
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "The $99 Hotel Room Is a Lie",
+  "views": 656,
+  "date": "2026-09-07",
+  "likes": 4,
+  "comments": 0,
+  "median": 1057,
+  "mult": 0.62
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Pawn Shops Make MORE When You Pay Them Back",
+  "views": 579,
+  "date": "2026-10-19",
+  "likes": 1,
+  "comments": 1,
+  "median": 1057,
+  "mult": 0.55
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Buc-ee's Doesn't Care About Gas Prices?",
+  "views": 546,
+  "date": "2026-09-26",
+  "likes": 6,
+  "comments": 0,
+  "median": 1057,
+  "mult": 0.52
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "How Thrift Stores Make Money From Free Donations",
+  "views": 522,
+  "date": "2026-09-13",
+  "likes": 4,
+  "comments": 0,
+  "median": 1057,
+  "mult": 0.49
+ },
+ {
+  "channel": "MarginExplained",
+  "title": "Why Food Trucks Cost More Than You Think",
+  "views": 201,
+  "date": "2026-11-17",
+  "likes": 2,
+  "comments": 0,
+  "median": 1057,
+  "mult": 0.19
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Self-Storage Units Make Money With Nobody Inside",
+  "views": 19728,
+  "date": "2026-10-27",
+  "likes": 118,
+  "comments": 4,
+  "median": 115,
+  "mult": 171.55
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Gas Stations Actually Make Money",
+  "views": 2897,
+  "date": "2026-11-14",
+  "likes": 6,
+  "comments": 1,
+  "median": 115,
+  "mult": 25.19
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How U-Haul Makes Money When Nobody Returns the Truck",
+  "views": 251,
+  "date": "2026-11-20",
+  "likes": 0,
+  "comments": 0,
+  "median": 115,
+  "mult": 2.18
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Movie Theaters Make Money From Empty Seats",
+  "views": 240,
+  "date": "2026-10-29",
+  "likes": 5,
+  "comments": 1,
+  "median": 115,
+  "mult": 2.09
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "The Deals at Outlets Aren't What You Think",
+  "views": 217,
+  "date": "2026-11-21",
+  "likes": 2,
+  "comments": 0,
+  "median": 115,
+  "mult": 1.89
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Mattress Stores Make Money With Nobody Inside",
+  "views": 172,
+  "date": "2026-10-20",
+  "likes": 1,
+  "comments": 1,
+  "median": 115,
+  "mult": 1.5
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "5 BORING One-Person Businesses With More Demand Than Competition",
+  "views": 170,
+  "date": "2026-10-02",
+  "likes": 2,
+  "comments": 1,
+  "median": 115,
+  "mult": 1.48
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Buffets Make Money From Unlimited Food",
+  "views": 155,
+  "date": "2026-11-03",
+  "likes": 2,
+  "comments": 1,
+  "median": 115,
+  "mult": 1.35
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Dead Malls Still Make Money",
+  "views": 154,
+  "date": "2026-11-05",
+  "likes": 1,
+  "comments": 1,
+  "median": 115,
+  "mult": 1.34
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Dentists Really Make Money",
+  "views": 147,
+  "date": "2026-11-16",
+  "likes": 0,
+  "comments": 3,
+  "median": 115,
+  "mult": 1.28
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "15 BORING Businesses You Can Run From Your Garage",
+  "views": 115,
+  "date": "2026-10-09",
+  "likes": 2,
+  "comments": 1,
+  "median": 115,
+  "mult": 1.0
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Car Washes Make Money With Almost No Cars",
+  "views": 112,
+  "date": "2026-10-22",
+  "likes": 0,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.97
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Private Equity Firms Make Money",
+  "views": 109,
+  "date": "2026-10-13",
+  "likes": 1,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.95
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "Why Farmers Turned On John Deere",
+  "views": 107,
+  "date": "2026-11-17",
+  "likes": 0,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.93
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Cruise Ships Make Money From $300 Cabins",
+  "views": 96,
+  "date": "2026-11-13",
+  "likes": 2,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.83
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "Why a Closed Waffle House Means Real Trouble",
+  "views": 70,
+  "date": "2026-11-15",
+  "likes": 0,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.61
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How Verizon Makes Money Giving You a Free iPhone",
+  "views": 65,
+  "date": "2026-11-19",
+  "likes": 0,
+  "comments": 0,
+  "median": 115,
+  "mult": 0.57
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "How TJ Maxx Makes Money Selling Designer Brands Cheap",
+  "views": 50,
+  "date": "2026-11-18",
+  "likes": 0,
+  "comments": 3,
+  "median": 115,
+  "mult": 0.43
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "10 BORING Businesses You Can Run From Your Laptop",
+  "views": 42,
+  "date": "2026-10-06",
+  "likes": 2,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.37
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "Why Funerals Are Sold Years in Advance",
+  "views": 31,
+  "date": "2026-11-10",
+  "likes": 3,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.27
+ },
+ {
+  "channel": "Swaypreneur",
+  "title": "You Were Promised a Pension That Didn't Exist",
+  "views": 25,
+  "date": "2026-11-12",
+  "likes": 0,
+  "comments": 1,
+  "median": 115,
+  "mult": 0.22
+ },
+ {
+  "channel": "Behind the Bill",
+  "title": "A $400 Car Part  A $1,000 Repair Bill",
+  "views": 8072,
+  "date": "2026-11-18",
+  "likes": 20,
+  "comments": 2,
+  "median": 2803.0,
+  "mult": 2.88
+ },
+ {
+  "channel": "Behind the Bill",
+  "title": "The Candy Company That Might Own Your Vet",
+  "views": 3950,
+  "date": "2026-11-21",
+  "likes": 16,
+  "comments": 7,
+  "median": 2803.0,
+  "mult": 1.41
+ },
+ {
+  "channel": "Behind the Bill",
+  "title": "Where Does Your DoorDash Money Go?",
+  "views": 1656,
+  "date": "2026-11-28",
+  "likes": 7,
+  "comments": 2,
+  "median": 2803.0,
+  "mult": 0.59
+ },
+ {
+  "channel": "Behind the Bill",
+  "title": "Where Your $15 Burger Money Actually Goes",
+  "views": 233,
+  "date": "2026-11-16",
+  "likes": 7,
+  "comments": 6,
+  "median": 2803.0,
+  "mult": 0.08
+ }
+]

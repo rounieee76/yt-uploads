@@ -67,3 +67,14 @@ Studio not reachable this run (no Chrome in a cloud run) → impressions/CTR unr
 | Car Dealerships (syucMyOk2dE) | 6.5 d | 264 → 264 | 31% | 51% | Browse 228, Suggested 30 | story: 51% gone by ~75 s, rel. retention 0.42-0.53 early | none (lesson 5) |
 | Advance Auto Parts (U0zRiFwix_8) | 4 d public | 577 → 621 (+44; peak day Nov 29 = 272) | 34% | 51% | Browse 293, Suggested 16, Search 6 | story: Browse test ran, retention ended it | none (lesson 5) |
 Deleted (API: no item): Planet Fitness XQGpftHCcCg, 5 Boring Businesses _DMac623hvI, all Lived It videos. Channel: 20 subs, 7,716 views, 4 public videos.
+
+# Money Encodee — Dec 3 2026 (daily review, 06:45Z)
+Studio not reachable (cloud run, no Chrome) → impressions/CTR unread. Data API views; Analytics API only reaches Nov 30.
+| video | age | views (Dec 2 → Dec 3) | avg % viewed (API, Nov 20-30) | traffic | diagnosis | action |
+|---|---|---|---|---|---|---|
+| Gas Stations (dbFGu4Q4xok) | 10.7 h | — → 3 | n/a | n/a | too new; title+thumbnail already changed at 06:30Z today (exp-gas-thumb-1, owner-requested, before the 48 h mark) | none — locked until Dec 6 06:30Z |
+| Advance Auto Parts (U0zRiFwix_8) | 5 d public | 621 → 626 (+5) | 31.3% | Browse-led (293 Browse to Nov 29) | story: Browse test ran Nov 29-30 (272 + 281 views/day), retention ended it (51% gone by ~72 s) | none (lesson 5) |
+| Car Dealerships (syucMyOk2dE) | 7.5 d | 264 → 264 | 32.8% | Browse 228 | story (lesson 5); flat 4 days | none |
+| Car Washes comeuppance (UPrz3aBKHPk) | 9 d | 34 → 34 | 40.3% | Suggested-led | reach; exp-008 title (Dec 2) still inside its 72 h window | none — judge Dec 5 06:52Z |
+| Car Washes Want You on $29.99/Month. (DjbxaXK8hcw) | 30 d | 6,228 → 6,229 | 26.9% | Browse | flat 8+ days → rule allows a thumbnail-only swap, but it holds our best measured CTR (3.9% on 34K impr) and no ChatGPT/Studio path in a cloud run | none |
+Channel: 5 public videos. No re-package changes made today (all eligible videos are story problems or locked).

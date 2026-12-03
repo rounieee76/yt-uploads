@@ -14,3 +14,19 @@ Boss Talks Money "How Do $1 Pizza Shops Survive in New York" (18sUMbT8AWU, 117x)
 | Breakage: members wash less than they think | ours DjbxaXK8hcw ("You'll never go to the car wash as often as you think" 9, 4 replies) | 1 | Already the hit's core idea. |
 | Audio: sibilance | ours U0zRiFwix_8 ("[WARNING] OBNOXIOUS SIBILANCE" 0) | 1 | Fixed in pipeline (mix de-esser, Dec 2). |
 No topic request reached the 2-channel + outlier bar today.
+
+## 2026-12-03
+Read: all comments on our channel (7 total, none new since Nov 29); top 40 (relevance) on Barry Explains cruise ladder (1RypQ3uZNew, 166x),
+Barry buffet (PkNorIFsHWE, 11x), MarginExplained mattress stores (oedB4xlRTXQ, 32x), Swaypreneur storage (bQJSZkI15fI, 171x, 3 comments);
+plus top 30 on Steve Lehto "Feds Sue Dollar General Over Pricing Concerns" (2F4EOkCPMe0, 160K, 916 comments) and The Hidden Cut dollar stores (BFRu9Dh9tv0, 54x) because Dollar General is today's top queue item.
+
+| ask / theme | where (likes) | channels | counts as demand? |
+|---|---|---|---|
+| Dollar General charges more at the register than the shelf tag | Lehto ("price higher at register... I walk out" 125, "took a picture of the receipt... complaint to the AG" 49, "sister charged more at register" 43, "DG removed managers' ability to correct prices" 11); Walmart too (160, 76) | 1 (+ The Hidden Cut pinned "Is it a ripoff?") | Not a new topic — it is the hook for queue #1. FACT CHECKED: FTC + 20 states sued Dollar General over register overcharges (Fortune Oct 28 2026; ABC11; Top Class Actions Nov 2). Use as the cold-open scandal (gas lesson: viewer's money + scandal). |
+| One employee runs the whole store | Lehto ("one person working and that's it" 49, "I was the manager and ran the entire store alone" 56, "couldn't find an employee for 10 minutes" 91, "changed managers every 3 months" 45) | 1 | Script beat for DG: labor is the line DG squeezes — show it in the dollar breakdown. |
+| "Dollar General isn't a dollar store" / everything is $1? | The Hidden Cut (3) | 1 | Credibility rule: say DG prices are "typically $10 or less" (10-K). |
+| AI slop / padding / mispronounced on-screen text | MarginExplained mattress ("50% O F F narration" 27, "could have been 15 minutes shorter" 26, "Typical AI slop" 13, accent switches 4+2, garbled on-screen words 2); Hidden Cut dollar ("prove this isn't AI slop" 1, "constant zooming makes me nauseous" 1) | 3 (with Dec 2: Boss, Business Decoded) | Yes as a SCRIPT/QA rule → lessons #6 updated: spell out caps/abbreviations for TTS, proofread every on-screen word, no constant zoom. |
+| Mattress stores are fronts / money laundering | MarginExplained (25, 12, "land speculation" 9, +3 more) | 1 | No. Logged with the mattress research item. |
+| Storage pricing algorithm feels greedy | Swaypreneur (5) | 1 | No. Angle note for storage item (rate hikes on existing tenants). |
+| Viewers like the price ladder / "psychology of each upgrade" | Barry cruise (66, 50, 18, 9) | 1 | Format note, not a topic (title_patterns Dec 3). |
+No topic request reached the 2-channel + outlier bar today.

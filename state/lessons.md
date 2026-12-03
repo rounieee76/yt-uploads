@@ -25,3 +25,4 @@
    with a date and place ("$29.99 at Mister Car Wash, 2026 price list") and show where it varies; no filler or invented
    anecdotes; name the loss-leader mechanism plainly when it applies (viewers say "loss leader" themselves, 25 + 14 likes).
    Our own Advance video got "[WARNING] OBNOXIOUS SIBILANCE" (Nov 29) — the mix de-esser added Dec 2 addresses it; keep it on.
+   Dec 3 2026: the "AI slop" complaint is now on 3 channels (MarginExplained mattress stores: TTS read "50% OFF" as "O F F" 27 likes, accent switching mid-sentence, garbled on-screen words, "could have been 15 minutes shorter" 26). QA rules: write numbers/caps the way they should be spoken in narration.json ("fifty percent off"), proofread every on-screen word in the render, no constant zoom-in/zoom-out, keep 9-12 min.

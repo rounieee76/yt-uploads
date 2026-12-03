@@ -1,8 +1,8 @@
 {
- "note": "Re-ranked Dec 2 2026 (daily review). Format = follow one payment dollar by dollar (like DjbxaXK8hcw) + paradox title with price + dark price thumbnail. Car rule: <= 2 car topics in any 7 consecutive ranks (car: dealers #5, AutoZone #9, Ford #13, Jeep #16; gas #1 counted as car-adjacent). 'research' items need a 2nd outlier before production may take them.",
+ "note": "Re-ranked Dec 3 2026 (daily review). Format = follow one payment dollar by dollar (like DjbxaXK8hcw) + paradox/scandal title with the price on the viewer's money + dark price thumbnail. Prefer payments people CHOOSE (basket, meal, storage, membership) over bills (insurance, power, bank fees flop on 3 channels). Car rule: <= 2 car topics in any 7 consecutive ranks (car: dealers #4, AutoZone #7, Ford #11, Jeep #15). 'research' items need a 2nd outlier before production may take them. Gas (rank 0) is done.",
  "queue": [
   {
-   "rank": 1,
+   "rank": 0,
    "working_title": "Gas Stations Barely Make Money on Gas. So What Are They Selling?",
    "payment": "$3.50 gallon",
    "status": "done",
@@ -13,38 +13,22 @@
    "done": "2026-12-02"
   },
   {
-   "rank": 2,
+   "rank": 1,
    "working_title": "A $5 Basket at Dollar General: How Much Does the Store Keep?",
    "payment": "$5 basket",
    "status": "next",
-   "evidence": "1.83M median 2025; 2026 flops; Dec 2 second outlier: The Hidden Cut 'How Dollar Stores Really Make Money (It's Not the $1 Tag)' 7,300 views = 54x its 136 median (17 comments, organic); Business Decoded '$1 Return Stores' 2.8x",
+   "evidence": "1.83M median 2025; 2026 flops; Dec 2 second outlier: The Hidden Cut 'How Dollar Stores Really Make Money (It's Not the $1 Tag)' 7,300 views = 54x its 136 median (17 comments, organic); Business Decoded '$1 Return Stores' 2.8x; Dec 3: audience is hot — FTC + 20 states sued Dollar General over register overcharges (Fortune Oct 28 2026; ABC11; Top Class Actions Nov 2); Steve Lehto 'Feds Sue Dollar General Over Pricing Concerns' 160K / 916 comments; 'Inside a Hidden AI Dollar General' 594K. Top comments: register price > shelf tag (125, 49, 43), one employee runs the store (91, 56, 49).",
    "origin": "research-2026-12-01",
-   "video_id": null
+   "video_id": null,
+   "angle": "Follow one $5 basket through DG's FY2025 10-K (~$69 of each $100 to goods, ~$25.50 selling/admin, ~$5 operating profit — verify) AND open on the FTC overcharge suit: the register can charge more than the shelf tag. Twist candidates: labor is the line they squeeze (one employee per store); 82% of sales are consumables with the lowest margin. Title per gas lesson (viewer's money + scandal), e.g. 'Dollar General Charged You More Than the Shelf Said. Here's Where Your $5 Goes' (<=60 chars version needed). Do NOT reuse The Hidden Cut's 'It's Not the $1 Tag' framing. Credibility: DG prices are 'typically $10 or less', not $1.",
+   "sources_to_pull": "Dollar General FY2025 10-K (sales mix, gross margin, SG&A, store count, employees per store); FTC complaint + press release (Oct 2026) and the 20 states named; Ohio AG 2022-23 DG pricing case for history; any settlement amounts (a '$15m price-gouging settlement' headline exists — confirm which state/when)"
   },
   {
-   "rank": 3,
-   "working_title": "Follow a $35 DoorDash Order: Who Keeps Each Dollar?",
-   "payment": "$35 order",
-   "status": "next",
-   "evidence": "112K median; DoorDash keeps ~13.5%",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "working_title": "$150 a Month for a Storage Unit: Who Keeps It?",
    "payment": "$150 rent",
    "status": "queue",
-   "evidence": "248K median",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 5,
-   "working_title": "Car Dealers Don't Want to Sell You a Car",
-   "payment": "loan on a $45K car",
-   "status": "queue",
-   "evidence": "'selling loans' comment 2,166 likes; dealerships 788K; Snap-on credit 64x; Dec 2: same angle is ~1x elsewhere (Boss 'Why Car Dealerships Make More Money From Not Selling Cars?' 1.8x, The Hidden Cut 1.1x) and our own dealership video has 264 views — lower priority",
+   "evidence": "248K median; Dec 3 2nd outlier: Swaypreneur 'How Self-Storage Units Make Money With Nobody Inside' 19,728 = 171x its 115 median (likes 0.6% normal, 4 comments); Profit Chain 'How Self-Storage Facilities Actually Make Money' 3,387 vs ~340 channel average; flop: Tony Talks 'How Storage Units Make Money (The $1 Trap)' 3,025 ≈ 0.4x of its average. Angle: the $1 first month, then algorithmic rent hikes on existing tenants (comment 'algorithm makes me upset' 5).",
    "origin": "research-2026-12-01",
    "video_id": null
   },
@@ -55,41 +39,23 @@
    "evidence": "Tiny-price-survival format, Dec 2: Boss Talks Money '$1 Pizza Shops Survive' 117x (417K), '$5 Pizza Chains' 48x (173K), '$2 Hot Dog Carts' 17x (61K); Business Decoded 'Little Caesars So Cheap' 13.4x. Playbook slate 03 (1M+ top video). Comments on 2 channels name the mechanism ('loss leader' 25 + 14 likes; 'it's the soda'). Avoid generic Costco-membership framing (saturated).",
    "origin": "research-2026-12-02",
    "video_id": null,
-   "rank": 6
+   "rank": 3
   },
   {
-   "rank": 7,
+   "rank": 4,
+   "working_title": "Car Dealers Don't Want to Sell You a Car",
+   "payment": "loan on a $45K car",
+   "status": "queue",
+   "evidence": "'selling loans' comment 2,166 likes; dealerships 788K; Snap-on credit 64x; Dec 2: same angle is ~1x elsewhere (Boss 'Why Car Dealerships Make More Money From Not Selling Cars?' 1.8x, The Hidden Cut 1.1x) and our own dealership video has 264 views — lower priority",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 5,
    "working_title": "A $15 Movie Ticket: Why Theaters Are Popcorn Stores",
    "payment": "$15 ticket + $9 popcorn",
    "status": "queue",
-   "evidence": "playbook #14; Dec 2 flop: The Hidden Cut 'The Real Reason Movie Theater Popcorn Is So Expensive' 0.5x",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 8,
-   "working_title": "Costco Wants Your $65, Not Your Groceries",
-   "payment": "$65 membership",
-   "status": "research",
-   "evidence": "membership ~half of operating income FY2025; Business Decoded Costco cheap-brand angles 1x/0.6x; Dec 2 DEMOTED: membership angle saturated — 11 Costco business-model videos since Sep on 11 small channels, 132-829 views each, none broke out, Business Decoded 'How Costco Sells Expensive Brands So Cheap' 1.0x, The Hidden Cut 'How Costco Really Makes Money (It's Not the Groceries)' 0.4x. Needs a new angle + a fresh outlier.",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 9,
-   "working_title": "Why AutoZone Reads Your Check Engine Light for Free",
-   "payment": "free scan -> $200 part",
-   "status": "queue",
-   "evidence": "Dark Business of AutoZone 10x",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 10,
-   "working_title": "Planet Fitness Wants You to Pay $15 and Stay Home",
-   "payment": "$15 membership",
-   "status": "research",
-   "evidence": "our version had no thumbnail (2.1% CTR, 4.1K impr); one 10M video; Dec 2 DEMOTED: gym 'wants you to quit' angle flops on 3 channels (The Hidden Cut Planet Fitness 0.5x; KoiFish 429 views; AI KKS 20 views)",
+   "evidence": "playbook #14; Dec 2 flop: The Hidden Cut 'The Real Reason Movie Theater Popcorn Is So Expensive' 0.5x; Dec 3: Swaypreneur 'How Movie Theaters Make Money From Empty Seats' 2.1x",
    "origin": "research-2026-12-01",
    "video_id": null
   },
@@ -102,21 +68,51 @@
    "origin": "playbook",
    "status": "queue",
    "video_id": null,
-   "rank": 11
+   "rank": 6,
+   "evidence": "Dec 3: MarginExplained 'Why Coffee Shops Make So Much Money' 3.9x; Barry coffee ladder 1.9x; 12 Starbucks 'how it makes money' explainers 118-1,523 (avoid Starbucks framing — owner/independent shop angle only). Needs a 2nd outlier."
   },
   {
-   "slate_no": "07",
-   "working_title": "$4.50 a Load: How Much Does a Laundromat Owner Keep?",
-   "twist": "The lease decides everything. The real margin is wash-and-fold.",
-   "demand": "133K median",
-   "sources_to_pull": "Coin Laundry Association; state utility rates",
+   "rank": 7,
+   "working_title": "Why AutoZone Reads Your Check Engine Light for Free",
+   "payment": "free scan -> $200 part",
+   "status": "queue",
+   "evidence": "Dark Business of AutoZone 10x",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "slate_no": "13",
+   "working_title": "$2.50 Soda From a Vending Machine: Is a Vending Route Worth It?",
+   "twist": "The route is the job.",
+   "demand": "138K median; Dec 3 flop cluster: laundromat/vending owner-keeps searches 13 videos 1-330 views — weak, keep below food items",
+   "sources_to_pull": "NAMA data; operator disclosures",
    "origin": "playbook",
    "status": "queue",
    "video_id": null,
-   "rank": 12
+   "rank": 8
   },
   {
-   "rank": 13,
+   "slate_no": "10",
+   "working_title": "A $12 Burrito From a Food Truck: Can 100 a Day Make $100K a Year?",
+   "twist": "Commissary, permits and event fees eat the street margin; catering is where the profit is.",
+   "demand": "228K median; Dec 3: MarginExplained 'Why Food Trucks Cost More Than You Think' 0.2x (flop), Barry '$3 Taco Trucks Survive in LA' 1.1x, Boss '$2 Taco Stands' 1.8x — no outlier yet",
+   "sources_to_pull": "City permit fee schedules; owner disclosures",
+   "origin": "playbook",
+   "status": "queue",
+   "video_id": null,
+   "rank": 9
+  },
+  {
+   "rank": 10,
+   "working_title": "Costco Wants Your $65, Not Your Groceries",
+   "payment": "$65 membership",
+   "status": "research",
+   "evidence": "membership ~half of operating income FY2025; Business Decoded Costco cheap-brand angles 1x/0.6x; Dec 2 DEMOTED: membership angle saturated — 11 Costco business-model videos since Sep on 11 small channels, 132-829 views each, none broke out, Business Decoded 'How Costco Sells Expensive Brands So Cheap' 1.0x, The Hidden Cut 'How Costco Really Makes Money (It's Not the Groceries)' 0.4x. Needs a new angle + a fresh outlier.",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 11,
    "working_title": "Why Ford Wants You in an $80,000 Truck",
    "payment": "$1,000/mo payment",
    "status": "queue",
@@ -125,29 +121,34 @@
    "video_id": null
   },
   {
-   "slate_no": "13",
-   "working_title": "$2.50 Soda From a Vending Machine: Is a Vending Route Worth It?",
-   "twist": "The route is the job.",
-   "demand": "138K median",
-   "sources_to_pull": "NAMA data; operator disclosures",
-   "origin": "playbook",
-   "status": "queue",
+   "rank": 12,
+   "working_title": "Follow a $35 DoorDash Order: Who Keeps Each Dollar?",
+   "payment": "$35 order",
+   "status": "research",
+   "evidence": "112K median; DoorDash keeps ~13.5%; Dec 3 DEMOTED: 8 'where your DoorDash money goes' videos since Sep, 5-1,656 views, none ≥3x (Behind the Bill 1,656 = 0.6x its median). Needs a new angle + an outlier.",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 13,
+   "working_title": "Planet Fitness Wants You to Pay $15 and Stay Home",
+   "payment": "$15 membership",
+   "status": "research",
+   "evidence": "our version had no thumbnail (2.1% CTR, 4.1K impr); one 10M video; Dec 2 DEMOTED: gym 'wants you to quit' angle flops on 3 channels (The Hidden Cut Planet Fitness 0.5x; KoiFish 429 views; AI KKS 20 views)",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "working_title": "Texas Roadhouse Gives You Free Rolls. How Does a $20 Steak Dinner Pay?",
+   "payment": "$20 steak dinner",
+   "status": "research",
+   "evidence": "Dec 3: generous-restaurant paradox on 2 channels (Business Decoded Chili's 24x / Olive Garden 16x; MarginExplained 'Why Do Restaurants Give You Free Bread?' 41x); Barry 'Steakhouses Trap You at Every Level' 7.9x. BUT 3 free-rolls copies since Oct (Checkout Files, Jana Thompson, Jansen Utech) at 1.2-1.4K each, medians not pulled — needs a topic-level outlier before queue.",
+   "origin": "research-2026-12-03",
    "video_id": null,
    "rank": 14
   },
   {
-   "slate_no": "10",
-   "working_title": "A $12 Burrito From a Food Truck: Can 100 a Day Make $100K a Year?",
-   "twist": "Commissary, permits and event fees eat the street margin; catering is where the profit is.",
-   "demand": "228K median",
-   "sources_to_pull": "City permit fee schedules; owner disclosures",
-   "origin": "playbook",
-   "status": "queue",
-   "video_id": null,
-   "rank": 15
-  },
-  {
-   "rank": 16,
+   "rank": 15,
    "working_title": "Jeep Is (Finally) Getting What They Deserve",
    "payment": "n/a",
    "status": "check-facts",
@@ -156,13 +157,34 @@
    "video_id": null
   },
   {
+   "working_title": "A $1,500 Mattress: Why Are There So Many Mattress Stores?",
+   "payment": "$1,500 mattress",
+   "status": "research",
+   "evidence": "Dec 3: MarginExplained 'Why Are There So Many Mattress Stores?' 33.9K = 32x (137 comments: 'fronts/money laundering' 25+12, '$250-300 on Amazon' price checks); Swaypreneur copy 1.5x. One outlier — needs a 2nd.",
+   "origin": "research-2026-12-03",
+   "video_id": null,
+   "rank": 16
+  },
+  {
    "working_title": "Why McDonald's Sells You a $5 Meal: Who Keeps Each Dollar?",
    "payment": "$5 value meal",
    "status": "research",
-   "evidence": "Format family only (no topic outlier yet): Business Decoded value paradox Chili's $10.99 24x, Olive Garden 16x, Cheesecake 7.3x, Five Guys 5.9x; Boss '$5 Pizza Chains' 48x, 'Diners' 3.6x. 'Own the land' comment 48 likes on Boss $5 pizza (landlord theme = our hit's twist). Needs: a McDonald's/value-meal outlier on a 2nd channel and a check that a $5 meal deal is on the menu in Dec 2026.",
+   "evidence": "Format family only (no topic outlier yet): Business Decoded value paradox Chili's $10.99 24x, Olive Garden 16x, Cheesecake 7.3x, Five Guys 5.9x; Boss '$5 Pizza Chains' 48x, 'Diners' 3.6x. 'Own the land' comment 48 likes on Boss $5 pizza (landlord theme = our hit's twist). Needs: a McDonald's/value-meal outlier on a 2nd channel and a check that a $5 meal deal is on the menu in Dec 2026.; Dec 3: landlord/'not the burger' angle saturated — 10 videos since Oct, 3-749 views. Only a decline angle got views (Cost & Consequence 'Priced Out Its Own Customers' 12.2K on a 3-video channel). Keep research.",
    "origin": "research-2026-12-02",
    "video_id": null,
    "rank": 17
+  },
+  {
+   "slate_no": "07",
+   "working_title": "$4.50 a Load: How Much Does a Laundromat Owner Keep?",
+   "twist": "The lease decides everything. The real margin is wash-and-fold.",
+   "demand": "133K median",
+   "sources_to_pull": "Coin Laundry Association; state utility rates",
+   "origin": "playbook",
+   "status": "research",
+   "video_id": null,
+   "rank": 18,
+   "evidence": "Dec 3 DEMOTED: 13 laundromat/vending owner-keeps videos 1-330 views (Logic Explained 'A Laundromat Makes $300K a Year. How Much Does the Owner Keep?' 330); Money IQ 6.9K looks paid (17 likes, 0 comments)."
   },
   {
    "slate_no": "08",

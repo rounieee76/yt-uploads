@@ -1,15 +1,16 @@
 {
  "date": "2026-12-02",
  "video_id": "dbFGu4Q4xok",
- "title": "Why Gas Stations Barely Make Money on Your $3.50 Gallon",
+ "title": "Gas Stations Don't Want You to Know Where Your $3.50 Goes",
  "topic": "Gas stations: follow one $3.50 gallon through Casey's FY2026 ($2.56 oil/refining/truck, 52c taxes, 6c card fees, 28c station costs, 2c income tax, ~7c kept); twist: pump is the ad, pizza (58.6% margin) is the business",
  "category": "gas / convenience stores",
  "origin": "research-2026-12-01 (queue rank 1)",
  "title_format": "paradox + price",
  "payment": "$3.50 gallon",
  "publish_at": "2026-12-02T19:00:00Z",
- "status": "scheduled",
+ "status": "public",
  "thumbnail": "in-house HTML (no Chrome this run): night forecourt pump showing $3.50, 'IT'S THE PIZZA' with PIZZA in red box",
  "voice": "Sarvam svc-f196aeee (8,150 chars)",
- "duration": "9:11"
+ "duration": "9:11",
+ "published_actual": "2026-12-02T20:03:44Z"
 }
