@@ -5,7 +5,7 @@
   "changed_at": "2026-11-26T10:47Z",
   "change": "title",
   "before": {
-   "title": "Car Washes Are (Finally) Getting What They Deserve…",
+   "title": "Car Washes Are (Finally) Getting What They Deserve\u2026",
    "impressions": 398,
    "ctr": 4.3,
    "views": 32,
@@ -95,7 +95,7 @@
    "impressions": null,
    "ctr": null,
    "note": "20 views at 23 h -> 577 at ~71 h (Data API). Analytics API (lags ~2 d) had 47 through Nov 28, so ~530 came Nov 29-Dec 1. Dealerships comparison: 32 views at the same stage, 264 now. CTR not readable (no Studio browser this run).",
-   "verdict": "likely win on reach (views proxy; CTR unread) — dark-photo launch thumbnail"
+   "verdict": "likely win on reach (views proxy; CTR unread) \u2014 dark-photo launch thumbnail"
   }
  },
  {
@@ -205,6 +205,21 @@
   },
   "hypothesis": "Reach problem (impressions far below 1,000; views flat 6 days after exp-001). exp-001's 'Bubble Just Popped' is a news/decline frame (Decline/'Anymore' patterns 0.5x median, research/2026-12-01). Switch to the paradox family with the price (median 10.4x, 6 of 8 >= 3x; Dec 2: Business Decoded paradox titles 24x/16x/7.3x/5.9x while same-channel 'How X Turns...' titles 0.4-0.5x). Honest: the video opens on Zips' $654M bankruptcy and says members are paying more than ever. Judge by views/day and Studio impressions vs the 0/day baseline.",
   "check_after": "2026-12-05T06:52Z",
+  "result": null
+ },
+ {
+  "id": "exp-gas-thumb-1",
+  "video_id": "dbFGu4Q4xok",
+  "changed_at": "2026-12-03T06:30:00Z",
+  "change": "thumbnail: in-house HTML 'IT'S THE PIZZA' -> ChatGPT photoreal night pump $3.50 + 'THEY KEEP 7\u00a2' (owner: CTR very bad)",
+  "before": {
+   "thumbnail": "in-house"
+  },
+  "after": {
+   "thumbnail": "state/thumbs/dbFGu4Q4xok_chatgpt_2026-12-03.jpg"
+  },
+  "hypothesis": "photoreal dark scene with price + shock number lifts CTR",
+  "check_after": "2026-12-06T06:30:00Z",
   "result": null
  }
 ]
