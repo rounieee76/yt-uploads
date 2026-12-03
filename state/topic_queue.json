@@ -16,12 +16,13 @@
    "rank": 1,
    "working_title": "A $5 Basket at Dollar General: How Much Does the Store Keep?",
    "payment": "$5 basket",
-   "status": "next",
+   "status": "in_progress",
    "evidence": "1.83M median 2025; 2026 flops; Dec 2 second outlier: The Hidden Cut 'How Dollar Stores Really Make Money (It's Not the $1 Tag)' 7,300 views = 54x its 136 median (17 comments, organic); Business Decoded '$1 Return Stores' 2.8x; Dec 3: audience is hot — FTC + 20 states sued Dollar General over register overcharges (Fortune Oct 28 2026; ABC11; Top Class Actions Nov 2); Steve Lehto 'Feds Sue Dollar General Over Pricing Concerns' 160K / 916 comments; 'Inside a Hidden AI Dollar General' 594K. Top comments: register price > shelf tag (125, 49, 43), one employee runs the store (91, 56, 49).",
    "origin": "research-2026-12-01",
    "video_id": null,
    "angle": "Follow one $5 basket through DG's FY2025 10-K (~$69 of each $100 to goods, ~$25.50 selling/admin, ~$5 operating profit — verify) AND open on the FTC overcharge suit: the register can charge more than the shelf tag. Twist candidates: labor is the line they squeeze (one employee per store); 82% of sales are consumables with the lowest margin. Title per gas lesson (viewer's money + scandal), e.g. 'Dollar General Charged You More Than the Shelf Said. Here's Where Your $5 Goes' (<=60 chars version needed). Do NOT reuse The Hidden Cut's 'It's Not the $1 Tag' framing. Credibility: DG prices are 'typically $10 or less', not $1.",
-   "sources_to_pull": "Dollar General FY2025 10-K (sales mix, gross margin, SG&A, store count, employees per store); FTC complaint + press release (Oct 2026) and the 20 states named; Ohio AG 2022-23 DG pricing case for history; any settlement amounts (a '$15m price-gouging settlement' headline exists — confirm which state/when)"
+   "sources_to_pull": "Dollar General FY2025 10-K (sales mix, gross margin, SG&A, store count, employees per store); FTC complaint + press release (Oct 2026) and the 20 states named; Ohio AG 2022-23 DG pricing case for history; any settlement amounts (a '$15m price-gouging settlement' headline exists — confirm which state/when)",
+   "started": "2026-12-03"
   },
   {
    "rank": 2,
