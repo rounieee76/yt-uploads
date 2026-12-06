@@ -40,7 +40,7 @@
   "views_2026_11_26": 32,
   "views_2026_12_02": 34,
   "title_history": [
-   "Car Washes Are (Finally) Getting What They Deserve… (Nov 24)",
+   "Car Washes Are (Finally) Getting What They Deserve\u2026 (Nov 24)",
    "The $29.99 Car Wash Bubble Just Popped (Nov 26, exp-001)",
    "Car Washes Get $29.99/Month. So Why Did Zips Go Bankrupt? (Dec 2, exp-008)"
   ],
@@ -49,8 +49,8 @@
  {
   "date": "2026-11-25",
   "video_id": "syucMyOk2dE",
-  "title": "Car Dealerships Are (Finally) Getting What They Deserve…",
-  "topic": "US car dealerships: markup years ended (AutoNation new-car GP/unit $5,942→$2,176), F&I and service now ~80% of gross, FTC dealer cases, CA SB 766, Tricolor collapse, subprime delinquencies",
+  "title": "Car Dealerships Are (Finally) Getting What They Deserve\u2026",
+  "topic": "US car dealerships: markup years ended (AutoNation new-car GP/unit $5,942\u2192$2,176), F&I and service now ~80% of gross, FTC dealer cases, CA SB 766, Tricolor collapse, subprime delinquencies",
   "category": "car / roadside businesses",
   "format": "comeuppance",
   "status": "public",
@@ -61,8 +61,8 @@
  {
   "date": "2026-11-26",
   "video_id": "U0zRiFwix_8",
-  "title": "Advance Auto Parts Is (Finally) Getting What They Deserve…",
-  "topic": "Advance Auto Parts fall: May 2023 dividend cut ($1.50→$0.25) and −35% day, junk rating, accounting errors/late 10-K, 523 store closures (Nov 2024), Worldpac sale, 38 DCs; vs AutoZone/O'Reilly; stock −81% from peak; Pep Boys/NAPA context",
+  "title": "Advance Auto Parts Is (Finally) Getting What They Deserve\u2026",
+  "topic": "Advance Auto Parts fall: May 2023 dividend cut ($1.50\u2192$0.25) and \u221235% day, junk rating, accounting errors/late 10-K, 523 store closures (Nov 2024), Worldpac sale, 38 DCs; vs AutoZone/O'Reilly; stock \u221281% from peak; Pep Boys/NAPA context",
   "category": "car / roadside businesses",
   "format": "comeuppance",
   "status": "public",
@@ -73,7 +73,7 @@
   "date": "2026-11-26",
   "video_id": "amLt4aU1bYo",
   "title": "What If You Were Born as Genghis Khan? | The Mongol Empire",
-  "channel_format": "Lived It — born as",
+  "channel_format": "Lived It \u2014 born as",
   "subject": "Genghis Khan",
   "origin": "format proven: 'Your Life as Genghis Khan' 105K/8 days; Born in Lore format",
   "status": "deleted (2026-12-01, owner channel reset; API returns no item on 2026-12-02)",
@@ -117,9 +117,23 @@
   "duration": "9:11",
   "published_actual": "2026-12-03T19:00:37Z",
   "title_history": [
-   "Dollar General Keeps 18¢ of Your $5. Why Is the FTC Suing? (Dec 3 upload)",
+   "Dollar General Keeps 18\u00a2 of Your $5. Why Is the FTC Suing? (Dec 3 upload)",
    "Dollar General is Scamming You Secretly (owner change, seen Dec 6; custom thumbnail no longer set)"
   ],
   "views_2026_12_06": 17
+ },
+ {
+  "date": "2026-12-06",
+  "video_id": "VoDzD15zFuQ",
+  "title": "Nobody Buys Mattresses. So Why Are These Stores Still Open?",
+  "topic": "mattress stores",
+  "category": "retail",
+  "origin": "outlier",
+  "title_format": "curiosity",
+  "payment": "$1,500 mattress",
+  "voice": "ElevenLabs eleven_v4, owner clone Rounit English QXCZLRDl8T2sx2yRuVt2",
+  "publish_at": "2026-12-06T19:00:00Z",
+  "status": "scheduled",
+  "thumbnail": "fallback drawn; ChatGPT version pending"
  }
 ]

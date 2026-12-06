@@ -1,0 +1,166 @@
+{
+ "title": "Nobody Buys Mattresses. So Why Are These Stores Still Open?",
+ "voice": "elevenlabs eleven_v4, owner clone; [tags] are v4 audio tags, *word* = stress (sent as CAPS), || = long pause, | = beat",
+ "sections": [
+  {
+   "id": "open",
+   "chapter": "The store that never closes",
+   "paras": [
+    [
+     "[curious] There's a mattress store near you. | You've driven past it a hundred times.",
+     "The lights are on. | The beds are made. | And there is *nobody* inside.",
+     "[slowly] Maybe there's a sign in the window that says going out of business. || It's been there for years."
+    ],
+    [
+     "[curious] So how is it still open?",
+     "Most people have heard the theory. | The store is a front. | It's laundering money.",
+     "[calmly] We looked at the real numbers, | the bankruptcy court filings, | and the annual report of the company that now owns the biggest chain.",
+     "[seriously] And the real answer is stranger than the rumor."
+    ],
+    [
+     "Today we follow one $1,500 mattress through that empty store, | dollar by dollar.",
+     "Who gets paid, | how few customers it actually needs, | and who's really behind all those stores.",
+     "[warmly] And at the end, | the price you should actually pay."
+    ]
+   ]
+  },
+  {
+   "id": "rumor",
+   "chapter": "The money laundering theory",
+   "paras": [
+    [
+     "[calmly] The rumor didn't come from nowhere.",
+     "In just five years, one chain, Mattress Firm, went from about 700 stores to about 3,500.",
+     "It bought its rivals: | Mattress Giant, | Sleep Train, | Sleepy's.",
+     "[surprised] Suddenly there were Mattress Firms across the street from other Mattress Firms."
+    ],
+    [
+     "[curious] Then it got weirder.",
+     "In 2016, a South African company called Steinhoff agreed to buy Mattress Firm for $3.8 billion.",
+     "[slowly] A year later, Steinhoff's CEO quit. || Auditors later found about $7.4 billion in fake or irregular deals on its books.",
+     "[seriously] So there *was* a real scandal. | It was accounting fraud at the parent company, | not cash being washed through mattress stores.",
+     "Reporters who dug into it found *no* evidence of money laundering."
+    ],
+    [
+     "[calmly] And here's the part the theory gets backwards.",
+     "If those stores were fronts, | they'd never close.",
+     "In October 2018, Mattress Firm filed for bankruptcy.",
+     "It said it had too many stores too close together, | stealing sales from each other, | and moved to close up to 700 of them.",
+     "[slowly] So too many mattress stores *can* fail. || Which means the ones still open are making money somehow."
+    ]
+   ]
+  },
+  {
+   "id": "paradox",
+   "chapter": "Three customers a day",
+   "paras": [
+    [
+     "[curious] Think about how often you buy a mattress.",
+     "Maybe once every eight, | ten years.",
+     "A coffee shop needs hundreds of customers a day. | A mattress store doesn't."
+    ],
+    [
+     "[calmly] One public radio team asked store operators directly.",
+     "On a weekday, | a store that's open twelve hours might sell only a couple of mattresses.",
+     "A Rice University professor who talked to owners heard something similar: | a dozen to 20 mattresses a month just to cover costs."
+    ],
+    [
+     "Now let's check that against Mattress Firm's own numbers.",
+     "In 2025, it sold about $3.5 billion of beds and bedding in eleven months, | through roughly 2,150 stores.",
+     "[slowly] That's roughly $5,000 a store, | per day. || About *three* mattresses at $1,500.",
+     "[warmly] So when you walk in and you're the only customer, | you're not a sign the store is dying.",
+     "[seriously] You might be one-third of its whole day."
+    ]
+   ]
+  },
+  {
+   "id": "follow",
+   "chapter": "Follow your $1,500",
+   "paras": [
+    [
+     "[calmly] So you hand over $1,500. | Where does it go?",
+     "We're using Mattress Firm's 2025 results from its parent company's annual report.",
+     "This is a rough model, | so treat every slice as an estimate."
+    ],
+    [
+     "The first and biggest slice is the cost of the sale itself.",
+     "The mattress, | getting it to your house, | and since 2025, the company counts the store's rent in here too.",
+     "[slowly] That's about two-thirds. || Roughly *$1,000* of your $1,500."
+    ],
+    [
+     "The next slice pays for everyone and everything else.",
+     "The salesperson, | the TV ads, | the Presidents' Day sale banners, | headquarters.",
+     "That's about 28 cents of every dollar. || Around $420."
+    ],
+    [
+     "[slowly] And what's left for the store? || Remember this number.",
+     "[seriously] About 5 cents on the dollar. || Roughly *$81*.",
+     "[surprised] That's it. | The store everyone thinks is a scam | keeps about $81 from your $1,500 mattress."
+    ],
+    [
+     "[curious] So why does the price tag say $3,000 in the first place?",
+     "Because the tag is built to be cut.",
+     "Consumer Reports has said mattress markups are big enough that stores can knock off half or more | during their constant sales.",
+     "[sarcastically] Which is why there's a sale for Presidents' Day, | Memorial Day, | the Fourth of July, | and Labor Day."
+    ],
+    [
+     "[calmly] And good luck comparing prices.",
+     "Serta, one of the biggest brands, says it lets each store give its mattresses their own showroom name.",
+     "The same bed can have a different name in the store across the street, | so you can't easily check who's cheaper."
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "chapter": "Who really wins",
+   "paras": [
+    [
+     "[curious] Here's the twist.",
+     "If the store keeps only $81, | why would anyone want *more* of these stores?",
+     "[slowly] Because the store isn't the real business. || The *factory* is."
+    ],
+    [
+     "[calmly] In February 2025, Tempur Sealy, the company behind Tempur-Pedic, Sealy, and Stearns and Foster, finished buying Mattress Firm for about $5 billion.",
+     "It renamed itself Somnigroup.",
+     "So the world's biggest bedding company now owns America's biggest mattress store chain."
+    ],
+    [
+     "Look at how differently the two halves earn.",
+     "The stores kept about 5 cents of every dollar.",
+     "[surprised] Tempur Sealy's North American factories and brands kept about 20 cents.",
+     "[slowly] So if the store paid around $700 for that bed, | the maker's profit on it could be roughly *$145*. || Almost double what the store kept.",
+     "That $700 is our assumption, | but the gap is real."
+    ],
+    [
+     "[seriously] That's why every store is worth keeping open, even on an empty Tuesday.",
+     "Each one is a showroom. | Floor space where you lie down on their brands, | and nobody else's.",
+     "[slowly] And the plan isn't fewer stores. | The company has talked about growing from about 2,150 Mattress Firms | to more than *2,500*."
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "chapter": "What you should actually pay",
+   "paras": [
+    [
+     "[calmly] So, back to that empty store near you.",
+     "It's not a front. | It needs about three customers a day.",
+     "Of your $1,500, | about $1,000 covers the bed, the delivery, and the building, | $420 covers the people and the ads, | and about $81 is the store's profit.",
+     "[seriously] And the company that made the bed may be the one making the most."
+    ],
+    [
+     "[warmly] What does that mean for you?",
+     "Never pay the number on the tag. | It was written to be discounted.",
+     "Compare beds by the brand's product line and firmness, | not the showroom name.",
+     "And negotiate. | A store that needs only three sales today | does not want you to walk out."
+    ],
+    [
+     "[curious] Now I want to know.",
+     "[warmly] How long has the mattress store near you been going out of business?",
+     "Tell me in the comments.",
+     "[calmly] Next time, | the $150 a month you pay for a storage unit full of stuff you never look at, | and who's really cashing it."
+    ]
+   ]
+  }
+ ]
+}

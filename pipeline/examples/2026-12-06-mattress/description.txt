@@ -1,0 +1,32 @@
+There's a mattress store near you. The lights are on, the beds are made, and nobody is inside. Maybe it's had a "going out of business" sign up for years. So how is it still open?
+
+Most people have heard the theory: it's a front for money laundering. We checked the real numbers instead: Mattress Firm's 2018 bankruptcy, the $7.4 billion accounting fraud at its former owner, and the 2025 annual results of the company that owns it now. Then we followed one $1,500 mattress dollar by dollar.
+
+Chapters
+0:00 The store that never closes
+0:48 The money laundering theory
+1:57 Three customers a day
+2:51 Follow your $1,500
+4:20 Who really wins
+5:31 What you should actually pay
+
+Sources
+Somnigroup International FY2025 results (Feb 17 2026): https://somnigroup.com/newsroom/news-details/2026/Somnigroup-International-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx
+Somnigroup 10-K FY2025: https://www.sec.gov/Archives/edgar/data/1206264/000120626426000015/sgi-20251231.htm
+Bloomberg, How a Breakneck Buildout Brought Down America's Mattress Leader (Nov 28 2018): https://www.bloomberg.com/news/articles/2018-11-28/how-a-breakneck-buildout-brought-down-america-s-mattress-leader
+CNBC, Mattress Firm files for Chapter 11 (Oct 5 2018): https://www.cnbc.com/2018/10/05/mattress-firm-files-for-chapter-11-bankruptcy-protection.html
+NPR Planet Money, Why Are There So Many Mattress Stores? (Dec 13 2018): https://www.npr.org/sections/money/2018/12/13/676538506/why-are-there-so-many-mattress-stores
+Freakonomics Radio, Are We in a Mattress-Store Bubble?: https://freakonomics.com/podcast/are-we-in-a-mattress-store-bubble/
+Reuters, PwC investigation finds $7.4 billion accounting fraud at Steinhoff (Mar 15 2019): https://uk.finance.yahoo.com/news/pwc-investigation-finds-7-4-183103924.html
+Cleary Gottlieb, Tempur Sealy completes $5 billion acquisition of Mattress Firm (Feb 5 2025): https://www.clearygottlieb.com/news-and-insights/news-listing/tempur-sealy-completes-5-billion-acquisition-of-mattress-firm
+Consumer Reports, The right mattress at the right price: https://www.consumerreports.org/mattresses/the-right-mattress-at-the-right-price/
+Serta help center, comparing store and website mattresses: https://help.serta.com/article/822-how-can-i-compare-mattresses-available-in-a-store-to-the-mattresses-available-on-the-website
+
+The $1,500 split, the per-store sales figure and the factory's share are our own estimates from the public numbers above, labelled on screen. The Steinhoff fraud is described as reported by Reuters. Not financial advice.
+
+Music: "Surreptitious" and "Syntheticity" by Tanner Helland, licensed under CC BY 4.0 - https://github.com/tannerhelland/free-music
+Sound effects: SFX Kit by Wyzowl (CC0) - https://github.com/wyzowl/sfx-kit
+
+How long has the mattress store near you been "going out of business"? Tell me in the comments.
+
+#mattress #business #moneyencode

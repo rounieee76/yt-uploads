@@ -1,15 +1,14 @@
 {
- "date": "2026-12-03",
- "video_id": "pKzMUv6dZX0",
- "title": "Dollar General Keeps 18¢ of Your $5. Why Is the FTC Suing?",
- "topic": "Dollar General: follow one $5 basket through FY2025 results ($3.47 goods/warehouses/trucks, $1.28 stores+company, 3c interest, 5c tax, ~18c kept); twist: lease cost ~23c > 18c kept, and FTC + 20 states allege shelf/register overcharges (a 25c overcharge > 18c kept)",
- "category": "dollar stores / retail",
- "origin": "research-2026-12-01 (queue rank 1)",
- "title_format": "paradox + price + scandal",
- "payment": "$5 basket",
- "publish_at": "2026-12-03T19:00:00Z",
+ "date": "2026-12-06",
+ "video_id": "VoDzD15zFuQ",
+ "title": "Nobody Buys Mattresses. So Why Are These Stores Still Open?",
+ "topic": "mattress stores",
+ "category": "retail",
+ "origin": "outlier",
+ "title_format": "curiosity",
+ "payment": "$1,500 mattress",
+ "voice": "ElevenLabs eleven_v4, owner clone Rounit English QXCZLRDl8T2sx2yRuVt2",
+ "publish_at": "2026-12-06T19:00:00Z",
  "status": "scheduled",
- "thumbnail": "in-house HTML (no Chrome this run): dark shelf, $3.95 tag -> receipt EGGS 4.25 circled red, 'CHECK YOUR RECEIPT' (RECEIPT in red box)",
- "voice": "Sarvam svc-f196aeee (8,053 chars)",
- "duration": "9:11"
+ "thumbnail": "fallback drawn; ChatGPT version pending"
 }
