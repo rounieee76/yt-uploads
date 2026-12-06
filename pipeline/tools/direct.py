@@ -36,6 +36,7 @@ MARK = re.compile(r"\[(slow|fast|soft|punch|calm)\]\s*")
 def clean(text):
     """The words only: what captions show and what Sarvam reads."""
     t = MARK.sub("", text)
+    t = re.sub(r"\[[a-z][a-z ]*\]\s*", "", t)  # ElevenLabs v4 audio tags
     t = t.replace("||", " ").replace("|", " ").replace("*", "")
     return re.sub(r"\s{2,}", " ", t).strip()
 

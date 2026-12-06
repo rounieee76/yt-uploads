@@ -72,7 +72,7 @@ def main():
     for sec in script["sections"]:
         for pi, para in enumerate(sec["paras"]):
             for si, text in enumerate(para):
-                say = normalize(text)
+                say = normalize(clean(text))
                 h = hashlib.md5(f"{VOICE}{spd}{say}".encode()).hexdigest()[:10]
                 fn = f"{ROOT}/work/vo/s{i:04d}_{h}.wav"
                 if not os.path.exists(fn) and sarvam:
