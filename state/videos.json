@@ -35,7 +35,7 @@
   "topic": "Car wash industry: Zips bankruptcy, membership lawsuits, Mister Car Wash take-private",
   "category": "car / roadside businesses",
   "format": "comeuppance",
-  "status": "public",
+  "status": "deleted (not in uploads, API returns no item on 2026-12-06)",
   "views_2026_11_25": 29,
   "views_2026_11_26": 32,
   "views_2026_12_02": 34,
@@ -89,7 +89,7 @@
   "title_format": "paradox + price",
   "payment": "$3.50 gallon",
   "publish_at": "2026-12-02T19:00:00Z",
-  "status": "public",
+  "status": "private (owner action, seen 2026-12-06)",
   "thumbnail": "in-house HTML (no Chrome this run): night forecourt pump showing $3.50, 'IT'S THE PIZZA' with PIZZA in red box",
   "voice": "Sarvam svc-f196aeee (8,150 chars)",
   "duration": "9:11",
@@ -98,21 +98,28 @@
   "title_history": [
    "Why Gas Stations Barely Make Money on Your $3.50 Gallon (Dec 2)",
    "Gas Stations Don't Want You to Know Where Your $3.50 Goes (Dec 3 06:30Z, exp-gas-thumb-1, with ChatGPT thumbnail 'THEY KEEP 7c')"
-  ]
+  ],
+  "views_2026_12_06": 9
  },
  {
   "date": "2026-12-03",
   "video_id": "pKzMUv6dZX0",
-  "title": "Dollar General Keeps 18¢ of Your $5. Why Is the FTC Suing?",
+  "title": "Dollar General is Scamming You Secretly",
   "topic": "Dollar General: follow one $5 basket through FY2025 results ($3.47 goods/warehouses/trucks, $1.28 stores+company, 3c interest, 5c tax, ~18c kept); twist: lease cost ~23c > 18c kept, and FTC + 20 states allege shelf/register overcharges (a 25c overcharge > 18c kept)",
   "category": "dollar stores / retail",
   "origin": "research-2026-12-01 (queue rank 1)",
   "title_format": "paradox + price + scandal",
   "payment": "$5 basket",
   "publish_at": "2026-12-03T19:00:00Z",
-  "status": "scheduled",
+  "status": "public",
   "thumbnail": "in-house HTML (no Chrome this run): dark shelf, $3.95 tag -> receipt EGGS 4.25 circled red, 'CHECK YOUR RECEIPT' (RECEIPT in red box)",
   "voice": "Sarvam svc-f196aeee (8,053 chars)",
-  "duration": "9:11"
+  "duration": "9:11",
+  "published_actual": "2026-12-03T19:00:37Z",
+  "title_history": [
+   "Dollar General Keeps 18¢ of Your $5. Why Is the FTC Suing? (Dec 3 upload)",
+   "Dollar General is Scamming You Secretly (owner change, seen Dec 6; custom thumbnail no longer set)"
+  ],
+  "views_2026_12_06": 17
  }
 ]

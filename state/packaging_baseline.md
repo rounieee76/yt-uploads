@@ -78,3 +78,15 @@ Studio not reachable (cloud run, no Chrome) → impressions/CTR unread. Data API
 | Car Washes comeuppance (UPrz3aBKHPk) | 9 d | 34 → 34 | 40.3% | Suggested-led | reach; exp-008 title (Dec 2) still inside its 72 h window | none — judge Dec 5 06:52Z |
 | Car Washes Want You on $29.99/Month. (DjbxaXK8hcw) | 30 d | 6,228 → 6,229 | 26.9% | Browse | flat 8+ days → rule allows a thumbnail-only swap, but it holds our best measured CTR (3.9% on 34K impr) and no ChatGPT/Studio path in a cloud run | none |
 Channel: 5 public videos. No re-package changes made today (all eligible videos are story problems or locked).
+
+# Money Encodee — Dec 6 2026 (daily review, 06:45Z)
+Studio not reachable (cloud run, no Chrome) → impressions/CTR unread. Data API views; Analytics API reaches Dec 3.
+Owner changes seen since Dec 3 (not made by us): Dollar General retitled "Dollar General Keeps 18¢ of Your $5. Why Is the FTC Suing?" → "Dollar General is Scamming You Secretly" and now shows NO custom thumbnail (hasCustomThumbnail=false); Gas Stations (dbFGu4Q4xok) set to PRIVATE; Car Washes comeuppance (UPrz3aBKHPk) removed.
+| video | age | views (Dec 3 → Dec 6) | avg % viewed (API) | traffic (API) | diagnosis | action |
+|---|---|---|---|---|---|---|
+| Dollar General (pKzMUv6dZX0) | 2.5 d | — → 17 (13 on Dec 3, then ~0/day) | 22.9% (13 views) | Suggested 7, Search 3, Subscribers 2 | reach failure (17 views; impressions surely < 1,000) + auto-frame thumbnail | none today: owner retitled it < 72 h ago (guardrail). Candidate for the in-house thumbnail (state/thumbs/pKzMUv6dZX0_inhouse_2026-12-03.jpg) on the next run if the owner doesn't object |
+| Gas Stations (dbFGu4Q4xok) | 3.4 d | 3 → 9 | 17.3% | n/a | private now (owner) | none; exp-gas-thumb-1 closed as loss/flat |
+| Advance Auto Parts (U0zRiFwix_8) | 8 d | 626 → 630 | 32.7% | Browse-led | story (lesson 5); flat | none |
+| Car Dealerships (syucMyOk2dE) | 10.5 d | 264 → 265 | 32.8% | Browse-led | story (lesson 5); flat | none |
+| Car Washes Want You on $29.99/Month. (DjbxaXK8hcw) | 33 d | 6,229 → 6,229 | 26.6% | Browse | flat 10+ days; rule allows a thumbnail-only swap but it holds our best measured CTR and no ChatGPT/Studio path in a cloud run | none |
+Channel: 4 public videos + 1 private. No re-package changes made today.

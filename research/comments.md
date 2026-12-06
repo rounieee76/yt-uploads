@@ -30,3 +30,18 @@ plus top 30 on Steve Lehto "Feds Sue Dollar General Over Pricing Concerns" (2F4E
 | Storage pricing algorithm feels greedy | Swaypreneur (5) | 1 | No. Angle note for storage item (rate hikes on existing tenants). |
 | Viewers like the price ladder / "psychology of each upgrade" | Barry cruise (66, 50, 18, 9) | 1 | Format note, not a topic (title_patterns Dec 3). |
 No topic request reached the 2-channel + outlier bar today.
+
+## 2026-12-06
+Read: all 9 comments on our channel (2 new, both on Dollar General pKzMUv6dZX0: "I never shop there. I prefer dollar tree/family dollar" 1; "Amazing overall presentation... vyroways can help" 0 = promo spam, ignore);
+top 40 (relevance) on the 3 newest outliers: Mogulnomics credit card "Even If You Pay in Full" (nzZ8nwy2xSY, 191x), Mogulnomics "Stores Charge 3% extra for Credit Cards" (0EXuuS9BvUw, 20x), Business Decoded "$5 Cooked Chicken" (q55bxyN8I0s, 2.5x, rising);
+plus top 25 on two new mattress outliers (Business Decoded LMGT7NErBL8 9.3x, TheDanocracy BtmY0nCqX1A ~8x) to test the mattress research item.
+
+| ask / theme | where (likes) | channels | counts as demand? |
+|---|---|---|---|
+| Mattress stores are money-laundering fronts / how do empty stores survive | TheDanocracy ("going out of business for over a decade" 181, "front for the larger dope dealers" 88, "Money laundering" 80, "never seen anyone shopping" 37, rug store front 37, "town of 40,000 has 7" 51); Business Decoded ("MONEY LAUNDERING?" 9, "Empty store making money is called money laundering" 2, "how they stay in business" 13); MarginExplained Dec 3 (25, 12) | 3 | **YES** — 3 channels + 3 outliers (32x, 9.3x, ~8x). Mattress promoted to queue #3; answer the laundering theory with numbers. |
+| Mattress price is absurd / what's the real cost | Business Decoded ("$3000 mattress should be criminal" 20, "where do I find the mattress at the store's price?" 3, haggle $200-600 off 1); TheDanocracy ("markup literally 1000%" 17, local maker $500 king 0); MarginExplained Dec 3 ("$250-300 on Amazon") | 3 | Yes as the payment hook: follow one $1,500 mattress. |
+| Card surcharge: cash price vs card price, 3% added even on debit | Mogulnomics surcharge ("added 3% is a way to increase price" 8, "store I never visit again" 1-9, gas station cash price 2, debit charged 1+); Mogulnomics credit card ("small businesses charge 3% upfront" 28, "cash price... like the gas station" 1, "gas is cheaper paying cash" 8) | 1 (same channel twice) | Not yet — single channel. Logged as research item "card swipe fee". |
+| "Pay in full and the card company can't win" | Mogulnomics credit card (143, 51, 13, "bank waiting 43 years for my bad month" 99) | 1 | Script note for the swipe-fee item: the twist must answer this (cash/debit buyers pay for rewards via prices). |
+| Rotisserie chicken price checks / "what else ends up in your cart" | Business Decoded ($5.97 Walmart 2, HEB $7 1, "$7.99 I stopped" 0, cart question 3) | 1 | No. Credibility rule (lesson 6): state the price with store and date. |
+| Car washes everywhere too | TheDanocracy mattress ("Car washes are doing the same thing... 3 within 5 mins" 13) | 1 | No — but it shows our hit's topic still resonates with this audience. |
+No car-topic or new bill-topic request reached the bar. Mattress is the first topic to meet the full demand rule (2+ channels + outlier).

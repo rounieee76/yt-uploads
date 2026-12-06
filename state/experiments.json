@@ -5,7 +5,7 @@
   "changed_at": "2026-11-26T10:47Z",
   "change": "title",
   "before": {
-   "title": "Car Washes Are (Finally) Getting What They Deserve\u2026",
+   "title": "Car Washes Are (Finally) Getting What They Deserve…",
    "impressions": 398,
    "ctr": 4.3,
    "views": 32,
@@ -95,7 +95,7 @@
    "impressions": null,
    "ctr": null,
    "note": "20 views at 23 h -> 577 at ~71 h (Data API). Analytics API (lags ~2 d) had 47 through Nov 28, so ~530 came Nov 29-Dec 1. Dealerships comparison: 32 views at the same stage, 264 now. CTR not readable (no Studio browser this run).",
-   "verdict": "likely win on reach (views proxy; CTR unread) \u2014 dark-photo launch thumbnail"
+   "verdict": "likely win on reach (views proxy; CTR unread) — dark-photo launch thumbnail"
   }
  },
  {
@@ -205,13 +205,20 @@
   },
   "hypothesis": "Reach problem (impressions far below 1,000; views flat 6 days after exp-001). exp-001's 'Bubble Just Popped' is a news/decline frame (Decline/'Anymore' patterns 0.5x median, research/2026-12-01). Switch to the paradox family with the price (median 10.4x, 6 of 8 >= 3x; Dec 2: Business Decoded paradox titles 24x/16x/7.3x/5.9x while same-channel 'How X Turns...' titles 0.4-0.5x). Honest: the video opens on Zips' $654M bankruptcy and says members are paying more than ever. Judge by views/day and Studio impressions vs the 0/day baseline.",
   "check_after": "2026-12-05T06:52Z",
-  "result": null
+  "result": {
+   "checked_at": "2026-12-06T06:45Z",
+   "views_after": null,
+   "impressions": null,
+   "ctr": null,
+   "note": "Video no longer exists: absent from the uploads playlist and videos?id= returns no item on Dec 6 (owner removed it between Dec 3 and Dec 6). Last reading Dec 3: 34 views, 0/day since Nov 28.",
+   "verdict": "not judgeable (video removed by owner)"
+  }
  },
  {
   "id": "exp-gas-thumb-1",
   "video_id": "dbFGu4Q4xok",
   "changed_at": "2026-12-03T06:30:00Z",
-  "change": "title + thumbnail at 3 views/16h (reach failure; owner asked for research-based package): title 'Why Gas Stations Barely Make Money on Your $3.50 Gallon' -> 'Gas Stations Don't Want You to Know Where Your $3.50 Goes'; thumbnail -> ChatGPT yellow 'THEY KEEP 7\u00a2', red circle on $3.50, red arrow to pizza",
+  "change": "title + thumbnail at 3 views/16h (reach failure; owner asked for research-based package): title 'Why Gas Stations Barely Make Money on Your $3.50 Gallon' -> 'Gas Stations Don't Want You to Know Where Your $3.50 Goes'; thumbnail -> ChatGPT yellow 'THEY KEEP 7¢', red circle on $3.50, red arrow to pizza",
   "before": {
    "title": "Why Gas Stations Barely Make Money on Your $3.50 Gallon",
    "thumbnail": "in-house HTML 'IT'S THE PIZZA'",
@@ -223,6 +230,13 @@
   },
   "hypothesis": "Winning gas-station videos frame it as the viewer's money + secret/scandal; explainer framing flops (334 / 2.9K views)",
   "check_after": "2026-12-06T06:30:00Z",
-  "result": null
+  "result": {
+   "checked_at": "2026-12-06T06:45Z",
+   "views_after": 9,
+   "impressions": null,
+   "ctr": null,
+   "note": "3 views at change (Dec 3 06:30Z) -> 9 on Dec 6 (Analytics: Dec 2 = 3, Dec 3 = 6, Dec 4-5 = 0 so far; avg 17% viewed). The video is now PRIVATE (owner action, between Dec 3 and Dec 6), so it gets no further reach. Studio CTR unreadable (no Chrome in a cloud run).",
+   "verdict": "loss/flat (views proxy) - +6 views in 72 h; ended by owner making it private"
+  }
  }
 ]

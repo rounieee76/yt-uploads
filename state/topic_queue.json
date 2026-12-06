@@ -1,5 +1,5 @@
 {
- "note": "Re-ranked Dec 3 2026 (daily review). Format = follow one payment dollar by dollar (like DjbxaXK8hcw) + paradox/scandal title with the price on the viewer's money + dark price thumbnail. Prefer payments people CHOOSE (basket, meal, storage, membership) over bills (insurance, power, bank fees flop on 3 channels). Car rule: <= 2 car topics in any 7 consecutive ranks (car: dealers #4, AutoZone #7, Ford #11, Jeep #15). 'research' items need a 2nd outlier before production may take them. Gas (rank 0) is done. Dec 3 production: DG (rank 1) done -> pKzMUv6dZX0; storage (rank 2) promoted to next.",
+ "note": "Re-ranked Dec 6 2026 (daily review). Format = follow one payment dollar by dollar (like DjbxaXK8hcw) + paradox/scandal title with the price on the viewer's money + dark price thumbnail. Prefer payments people CHOOSE over bills. Car rule: <= 2 car topics in any 7 consecutive ranks (car: dealers #4, AutoZone #6, Ford #14, Jeep #18). 'research' items need a 2nd outlier before production may take them. Dec 4-5: no production commits (no new uploads). Storage (rank 2) is NEXT and ready; mattress PROMOTED to queue #3 (3 outliers + 3-channel comment demand). Costco hot dog and latte DEMOTED (saturated copies). New research: rotisserie chicken, card swipe fee.",
  "queue": [
   {
    "rank": 0,
@@ -30,18 +30,20 @@
    "working_title": "$150 a Month for a Storage Unit: Who Keeps It?",
    "payment": "$150 rent",
    "status": "next",
-   "evidence": "248K median; Dec 3 2nd outlier: Swaypreneur 'How Self-Storage Units Make Money With Nobody Inside' 19,728 = 171x its 115 median (likes 0.6% normal, 4 comments); Profit Chain 'How Self-Storage Facilities Actually Make Money' 3,387 vs ~340 channel average; flop: Tony Talks 'How Storage Units Make Money (The $1 Trap)' 3,025 ≈ 0.4x of its average. Angle: the $1 first month, then algorithmic rent hikes on existing tenants (comment 'algorithm makes me upset' 5).",
+   "evidence": "248K median; Dec 3 2nd outlier: Swaypreneur 'How Self-Storage Units Make Money With Nobody Inside' 19,728 = 171x its 115 median (likes 0.6% normal, 4 comments); Profit Chain 'How Self-Storage Facilities Actually Make Money' 3,387 vs ~340 channel average; flop: Tony Talks 'How Storage Units Make Money (The $1 Trap)' 3,025 ≈ 0.4x of its average. Angle: the $1 first month, then algorithmic rent hikes on existing tenants (comment 'algorithm makes me upset' 5). Dec 6: still top; no new storage uploads in today's searches.",
    "origin": "research-2026-12-01",
-   "video_id": null
+   "video_id": null,
+   "sources_to_pull": "Public Storage 2025 10-K (same-store revenue per occupied sq ft, occupancy, NOI margin, move-in rate vs in-place rent gap); Extra Space Storage 2025 10-K (ECRI = existing customer rate increases); SSA / Self Storage Almanac (US facility count, share of households renting); a dated price check of a 10x10 unit in 2-3 US cities (Dec 2026); news on rent-hike algorithms / FTC or state AG actions if any (verify)."
   },
   {
-   "working_title": "Costco's Hot Dog Is Still $1.50. How Does That Not Lose Money?",
-   "payment": "$1.50 hot dog + soda",
+   "working_title": "A $1,500 Mattress: Why Are There So Many Mattress Stores?",
+   "payment": "$1,500 mattress",
    "status": "queue",
-   "evidence": "Tiny-price-survival format, Dec 2: Boss Talks Money '$1 Pizza Shops Survive' 117x (417K), '$5 Pizza Chains' 48x (173K), '$2 Hot Dog Carts' 17x (61K); Business Decoded 'Little Caesars So Cheap' 13.4x. Playbook slate 03 (1M+ top video). Comments on 2 channels name the mechanism ('loss leader' 25 + 14 likes; 'it's the soda'). Avoid generic Costco-membership framing (saturated).",
-   "origin": "research-2026-12-02",
+   "evidence": "Dec 3: MarginExplained 'Why Are There So Many Mattress Stores?' 33.9K = 32x (137 comments: 'fronts/money laundering' 25+12, '$250-300 on Amazon' price checks); Swaypreneur copy 1.5x. One outlier — needs a 2nd. Dec 6 PROMOTED (3 channels): Business Decoded 'How Empty Mattress Stores Make So Much Money' 108K = 9.3x its 11.7K median; TheDanocracy 'I Investigated Why Mattress Stores Never Shut Down' 333K ≈ 8x its long-video median. Flops of the same topic: The Hidden Cut 398, Swaypreneur 176, 9 more copies 163-602. COMMENT DEMAND (3 channels + outliers): 'money laundering / front' (Danocracy 80, 88, 37; MarginExplained 25, 12; Business Decoded 9, 2); price disbelief ('$3000 mattress should be criminal' 20, 'markup 1000%' 17). Angle: follow one $1,500 mattress (verify Mattress Firm / Somnigroup filings: average ticket ~$1,000, gross margin), answer the money-laundering theory with numbers (a store needs ~3-4 sales a day), then 'is the sale price real?'. Do NOT copy the 'empty store' wording - lead with the viewer's $1,500.",
+   "origin": "research-2026-12-03",
    "video_id": null,
-   "rank": 3
+   "rank": 3,
+   "sources_to_pull": "Mattress Firm S-1 (2022/2023 IPO filing: average order value, store count, sales per store); Somnigroup (Tempur Sealy + Mattress Firm) 2025 10-K; Sleep Number / Purple 10-Ks for gross margin; FTC 'Made in USA'/mattress pricing cases if any; dated price checks (Dec 2026)."
   },
   {
    "rank": 4,
@@ -62,19 +64,7 @@
    "video_id": null
   },
   {
-   "slate_no": "12",
-   "working_title": "A $7 Latte: How Much Does a Coffee Shop Owner Keep?",
-   "twist": "Rent and labor vs. a $0.40 cup of coffee.",
-   "demand": "234K median",
-   "sources_to_pull": "Owner disclosures; Starbucks 10-K for contrast",
-   "origin": "playbook",
-   "status": "queue",
-   "video_id": null,
    "rank": 6,
-   "evidence": "Dec 3: MarginExplained 'Why Coffee Shops Make So Much Money' 3.9x; Barry coffee ladder 1.9x; 12 Starbucks 'how it makes money' explainers 118-1,523 (avoid Starbucks framing — owner/independent shop angle only). Needs a 2nd outlier."
-  },
-  {
-   "rank": 7,
    "working_title": "Why AutoZone Reads Your Check Engine Light for Free",
    "payment": "free scan -> $200 part",
    "status": "queue",
@@ -91,7 +81,7 @@
    "origin": "playbook",
    "status": "queue",
    "video_id": null,
-   "rank": 8
+   "rank": 7
   },
   {
    "slate_no": "10",
@@ -102,43 +92,35 @@
    "origin": "playbook",
    "status": "queue",
    "video_id": null,
+   "rank": 8
+  },
+  {
+   "working_title": "Costco's Hot Dog Is Still $1.50. How Does That Not Lose Money?",
+   "payment": "$1.50 hot dog + soda",
+   "status": "research",
+   "evidence": "Tiny-price-survival format, Dec 2: Boss Talks Money '$1 Pizza Shops Survive' 117x (417K), '$5 Pizza Chains' 48x (173K), '$2 Hot Dog Carts' 17x (61K); Business Decoded 'Little Caesars So Cheap' 13.4x. Playbook slate 03 (1M+ top video). Comments on 2 channels name the mechanism ('loss leader' 25 + 14 likes; 'it's the soda'). Avoid generic Costco-membership framing (saturated). Dec 6 DEMOTED: Costco hot dog is saturated - 14 videos since Aug (Mogulnomics 5.3K = 2.6x its median; Long Explains 13.3K on a ~8-uploads/day channel; the other 12 are 144-931 views). Needs a new angle.",
+   "origin": "research-2026-12-02",
+   "video_id": null,
    "rank": 9
   },
   {
-   "rank": 10,
-   "working_title": "Costco Wants Your $65, Not Your Groceries",
-   "payment": "$65 membership",
+   "working_title": "Why Stores Want You to Buy a $4.99 Rotisserie Chicken",
+   "payment": "$4.99 rotisserie chicken",
    "status": "research",
-   "evidence": "membership ~half of operating income FY2025; Business Decoded Costco cheap-brand angles 1x/0.6x; Dec 2 DEMOTED: membership angle saturated — 11 Costco business-model videos since Sep on 11 small channels, 132-829 views each, none broke out, Business Decoded 'How Costco Sells Expensive Brands So Cheap' 1.0x, The Hidden Cut 'How Costco Really Makes Money (It's Not the Groceries)' 0.4x. Needs a new angle + a fresh outlier.",
-   "origin": "research-2026-12-01",
-   "video_id": null
+   "evidence": "Dec 6: Business Decoded 'Why Stores WANT You to Buy $5 Cooked Chicken' 29K = 2.5x at 3.5 days (still rising; re-check Dec 8); Mogulnomics Short 'Why Costco Loses Money on Its $4.99 Chicken' 1.4K. 11 other chicken videos since Aug: 3-362. Needs a clean >=3x and a 2nd channel. Comment price checks: Walmart $5.97, HEB $7, a store at $7.99.",
+   "origin": "research-2026-12-06",
+   "video_id": null,
+   "rank": 10
   },
   {
-   "rank": 11,
-   "working_title": "Why Ford Wants You in an $80,000 Truck",
-   "payment": "$1,000/mo payment",
-   "status": "queue",
-   "evidence": "comments 2,175 likes",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 12,
-   "working_title": "Follow a $35 DoorDash Order: Who Keeps Each Dollar?",
-   "payment": "$35 order",
+   "working_title": "You Pay With a Card. Even If You Pay in Full, Someone Pays the 3%.",
+   "payment": "$100 card swipe (2-3% swipe fee)",
    "status": "research",
-   "evidence": "112K median; DoorDash keeps ~13.5%; Dec 3 DEMOTED: 8 'where your DoorDash money goes' videos since Sep, 5-1,656 views, none ≥3x (Behind the Bill 1,656 = 0.6x its median). Needs a new angle + an outlier.",
-   "origin": "research-2026-12-01",
-   "video_id": null
-  },
-  {
-   "rank": 13,
-   "working_title": "Planet Fitness Wants You to Pay $15 and Stay Home",
-   "payment": "$15 membership",
-   "status": "research",
-   "evidence": "our version had no thumbnail (2.1% CTR, 4.1K impr); one 10M video; Dec 2 DEMOTED: gym 'wants you to quit' angle flops on 3 channels (The Hidden Cut Planet Fitness 0.5x; KoiFish 429 views; AI KKS 20 views)",
-   "origin": "research-2026-12-01",
-   "video_id": null
+   "evidence": "Dec 6: Mogulnomics 'How Credit Card Companies Make Money From You (Even If You Pay in Full)' 390K = 191x its 2.0K long median, and its follow-up 'Stores Charge 3% extra for Credit Cards which Nobody wants to Pay' 41K = 20x (110 comments). Same channel only -> needs a 2nd channel. Flops: 12 swipe-fee explainers on other channels ('You Pay $100. The Shop Gets $97. Who Takes the $3?' 19 views; 'You Tap $100. Here's Who Takes a Cut' 119; best 562). Business Decoded rewards angle 0.05x. Lesson: the bare 'where does your $X go' explainer flops; the paradox ('even if you pay in full', cash payers subsidise rewards) wins. Comments: cash price at the gas pump, 3% surcharge on debit (several), 'pay in full and win' (143).",
+   "angle": "Follow one $100 card payment: interchange to the card-issuing bank, network fee, processor, what the shop nets; then the twist that cash and debit customers pay for credit-card rewards through higher shelf prices. Verify current interchange rates and the 2025-26 Visa/Mastercard merchant settlement status before scripting.",
+   "origin": "research-2026-12-06",
+   "video_id": null,
+   "rank": 11
   },
   {
    "working_title": "Texas Roadhouse Gives You Free Rolls. How Does a $20 Steak Dinner Pay?",
@@ -147,10 +129,58 @@
    "evidence": "Dec 3: generous-restaurant paradox on 2 channels (Business Decoded Chili's 24x / Olive Garden 16x; MarginExplained 'Why Do Restaurants Give You Free Bread?' 41x); Barry 'Steakhouses Trap You at Every Level' 7.9x. BUT 3 free-rolls copies since Oct (Checkout Files, Jana Thompson, Jansen Utech) at 1.2-1.4K each, medians not pulled — needs a topic-level outlier before queue.",
    "origin": "research-2026-12-03",
    "video_id": null,
-   "rank": 14
+   "rank": 12
+  },
+  {
+   "slate_no": "12",
+   "working_title": "A $7 Latte: How Much Does a Coffee Shop Owner Keep?",
+   "twist": "Rent and labor vs. a $0.40 cup of coffee.",
+   "demand": "234K median",
+   "sources_to_pull": "Owner disclosures; Starbucks 10-K for contrast",
+   "origin": "playbook",
+   "status": "research",
+   "video_id": null,
+   "rank": 13,
+   "evidence": "Dec 3: MarginExplained 'Why Coffee Shops Make So Much Money' 3.9x; Barry coffee ladder 1.9x; 12 Starbucks 'how it makes money' explainers 118-1,523 (avoid Starbucks framing — owner/independent shop angle only). Needs a 2nd outlier. Dec 6 DEMOTED: 15 'where your $7 latte goes' / coffee-shop-economics videos since Aug, 17-604 views each, none broke out."
+  },
+  {
+   "rank": 14,
+   "working_title": "Why Ford Wants You in an $80,000 Truck",
+   "payment": "$1,000/mo payment",
+   "status": "queue",
+   "evidence": "comments 2,175 likes",
+   "origin": "research-2026-12-01",
+   "video_id": null
   },
   {
    "rank": 15,
+   "working_title": "Costco Wants Your $65, Not Your Groceries",
+   "payment": "$65 membership",
+   "status": "research",
+   "evidence": "membership ~half of operating income FY2025; Business Decoded Costco cheap-brand angles 1x/0.6x; Dec 2 DEMOTED: membership angle saturated — 11 Costco business-model videos since Sep on 11 small channels, 132-829 views each, none broke out, Business Decoded 'How Costco Sells Expensive Brands So Cheap' 1.0x, The Hidden Cut 'How Costco Really Makes Money (It's Not the Groceries)' 0.4x. Needs a new angle + a fresh outlier.",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 16,
+   "working_title": "Follow a $35 DoorDash Order: Who Keeps Each Dollar?",
+   "payment": "$35 order",
+   "status": "research",
+   "evidence": "112K median; DoorDash keeps ~13.5%; Dec 3 DEMOTED: 8 'where your DoorDash money goes' videos since Sep, 5-1,656 views, none ≥3x (Behind the Bill 1,656 = 0.6x its median). Needs a new angle + an outlier.",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 17,
+   "working_title": "Planet Fitness Wants You to Pay $15 and Stay Home",
+   "payment": "$15 membership",
+   "status": "research",
+   "evidence": "our version had no thumbnail (2.1% CTR, 4.1K impr); one 10M video; Dec 2 DEMOTED: gym 'wants you to quit' angle flops on 3 channels (The Hidden Cut Planet Fitness 0.5x; KoiFish 429 views; AI KKS 20 views)",
+   "origin": "research-2026-12-01",
+   "video_id": null
+  },
+  {
+   "rank": 18,
    "working_title": "Jeep Is (Finally) Getting What They Deserve",
    "payment": "n/a",
    "status": "check-facts",
@@ -159,22 +189,13 @@
    "video_id": null
   },
   {
-   "working_title": "A $1,500 Mattress: Why Are There So Many Mattress Stores?",
-   "payment": "$1,500 mattress",
-   "status": "research",
-   "evidence": "Dec 3: MarginExplained 'Why Are There So Many Mattress Stores?' 33.9K = 32x (137 comments: 'fronts/money laundering' 25+12, '$250-300 on Amazon' price checks); Swaypreneur copy 1.5x. One outlier — needs a 2nd.",
-   "origin": "research-2026-12-03",
-   "video_id": null,
-   "rank": 16
-  },
-  {
    "working_title": "Why McDonald's Sells You a $5 Meal: Who Keeps Each Dollar?",
    "payment": "$5 value meal",
    "status": "research",
    "evidence": "Format family only (no topic outlier yet): Business Decoded value paradox Chili's $10.99 24x, Olive Garden 16x, Cheesecake 7.3x, Five Guys 5.9x; Boss '$5 Pizza Chains' 48x, 'Diners' 3.6x. 'Own the land' comment 48 likes on Boss $5 pizza (landlord theme = our hit's twist). Needs: a McDonald's/value-meal outlier on a 2nd channel and a check that a $5 meal deal is on the menu in Dec 2026.; Dec 3: landlord/'not the burger' angle saturated — 10 videos since Oct, 3-749 views. Only a decline angle got views (Cost & Consequence 'Priced Out Its Own Customers' 12.2K on a 3-video channel). Keep research.",
    "origin": "research-2026-12-02",
    "video_id": null,
-   "rank": 17
+   "rank": 19
   },
   {
    "slate_no": "07",
@@ -185,7 +206,7 @@
    "origin": "playbook",
    "status": "research",
    "video_id": null,
-   "rank": 18,
+   "rank": 20,
    "evidence": "Dec 3 DEMOTED: 13 laundromat/vending owner-keeps videos 1-330 views (Logic Explained 'A Laundromat Makes $300K a Year. How Much Does the Owner Keep?' 330); Money IQ 6.9K looks paid (17 likes, 0 comments)."
   },
   {
