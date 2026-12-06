@@ -27,3 +27,11 @@
 - Presidents' Day sale only exists at mattress stores
 - I still don't know which mattress to buy
 - Car dealers, mattress stores, furniture stores = shopping hell
+
+## Thumbnail study 2 (16 thumbnails, stats pulled 2026-12-06) — see mattress_thumbs_sheet.jpg
+Saturation: 9 faceless channels posted this exact topic Aug-Dec 2026 with AI-illustrated storefront + big question text
+("NO CUSTOMERS?", "EMPTY BUT MAKING MONEY?", "WHO'S BUYING?", "STILL OPEN?", "2,100+ STORES", "SAME MATTRESS 6X PRICE?") -> 1 to 398 views each.
+Winners: real human face + real store photo (Smigel 2.7M, Fat Files 2.0M, Bartolozzi 4.1M, Morning Brew 302K); named brand + "conspiracy" (Company Man 996K);
+documentary photo with tiny text (Danocracy 333K). Only illustrated winner: Business Decoded 108K.
+Lesson: our "STILL OPEN?" storefront concept = the flop cluster (Economic Effect used "STILL OPEN?" -> 220 views). Avoid AI-illustration look and
+generic question-over-storefront; use the suspicion itself (MONEY LAUNDERING?) and a real-photo look; top comment joke "hiding money under the mattresses" (2,116 likes).
