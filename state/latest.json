@@ -1,14 +1,16 @@
 {
- "date": "2026-12-06",
- "video_id": "VoDzD15zFuQ",
- "title": "Nobody Buys Mattresses. So Why Are These Stores Still Open?",
- "topic": "mattress stores",
- "category": "retail",
- "origin": "outlier",
- "title_format": "curiosity",
- "payment": "$1,500 mattress",
+ "date": "2026-12-07",
+ "video_id": "myVqUxBkpHQ",
+ "title": "Storage Units Want You to Forget You Rented One",
+ "topic": "self storage: follow one $150 payment (78c PSA NOI margin, $250M tenant insurance, ECRIs +15%, 19-month stays)",
+ "category": "everyday services",
+ "origin": "research 2026-12-07 (Wendover/Modern MBA winners)",
+ "title_format": "they-want-you-to (car wash hit format)",
+ "payment": "$150 monthly unit",
  "voice": "ElevenLabs eleven_v4, owner clone Rounit English QXCZLRDl8T2sx2yRuVt2",
- "publish_at": "2026-12-06T19:00:00Z",
+ "style": "documentary: real Commons photos, Mixkit footage, public-domain films, Remotion money animations, Mixkit SFX on visual events",
+ "publish_at": "2026-12-08T19:00:00Z",
  "status": "scheduled",
- "thumbnail": "fallback drawn; ChatGPT version pending"
+ "duration": "5:27",
+ "thumbnail": "in-house: white bg, '$3,600 for this?' + real empty unit photo"
 }

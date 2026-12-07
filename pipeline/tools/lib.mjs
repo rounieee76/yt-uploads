@@ -189,7 +189,7 @@ ${o.mark === false ? '' : `<div class="mark"><i>${dollar}</i><span>MONEY ENCODE<
 const ease=x=>1-Math.pow(1-x,3);
 function fmt(v,c){let s=v.toFixed(c.dec);if(c.comma){const p=s.split('.');p[0]=p[0].replace(/\\B(?=(\\d{3})+(?!\\d))/g,',');s=p.join('.')}return c.pre+s+c.suf}
 window.__seek=(t)=>{document.getAnimations().forEach(a=>{a.currentTime=t*1000});
-const ps=[];document.querySelectorAll('img[data-fr]').forEach(e=>{const c=JSON.parse(e.dataset.fr);const i=Math.min(c.n,Math.max(1,1+Math.floor((t-c.t)*c.fps)));const u=c.dir+'/'+String(i).padStart(5,'0')+'.jpg';if(e.getAttribute('src')!==u){e.setAttribute('src',u);ps.push(e.decode().catch(()=>{}))}});
+const ps=[];document.querySelectorAll('img[data-fr]').forEach(e=>{const c=JSON.parse(e.dataset.fr);const i=Math.min(c.n,Math.max(1,1+Math.floor((t-c.t)*c.fps)));const u=c.dir+'/'+String(i).padStart(5,'0')+'.jpg';if(e.getAttribute('src')!==u){ps.push(new Promise(r=>{e.onload=()=>r();e.onerror=()=>r();e.setAttribute('src',u)}).then(()=>e.decode().catch(()=>{})))}});
 document.querySelectorAll('[data-count]').forEach(e=>{const c=JSON.parse(e.dataset.count);const p=Math.min(1,Math.max(0,(t-c.t)/c.dur));e.textContent=fmt(c.from+(c.to-c.from)*ease(p),c)});return Promise.all(ps)};
 </script></body></html>`;
 }

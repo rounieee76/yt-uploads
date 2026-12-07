@@ -40,7 +40,7 @@ export function card(o) {
 export function footage(o) {
   const { clip, from = 0, t, dur, fps = 30, s0 = 1.0, s1 = 1.06, shade = 0 } = o;
   const dir = frames(clip, from, dur + 0.5, fps);
-  const spec = JSON.stringify({ dir: `file://${dir}`, t, fps, n: Math.round((dur + 0.5) * fps) });
+  const spec = JSON.stringify({ dir: `file://${dir}`, t: at(t), fps, n: Math.round((dur + 0.5) * fps) });
   const vignette = o.tv ? `<div style="position:absolute;inset:0;box-shadow:inset 0 0 220px 90px rgba(0,0,0,.85);border-radius:40px"></div>` : '';
   return `<div class="a" style="left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#000">
     <img data-fr='${spec}' style="position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;${o.tv ? 'filter:sepia(.25) contrast(1.05) saturate(.9);' : ''}animation:kb ${dur}s linear ${at(t)}s both;--s0:${s0};--s1:${s1}">
