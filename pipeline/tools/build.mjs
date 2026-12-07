@@ -2,9 +2,10 @@
 import fs from 'fs';
 import crypto from 'crypto';
 import { page } from './lib.mjs';
-import scenes from './scenes.mjs';
+const scenes = (await import(process.env.SCENES || './scenes.mjs')).default;
 const ROOT = '/home/claude/ce', FPS = 30;
 const TL = JSON.parse(fs.readFileSync(`${ROOT}/work/timeline.json`));
+if (process.env.END) TL.duration = +process.env.END;
 const SEN = TL.sentences;
 const missing = [];
 const norm = (s) => s.replace(/[’']/g, "'");

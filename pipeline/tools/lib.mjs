@@ -43,6 +43,8 @@ html,body{width:1920px;height:1080px;overflow:hidden;font-family:M,sans-serif;-w
 @keyframes drip{0%{transform:translateY(-40px);opacity:0}20%{opacity:1}100%{transform:translateY(260px);opacity:0}}
 `;
 
+let EXTRA = '';
+export const setExtraCss = (c) => { EXTRA = c; };
 let D = 0; // scene start (absolute seconds), set by page()
 export const at = (abs) => Math.max(0, +(abs - D).toFixed(3));
 // anim(name, absTime, dur, ease) -> CSS animation string
@@ -180,14 +182,15 @@ export function page(o) {
   const camAnim = o.cam === false ? '' : `animation:${o.camName || 'drift'} ${Math.max(o.dur, 1).toFixed(2)}s linear 0s both`;
   const camKF = `@keyframes drift{from{transform:scale(1)}to{transform:scale(${o.zoom || 1.035})}}@keyframes push{from{transform:scale(1)}to{transform:scale(${o.zoom || 1.12}) translate(${o.tx || 0}px,${o.ty || 0}px)}}`;
   const body = typeof o.body === 'function' ? o.body() : o.body;
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${camKF}</style></head>
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${EXTRA}${camKF}</style></head>
 <body style="background:${o.bg || C.ink}"><div class="stage"><div class="cam" style="${camAnim}">${body}</div>
 ${o.mark === false ? '' : `<div class="mark"><i>${dollar}</i><span>MONEY ENCODE</span></div>`}${o.src ? src(o.src) : ''}</div>
 <script>
 const ease=x=>1-Math.pow(1-x,3);
 function fmt(v,c){let s=v.toFixed(c.dec);if(c.comma){const p=s.split('.');p[0]=p[0].replace(/\\B(?=(\\d{3})+(?!\\d))/g,',');s=p.join('.')}return c.pre+s+c.suf}
 window.__seek=(t)=>{document.getAnimations().forEach(a=>{a.currentTime=t*1000});
-document.querySelectorAll('[data-count]').forEach(e=>{const c=JSON.parse(e.dataset.count);const p=Math.min(1,Math.max(0,(t-c.t)/c.dur));e.textContent=fmt(c.from+(c.to-c.from)*ease(p),c)})};
+const ps=[];document.querySelectorAll('img[data-fr]').forEach(e=>{const c=JSON.parse(e.dataset.fr);const i=Math.min(c.n,Math.max(1,1+Math.floor((t-c.t)*c.fps)));const u=c.dir+'/'+String(i).padStart(5,'0')+'.jpg';if(e.getAttribute('src')!==u){e.setAttribute('src',u);ps.push(e.decode().catch(()=>{}))}});
+document.querySelectorAll('[data-count]').forEach(e=>{const c=JSON.parse(e.dataset.count);const p=Math.min(1,Math.max(0,(t-c.t)/c.dur));e.textContent=fmt(c.from+(c.to-c.from)*ease(p),c)});return Promise.all(ps)};
 </script></body></html>`;
 }
 // 3x5 pixel dollar mark
