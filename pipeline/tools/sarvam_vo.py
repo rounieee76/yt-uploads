@@ -40,7 +40,7 @@ def say_one(text, key, pace=None):
 
 
 def main():
-    from direct import parse, assemble, MOODS, STRESS
+    from direct import parse, assemble, MOODS, STRESS, clean
     root = os.path.abspath(sys.argv[1])
     key = os.environ.get("SARVAM_API_KEY")
     if not key:
@@ -52,7 +52,7 @@ def main():
     for sec in script["sections"]:
         for para in sec["paras"]:
             for text in para:
-                say = normalize(text)
+                say = normalize(clean(text))  # same hash key as voice.py
                 h = hashlib.md5(f"{VOICE}{speed}{say}".encode()).hexdigest()[:10]
                 fn = f"{root}/work/vo/s{i:04d}_{h}.wav"
                 if not os.path.exists(fn):

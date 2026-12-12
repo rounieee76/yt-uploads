@@ -1,0 +1,211 @@
+{
+ "title": "Movie Theaters Want Your $8 Popcorn, Not Your $10 Ticket",
+ "voice": "sarvam svc-f196aeee-d970-4c31-9628-ff0c2fe591f2 via GitHub Action; [slow]/[calm]/[fast]/[soft]/[punch] moods, | beat, || long pause, *stress*",
+ "sections": [
+  {
+   "id": "open",
+   "chapter": "Your $10.52 ticket",
+   "paras": [
+    [
+     "[slow] The average movie ticket at Cinemark in America costs $10.52, | and the theater hands about || *$6.10* of it to Hollywood.",
+     "[calm] Then you walk to the counter and spend $8.30 on popcorn, a drink and candy.",
+     "[punch] That's the money the theater actually *wants*."
+    ],
+    [
+     "[calm] Picture it. | It's Friday night, at a big multiplex off the highway.",
+     "The lobby smells like butter, | and the line for snacks is longer than the line for tickets.",
+     "You pay for a large popcorn and a soda, | and you barely look at the price.",
+     "[soft] It feels like the theater is ripping you off at the counter."
+    ],
+    [
+     "[slow] It's the other way around. || The movie is the bait, | and the counter is the business.",
+     "[calm] Today we're following one night at the movies through Cinemark, one of the biggest theater chains in the country, dollar by dollar.",
+     "We'll see how much Hollywood takes, | what that popcorn really costs, | and who pays for the building.",
+     "[punch] And at the end, | how much of your whole night the company actually keeps."
+    ]
+   ]
+  },
+  {
+   "id": "history",
+   "chapter": "Theaters used to ban popcorn",
+   "paras": [
+    [
+     "[calm] Here's the strange part. | Movie theaters didn't want popcorn at all.",
+     "In the silent era, theaters want a classy crowd, | and many have beautiful carpets.",
+     "Food historians say owners didn't want popcorn crushed into those rugs.",
+     "[fast] Some theaters even asked people to check their popcorn at the coat room, like a hat."
+    ],
+    [
+     "[calm] Then two things change the math.",
+     "In 1927, films start to talk, | so you no longer have to read the title cards, | and the crowds get much bigger.",
+     "[slow] Then comes the Great Depression."
+    ],
+    [
+     "[calm] People are broke, | but a movie is still cheap, | and a bag of popcorn costs five to ten cents.",
+     "Street vendors push steam popcorn carts right up to the theater doors.",
+     "At first, the owners charge the vendors a daily fee to sell in the lobby.",
+     "[punch] Then they realize they can cut out the vendor and sell it *themselves*."
+    ],
+    [
+     "[calm] One Dallas theater chain reportedly tries an experiment.",
+     "It puts popcorn machines into about 80 of its theaters, | but keeps them out of its five fanciest ones.",
+     "[slow] Two years later, | the 80 theaters with popcorn are making more money. || The five fancy ones are in the *red*.",
+     "[calm] By 1945, more than half of all the popcorn eaten in America is eaten at the movies."
+    ],
+    [
+     "[calm] Theaters even start advertising the snacks on screen.",
+     "In 1957, a cartoon ad called Let's All Go to the Lobby starts playing before the feature, | with dancing snacks marching to the counter.",
+     "[fast] It's now in the National Film Registry, | right next to the classics.",
+     "[punch] The snack bar had become part of the *show*."
+    ],
+    [
+     "[calm] Cinemark comes much later. | It opens its first U.S. theater in 1984, out of Texas.",
+     "Today it runs 303 theaters in the U.S., | with 4,241 screens, | and it's still based in Plano.",
+     "[fast] In 2025, its U.S. theaters sold 120.3 million visits.",
+     "[punch] And it runs on the same deal those Depression owners found."
+    ]
+   ]
+  },
+  {
+   "id": "paradox",
+   "chapter": "Who owns your ticket",
+   "paras": [
+    [
+     "[calm] When you buy a ticket, | it feels like you're paying the theater.",
+     "[soft] Mostly, | you're not.",
+     "Theaters rent each movie from the studio, | and the rent is a cut of every ticket sold."
+    ],
+    [
+     "[calm] Cinemark says most of its film deals use a sliding scale, | a percentage of the box office set in advance.",
+     "A 2017 Dow Jones report put the typical split at about 55% to the studio, | and around 60% on big hits.",
+     "[slow] And for one movie, the studio asked for even more."
+    ],
+    [
+     "[calm] In late 2017, Disney's terms for Star Wars, The Last Jedi, | were reported at about *65%* of ticket sales.",
+     "Theaters also had to keep it in their biggest room for at least four weeks.",
+     "[fast] Break the rules, | and Disney could take another five percent.",
+     "[soft] Small theaters called the terms a heavy burden."
+    ],
+    [
+     "[calm] So the thing you think you're buying, | the movie, | is the one thing the theater barely profits from.",
+     "[slow] What it really needs from you || is a reason to walk past the counter."
+    ]
+   ]
+  },
+  {
+   "id": "follow",
+   "chapter": "Follow one night out",
+   "paras": [
+    [
+     "[calm] So let's follow the money.",
+     "We used Cinemark's own full-year results for 2025, for its U.S. theaters only.",
+     "We took every big cost line and divided it by the 120.3 million visits.",
+     "[soft] This is a rough model, | so treat every slice as an estimate."
+    ],
+    [
+     "[calm] One honest catch first.",
+     "Cinemark doesn't split popcorn from soda or candy, | and its film rent line also includes its own advertising.",
+     "[fast] We tried to find the cost of one bucket of popcorn, and no filing gives it."
+    ],
+    [
+     "[slow] Start with the ticket. | $10.52.",
+     "[calm] Film rent and advertising come to about $6.10 per visit.",
+     "That's 58% of the ticket, gone before anyone turns on the lights.",
+     "[punch] The theater is left with about || *$4.42*."
+    ],
+    [
+     "[slow] Now the counter. | $8.30.",
+     "[calm] The popcorn, the cups, the syrup and the candy cost Cinemark about $1.57 per visit.",
+     "That's under 19% of what you paid.",
+     "[punch] So the counter leaves about || *$6.73*. | Remember that number."
+    ],
+    [
+     "[calm] That's not a secret inside the industry.",
+     "Back in 2012, Time put the profit on theater concessions at about 85%.",
+     "[soft] Cinemark's own cost line says roughly the same thing, | thirteen years later."
+    ],
+    [
+     "[calm] Look at those two side by side.",
+     "You paid more for the ticket than for the snacks, | but the snacks leave the theater *more* money.",
+     "[fast] And there's a third stream: | ads before the movie, game rooms and online fees.",
+     "That adds about $1.98 per visit."
+    ],
+    [
+     "[calm] So the theater has about $13.13 to run the building.",
+     "Staff wages take about $2.85.",
+     "Rent to the landlord takes about $2.03.",
+     "Power, repairs, cleaning and everything else take about $3.14.",
+     "[fast] Head office and other costs take roughly another $1.27, | our estimate from the gap."
+    ],
+    [
+     "[slow] That leaves about $3.84 per visit, | before the building wears out, | before interest, | before taxes.",
+     "[calm] Then the screens, seats and projectors wear down, | about $1.05 a visit across the whole company.",
+     "Interest on its debt takes about 74 cents.",
+     "[slow] And at the end of the year, | Cinemark's whole company kept $138.2 million on 193 million visits.",
+     "[punch] That's about || *72 cents* a visit."
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "chapter": "Why they want you in the seat",
+   "paras": [
+    [
+     "[calm] So if the ticket barely pays, | why does Cinemark keep selling cheap ways in?",
+     "[soft] Because a seat is a customer at the counter."
+    ],
+    [
+     "[calm] And the counter keeps growing.",
+     "In one year, Cinemark's average U.S. ticket rose 49 cents, to $10.52.",
+     "Spending at the counter rose 41 cents, to $8.30, | a record for the company.",
+     "[fast] Cinemark credits price increases, | more people buying, | and more merchandise."
+    ],
+    [
+     "[calm] Cinemark sells a subscription called Movie Club.",
+     "In Texas it's $10.99 a month, | up to $12.99 in a few pricier places.",
+     "You get one two-D ticket a month, | no online fees, | and 20% off concessions.",
+     "[slow] Nearly 1.5 million people pay for it, | and they bring in about || *30%* of Cinemark's U.S. box office."
+    ],
+    [
+     "[calm] Read that deal again from the theater's side.",
+     "The ticket was always going mostly to the studio.",
+     "[punch] The discount is on the popcorn, | because the popcorn still makes money even at 20% off."
+    ],
+    [
+     "[calm] And the ads before the trailers are their own business too.",
+     "Cinemark sells that screen time through a deal with National CineMedia that runs until 2041.",
+     "[fast] So the ads before the movie are not an accident."
+    ],
+    [
+     "[slow] Here's who really wins your night out.",
+     "[calm] Hollywood takes the biggest single slice, | about $6.10, | for a movie it already made.",
+     "The landlord and the staff take about $4.88.",
+     "[punch] The theater lives on the counter, | and keeps about *72 cents*."
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "chapter": "Is the popcorn worth it?",
+   "paras": [
+    [
+     "[calm] So let's put your night back together.",
+     "$10.52 for the ticket, | $8.30 at the counter.",
+     "About $6.10 goes to Hollywood, | $1.57 to the food, | $2.85 to the staff, | $2.03 to the landlord, | and the rest to power, repairs, head office, interest and wear.",
+     "[slow] The company keeps about || *72 cents*."
+    ],
+    [
+     "[calm] So is the popcorn a rip-off?",
+     "On markup, | yes. | The food costs the theater under a fifth of what you pay.",
+     "[soft] But without that markup, | your $10.52 ticket doesn't keep the lights on.",
+     "[calm] If you go once a month, a club plan can cost about the same as one ticket, | and it cuts the counter by a fifth.",
+     "[punch] If you skip the counter, | by our rough model your visit doesn't even cover its share of the building, | and Hollywood still gets paid."
+    ],
+    [
+     "[calm] Next time on Money Encode, | the auto parts store that reads your check engine light for free, | and the $200 part it hopes you'll buy.",
+     "[slow] This is Money Encode. || Follow the money."
+    ]
+   ]
+  }
+ ]
+}

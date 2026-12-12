@@ -1,0 +1,28 @@
+The average movie ticket at Cinemark in the U.S. cost $10.52 in 2025, and about $6.10 of it goes to film rent and advertising, mostly the studio's cut. The average visitor also spends $8.30 at the counter, and that food costs Cinemark about $1.57. So the ticket you think you're paying for barely pays the theater. The popcorn does.
+
+So where does every dollar of a night at the movies really go? We follow one visit through Cinemark's own 2025 numbers, dollar by dollar: Hollywood's cut, the real cost of the popcorn, staff, rent, power, interest, and what the company keeps (about 72 cents a visit).
+
+Chapters
+0:00 Your $10.52 ticket
+1:05 Theaters used to ban popcorn
+3:01 Who owns your ticket
+4:07 Follow one night out
+6:35 Why they want you in the seat
+8:07 Is the popcorn worth it?
+
+Sources
+Cinemark Holdings Q4 and full-year 2025 results (8-K Exhibit 99.1, Feb 2026): https://ir.cinemark.com/sec-filings/all-sec-filings/content/0001193125-26-056010/cnk-ex99_1.htm
+Cinemark Holdings 2025 Form 10-K: https://ir.cinemark.com/sec-filings/annual-reports/content/0001193125-26-056015/0001193125-26-056015.pdf
+Cinemark Movie Club terms and prices (checked Dec 2026): https://www.cinemark.com/movie-club and https://www.cinemark.com/movie-club-faq/movie-club-general-faq
+Dow Jones Newswires via Fox Business, "Disney Lays Down the Law for Theaters on Star Wars: The Last Jedi" (Nov 1, 2017): https://foxbusiness.com/features/disney-lays-down-the-law-for-theaters-on-star-wars-the-last-jedi-update
+Marketplace, Disney's Star Wars terms and small theaters (Nov 7, 2017): https://www.marketplace.org/2017/11/07/world/disney-s-star-wars-terms-financial-burden-small-theaters
+Smithsonian Magazine, "Why Do We Eat Popcorn at the Movies?" (Oct 3, 2013), citing food historian Andrew F. Smith: https://www.smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/
+
+How we did the math: we divided Cinemark's 2025 U.S. segment revenue and cost lines by its 120.3 million U.S. visits. The per-visit slices, the head-office figure, the 20%-off example and the "skip the counter" result are our estimates (a rough model), not company figures. The 72 cents uses the whole company's 2025 net income ($138.2 million) and attendance (193.0 million), including Latin America. Studio-split figures are as reported in 2017. Not financial advice.
+
+Music: "Surreptitious" and "Syntheticity" by Tanner Helland, licensed under CC BY 4.0 - https://github.com/tannerhelland/free-music
+Sound effects: SFX Kit by Wyzowl (CC0) - https://github.com/wyzowl/sfx-kit
+
+Do you buy popcorn every time, or skip the counter? Tell us in the comments.
+
+#movietheater #popcorn #moneyencode
