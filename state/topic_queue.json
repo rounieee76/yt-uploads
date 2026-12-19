@@ -2,6 +2,17 @@
  "note": "Re-ranked Dec 6 2026 (daily review). Format = follow one payment dollar by dollar (like DjbxaXK8hcw) + paradox/scandal title with the price on the viewer's money + dark price thumbnail. Prefer payments people CHOOSE over bills. Car rule: <= 2 car topics in any 7 consecutive ranks (car: dealers #4, AutoZone #6, Ford #14, Jeep #18). 'research' items need a 2nd outlier before production may take them. Dec 4-5: no production commits (no new uploads). Storage (rank 2) is NEXT and ready; mattress PROMOTED to queue #3 (3 outliers + 3-channel comment demand). Costco hot dog and latte DEMOTED (saturated copies). New research: rotisserie chicken, card swipe fee.",
  "queue": [
   {
+   "rank": 0.5,
+   "working_title": "Cruise Lines Want You on a Cheap Cruise (follow one Carnival fare)",
+   "payment": "one Carnival cruise fare (per passenger, 7 nights)",
+   "status": "in_progress",
+   "origin": "outlier",
+   "started": "2026-12-19",
+   "evidence": "Dec 19 outlier hunt: cruise-economics cluster on 5 channels in 60 days, copies NOT flopping: Professor Barlow 'Why Cruises Don't Care How Much You Eat.' 1.62M (3-video channel, 967 comments); Cruise Ship Uncovered 'Why Cruise Ships Let You Eat as Much as You Want' 160K; The Hull Story 'Why Disney Cruises Cost TWICE as Much' 118K (3-video channel); Economics Decoded 'Cruise Lines Lose Money on the Fare and Win It Back on Board' 29.6K = ~30x its ~1K median (same channel: all-inclusive resorts 1.89M, luxury hotels 485K); Sold Below Cost 'Why Cruise Lines Don't Care How Cheap Your Ticket Was' 22K (60-sub channel). Comment demand on 2+ channels: 'they don't make money off me, I don't drink/gamble' (Barlow 196/47/37; Cruise Ship Uncovered 'family of 4 spent $39.95 for 7 days'), casino + drinks package (989; Hull Story 24), tax/offshore (29), 'loss leader' (40).",
+   "note_2026_12_19": "Picked over queue: rank 4 dealers inside 30-day no-repeat window (syucMyOk2dE Nov 25); rank 6 AutoZone = auto-parts subject repeat of Advance Auto Parts (U0zRiFwix_8, public Nov 28) inside 30 days; rank 7 vending has weak evidence (flop cluster). Cruise meets the runbook outlier rule (fits format, >=3x on several channels, comment demand on 2+ channels). Splurge, not a bill (title_patterns Dec 3).",
+   "video_id": null
+  },
+  {
    "rank": 0,
    "working_title": "Gas Stations Barely Make Money on Gas. So What Are They Selling?",
    "payment": "$3.50 gallon",
