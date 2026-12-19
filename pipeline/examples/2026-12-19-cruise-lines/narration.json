@@ -1,0 +1,188 @@
+{
+ "title": "Your $1,199 Cruise Ticket Doesn't Pay for the Cruise",
+ "voice": "sarvam svc-f196aeee-d970-4c31-9628-ff0c2fe591f2 via GitHub Action; [slow]/[calm]/[fast]/[soft]/[punch] moods, | beat, || long pause, *stress*",
+ "sections": [
+  {
+   "id": "open",
+   "chapter": "Your $1,199 ticket",
+   "paras": [
+    [
+     "[slow] A week on a Carnival cruise costs the average passenger $1,199 in ticket money, | and that ticket doesn't even pay for the cruise.",
+     "[calm] By our math, | the ship spends about || *$1,447* on you that week.",
+     "[punch] So why does the biggest cruise company in the world keep selling them?"
+    ],
+    [
+     "[calm] Picture it. | It's Sunday afternoon in Miami, | and you're walking up the gangway with a plastic card on a lanyard.",
+     "That card opens your cabin door, | and it pays for everything on board.",
+     "[fast] The buffet is included. | The shows are included. | The pool and the ice cream machine are included.",
+     "[soft] It feels like you found the cheapest vacation in America."
+    ],
+    [
+     "[slow] You did. || And that's exactly the plan.",
+     "[calm] Today we're following one Carnival ticket through the company's 2025 annual report, dollar by dollar.",
+     "We'll see who gets paid before you even board, | what your food really costs, | and where the missing money comes from.",
+     "[punch] And at the end, | how much income tax the company pays on your whole week at sea. || It's less than a *dollar*."
+    ]
+   ]
+  },
+  {
+   "id": "history",
+   "chapter": "The Fun Ship on a sandbar",
+   "paras": [
+    [
+     "[calm] The story starts in 1972, | with a businessman named Ted Arison and a used ocean liner.",
+     "The ship had sailed for Canadian Pacific as the Empress of Canada. | Arison renames it Mardi Gras.",
+     "[fast] On its very first cruise, with about 530 passengers on board, | it runs aground on a sandbar just outside the Port of Miami.",
+     "[calm] Rivals start calling it Mardi Gras on the Rocks."
+    ],
+    [
+     "[calm] Arison doesn't have the cash for a proper makeover, | so the work gets done while the ship is sailing.",
+     "Old wooden furniture is covered in tin foil.",
+     "[soft] So he sells something the ship can't run out of. || *Fun*.",
+     "[calm] The crew keeps the drinks pouring, | the band keeps playing, | and the old liner becomes the first of Carnival's Fun Ships.",
+     "[fast] Then the 1973 oil crisis sends fuel costs through the roof, | and the Mardi Gras still sails full most of the time.",
+     "[calm] People will pay for a party, | even when the ship is old."
+    ],
+    [
+     "[calm] That idea changes the math of cruising.",
+     "The old ocean liners sold a way to cross the sea. | Carnival sells a floating party, | and a party has a bar.",
+     "[calm] Arison's son Micky takes over as chief executive in 1979.",
+     "[slow] Today the company runs 94 ships under eight brands, | from Carnival Cruise Line to Princess, Holland America and Cunard.",
+     "In 2025 it carried 13.6 million passengers, | and it calls itself the largest cruise company in the world.",
+     "[calm] And Americans keep coming back. | AAA expected a record 21.7 million Americans to take an ocean cruise in 2026."
+    ]
+   ]
+  },
+  {
+   "id": "paradox",
+   "chapter": "More than 100% full",
+   "paras": [
+    [
+     "[calm] Here's the number a cruise company watches most. | It isn't the ticket price. | It's how full the ship is.",
+     "[slow] In 2025, Carnival's ships sailed || *105%* full.",
+     "[fast] That's not a typo. | The count assumes two people per cabin, | so every kid on a bunk bed pushes it past 100."
+    ],
+    [
+     "[calm] Why does that matter so much?",
+     "Because a ship costs almost the same to sail whether it's full or half empty.",
+     "[fast] The fuel still burns. | The crew still gets paid. | The loan payment is still due.",
+     "[punch] So the cruise line will cut the fare until every bed is taken."
+    ],
+    [
+     "[calm] We tried to find what one passenger really costs Carnival, | and the company doesn't publish that number.",
+     "So we built a rough model from its annual report, | dividing each cost by the days passengers spent on board.",
+     "[soft] Treat every slice as an estimate."
+    ]
+   ]
+  },
+  {
+   "id": "follow",
+   "chapter": "Follow one $1,199 ticket",
+   "paras": [
+    [
+     "[calm] In 2025, Carnival's passengers spent 101.7 million days at sea, | and they paid $17.4 billion for their tickets.",
+     "That works out to about $171 a day, | or $1,199 for a seven-night cruise.",
+     "[fast] That's an average across eight cruise lines, | from cheap Bahamas weekends to luxury Seabourn, | so your fare may be much lower.",
+     "[calm] Now let's spend it."
+    ],
+    [
+     "[calm] The first slice leaves before you even board. || *$229*.",
+     "That's the travel agent's commission, | flights the cruise line books for guests, | port fees, | and card fees."
+    ],
+    [
+     "[calm] The second slice is you, | and the people who serve you.",
+     "Your food costs Carnival about $103 for the whole week. | That's under $15 a day.",
+     "The crew's pay adds about $178 more.",
+     "[soft] So the endless buffet, | the thing that feels like a steal, || is one of the *smallest* costs on the ship."
+    ],
+    [
+     "[calm] Third, the ship has to move.",
+     "Fuel takes about $124 of your ticket. | Carnival's fleet burned 2.8 million metric tons of it in 2025.",
+     "Then about $269 more keeps the ship running: | repairs, | port services, | insurance | and everything else on board."
+    ],
+    [
+     "[calm] Fourth, about $234 pays for advertising and the head office in Miami."
+    ],
+    [
+     "[calm] And fifth, | the ship and the bank.",
+     "A cruise ship slowly wears out, | and that wear costs about $192 of your week.",
+     "[slow] Then there's the debt. | Carnival owed $27.4 billion at the end of 2025.",
+     "[calm] Interest and refinancing took about || *$118* of your ticket."
+    ],
+    [
+     "[slow] Add it up, || and your week costs about *$1,447*.",
+     "[calm] Your ticket brought in $1,199.",
+     "[calm] Per day, | that's $171 coming in | and about $207 going out.",
+     "[punch] By our math, | the ticket comes up about $250 *short*.",
+     "[soft] Remember that number."
+    ]
+   ]
+  },
+  {
+   "id": "twist",
+   "chapter": "The card on your lanyard",
+   "paras": [
+    [
+     "[calm] So where does the missing money come from?",
+     "[slow] From the card on your lanyard.",
+     "[calm] In 2025, Carnival earned $9.2 billion from what it calls onboard and other revenue.",
+     "[fast] The annual report lists what that means: | drinks, | the casino, | shore excursions, | internet, | the spa, | specialty restaurants, | shops | and photos."
+    ],
+    [
+     "[slow] Spread across every passenger, | that's about || *$633* a week.",
+     "[calm] Selling it costs Carnival about $194, | because drinks, tours and casino dealers aren't free either.",
+     "[punch] That leaves about $440 of profit, | enough to fill the $250 hole, | and then some.",
+     "[calm] Some passengers spend almost nothing on board. | Others buy a drinks package, a few excursions and a night at the casino.",
+     "[punch] The big spenders quietly cover the gap for the careful ones.",
+     "[calm] Onboard sales were 34% of Carnival's cruise revenue in 2025.",
+     "[soft] The cheap fare isn't a mistake. || It's the *door*."
+    ],
+    [
+     "[calm] Carnival even built its own stop.",
+     "Celebration Key, on Grand Bahama Island, opened in July 2025, | a port destination the company runs itself.",
+     "[fast] So even a day at the beach can ring up on the same card."
+    ],
+    [
+     "[calm] Now take what's left. | The ticket, | minus the costs, | plus the onboard profit.",
+     "[slow] Carnival keeps about || *$190* from your week.",
+     "[calm] And here's the part most passengers never hear.",
+     "Carnival made $2.77 billion before tax in 2025.",
+     "[slow] Its income tax bill was || *$12 million*.",
+     "[fast] That's under half of one percent, | or about 83 cents per passenger week."
+    ],
+    [
+     "[calm] How? | Carnival Corporation is incorporated in Panama, | even though its headquarters is in Miami.",
+     "Its ships are registered in places like the Bahamas, Bermuda, Panama, Italy, the Netherlands and the UK.",
+     "[calm] Under a part of the U.S. tax code called Section 883, | foreign shipping companies from countries that return the favor can skip U.S. income tax on that business.",
+     "The company's own filing says substantially all of Carnival Corporation's income is exempt from U.S. federal income tax.",
+     "[calm] Its British brands, like Cunard and P&O Cruises, | use the UK's tonnage tax, | which taxes the size of the ships instead of the profit.",
+     "[punch] It's all legal. | And it's written right into the annual report."
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "chapter": "Is a cruise worth it?",
+   "paras": [
+    [
+     "[calm] So let's put your $1,199 back together.",
+     "[fast] $229 to agents, flights and ports. | $281 for your food and the crew. | $393 to run the ship. | $234 for ads and the head office. | $310 for wear and the bank.",
+     "[slow] That's $1,447, | about $250 more than your ticket.",
+     "[calm] Then the card on your lanyard spends $633, | and Carnival keeps about $440 of it.",
+     "[slow] It walks away with about || *$190*.",
+     "[soft] And the income tax on all of that? || About 83 *cents*."
+    ],
+    [
+     "[calm] So, | is a cruise worth it for you?",
+     "If you skip the drinks, the casino and the internet, | you're the passenger this whole model loses money on.",
+     "[calm] But Carnival still wants you on board.",
+     "The ship sails anyway, | and in our model the extra cost of one more guest is mostly food and the agent's cut, | about $330 for the week.",
+     "[punch] Your cheap ticket really is a good deal. || The *bar tab* is where it stops being one."
+    ],
+    [
+     "[calm] Next time on Money Encode, | we follow a $4.99 rotisserie chicken, | and find out who really makes money on it."
+    ]
+   ]
+  }
+ ]
+}

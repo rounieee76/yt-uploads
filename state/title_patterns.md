@@ -55,3 +55,8 @@ Winners frame a mystery the viewer has personally noticed (empty store that neve
 ## Movie theaters (checked 2026-12-12, our production run)
 - SATURATED: search "movie theater popcorn money" (last 60 days) → 11 faceless English explainers, 129–10,942 views ("Movie Theater Popcorn Is the Real Business. The Movie Is the Bait." 129; "Why Movie Theater Popcorn Costs More Than the Movie" 262; "How Do Movie Theaters Make Money? The Truth About Popcorn & Ticket Sales" 10.9K; "Movie Theaters Are at War Over Popcorn Buckets" 4.7K in 5 days). No outlier.
 - Ours (Dec 12): "Your $10.52 Movie Ticket Doesn't Pay for the Theater" — leads with the less-known fact (studio takes 58%), not the popcorn margin; thumbnail "HOLLYWOOD TAKES 58%". Judge vs this cluster after 7 days.
+
+## Cruise / travel "all included" paradox (Dec 19 2026, our production run)
+- **RISING:** "Why Cruises Don't Care How Much You Eat." 1.62M (Professor Barlow, 3-video channel, Nov 9); copy "Why Cruise Ships Let You Eat as Much as You Want" 160K (Cruise Ship Uncovered) — copies still WORK here, unlike buffets/hot dogs; "Why Disney Cruises Cost TWICE as Much (And It's Not Why You Think)" 118K (119-sub channel); Economics Decoded "How All Inclusive Resorts Make Money When It's All Free" 1.89M + "How Luxury Hotels Make Money When the Rooms Are Empty" 485K + cruise fare 29.6K (~1K median). → travel splurges with a "free/included" paradox = hottest cluster.
+- Ours (Dec 19): "Your $1,199 Cruise Ticket Doesn't Pay for the Cruise" + thumbnail "THE BAR PAYS" + $1,199 boarding pass. Judge after 1,000+ impressions.
+- Card "even if you pay in full": Mogulnomics 447K + Pocket Change 166K, then 6 copies 310–10.8K in 3 weeks → saturating.

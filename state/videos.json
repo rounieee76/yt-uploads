@@ -120,7 +120,8 @@
    "Dollar General Keeps 18¢ of Your $5. Why Is the FTC Suing? (Dec 3 upload)",
    "Dollar General is Scamming You Secretly (owner change, seen Dec 6; custom thumbnail no longer set)"
   ],
-  "views_2026_12_06": 17
+  "views_2026_12_06": 17,
+  "status_2026_12_19": "private (owner action)"
  },
  {
   "date": "2026-12-06",
@@ -150,7 +151,8 @@
   "publish_at": "2026-12-08T19:00:00Z",
   "status": "scheduled",
   "duration": "5:27",
-  "thumbnail": "in-house: white bg, '$3,600 for this?' + real empty unit photo"
+  "thumbnail": "in-house: white bg, '$3,600 for this?' + real empty unit photo",
+  "status_2026_12_19": "private (owner action)"
  },
  {
   "date": "2026-12-12",
@@ -164,8 +166,24 @@
   "voice": "Sarvam owner clone svc-f196aeee-d970-4c31-9628-ff0c2fe591f2 via GitHub Action (8,098 chars)",
   "style": "in-house lib.mjs motion graphics, cinema palette, radial spotlight bg",
   "publish_at": "2026-12-12T19:00:00Z",
-  "status": "scheduled",
+  "status": "not returned by the API on 2026-12-19 (deleted/removed?)",
   "duration": "9:11",
   "thumbnail": "in-house HTML: dark auditorium, HOLLYWOOD TAKES 58% + $10.52 ticket"
+ },
+ {
+  "date": "2026-12-19",
+  "video_id": "39dtuCD2syI",
+  "title": "Your $1,199 Cruise Ticket Doesn't Pay for the Cruise",
+  "topic": "cruise lines: follow one Carnival Corp. passenger-week (FY2025 10-K): $1,199 ticket vs ~$1,447 full cost ($229 agents/flights/ports/card fees, $103 food, $178 crew, $124 fuel, $269 ship running, $234 ads/HQ, $192 wear, $118 interest) = ~$250 short; onboard $633 - $194 = $440 profit; ~$190 kept; income tax ~83c/week ($12M on $2.77B; Panama + Section 883)",
+  "category": "everyday spending (splurge/travel)",
+  "origin": "outlier (Professor Barlow 1.62M, Hull Story 118K, Economics Decoded ~30x, Sold Below Cost; comment demand on 2+ channels)",
+  "title_format": "paradox-price (ticket doesn't pay)",
+  "payment": "$1,199 cruise ticket (7 nights) + $633 onboard",
+  "voice": "Sarvam owner clone svc-f196aeee-d970-4c31-9628-ff0c2fe591f2 via GitHub Action (8,811 + 116 = 8,927 chars)",
+  "style": "in-house lib.mjs motion graphics, night-sea palette (navy, coral, deck gold)",
+  "publish_at": "2026-12-19T19:00:00Z",
+  "status": "scheduled",
+  "duration": "9:49",
+  "thumbnail": "in-house HTML: night sea, lit cruise ship, cocktail, THE BAR PAYS (PAYS in red box) + $1,199 boarding pass"
  }
 ]

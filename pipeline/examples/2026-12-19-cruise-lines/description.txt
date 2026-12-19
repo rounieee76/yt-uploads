@@ -1,0 +1,27 @@
+A week on a Carnival cruise costs the average passenger about $1,199 in ticket money (Carnival Corporation's fiscal 2025 average: $171 a day across its eight cruise lines). By our rough model, the ship spends about $1,447 on you that week. So the ticket comes up about $250 short. The money that fills the gap comes from the card on your lanyard: drinks, the casino, excursions, Wi-Fi and the spa.
+
+So what really happens to your $1,199? We followed one ticket through Carnival's 2025 annual report (Form 10-K), dollar by dollar: $229 to travel agents, flights, ports and card fees; $103 for your food; $178 for crew pay; $124 for fuel; $269 to keep the ship running; $234 for ads and the head office; $192 for wear on the ship; $118 for interest and refinancing. Then the onboard spending: about $633 a week per passenger, roughly $440 of it profit. Carnival keeps about $190 from your week, and its 2025 income tax bill was $12 million on $2.77 billion of pre-tax income: about 83 cents per passenger week.
+
+Chapters
+0:00 Your $1,199 ticket
+1:12 The Fun Ship on a sandbar
+2:49 More than 100% full
+3:41 Follow one $1,199 ticket
+5:53 The card on your lanyard
+8:31 Is a cruise worth it?
+
+Sources
+Carnival Corporation & plc Form 10-K, fiscal 2025 (year ended Nov 30, 2025), filed Jan 27, 2026 - income statement, operating statistics (101.7M passenger cruise days, 13.6M passengers, 105% occupancy, 2.8M metric tons of fuel), debt, onboard revenue, Celebration Key: EDGAR accession 0000815097-26-000007 (read via https://www.boardroomalpha.com/sec/ccl-10-k-2026-01-27-0000815097-26-000007)
+Carnival Corporation & plc Form 10-K, fiscal 2022, Note 8 Taxation (Section 883, Panama "equivalent exemption jurisdiction", UK tonnage tax) and ship flag states: https://www.sec.gov/Archives/edgar/data/815097/000081509723000012/pdfofform10k.pdf
+AAA cruise forecast 2026 (Oct 20, 2025): https://newsroom.aaa.com/2025/10/aaa-cruise-forecast-2026/
+Cruise Critic, Carnival Cruise Line history: https://www.cruisecritic.com/articles/carnival-cruise-line-history
+Cruise Hive, The Original Mardi Gras: https://www.cruisehive.com/the-original-mardi-gras-the-first-carnival-cruise-ship/43628
+
+Estimates: every per-passenger figure is our own rough model - each fiscal 2025 cost or revenue line divided by 101.7 million passenger cruise days, times 7. It is a full-cost average across all eight Carnival Corporation brands (all non-onboard costs charged to the ticket), not a figure Carnival publishes, and your own fare may be much lower or higher. The "$330 extra cost of one more guest" is a rough marginal-cost estimate. Historical details are as reported by the sources above. Not financial or tax advice.
+
+Music: "Surreptitious" and "Syntheticity" by Tanner Helland, licensed under CC BY 4.0 - https://github.com/tannerhelland/free-music
+Sound effects: SFX Kit by Wyzowl (CC0) - https://github.com/wyzowl/sfx-kit
+
+Do you spend more on the ship than on the ticket? Tell us your real onboard bill in the comments.
+
+#cruise #carnival #moneyencode
